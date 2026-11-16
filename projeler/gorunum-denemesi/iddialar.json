@@ -1,0 +1,60 @@
+{
+ "iddialar": [
+  {
+   "id": "i001",
+   "sahne": "s03",
+   "cumle": "A load of pepper cost fifty-two ducats in Alexandria, eighty in Venice, and a hundred and twenty in Antwerp.",
+   "alintilar": [
+    "fifty-two ducats",
+    "a hundred and twenty"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "A load (cargo) of pepper cost 52 ducats in Alexandria, 80 ducats in Venice and 120 ducats in Antwerp.",
+   "kaynak": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/pepper-prices-before-da-gama/6C850DB458DB453869EB8F41791F02BF",
+   "kaynak_baslik": "Frederic C. Lane, 'Pepper Prices Before Da Gama', Journal of Economic History 28/4 (1968)",
+   "durum": "supheli",
+   "not_": "This exact 52 / 80 / 120 ladder appears in no source found. Lane (1968) gives these figures per Venetian cargo. In Alexandria pepper cost about 41-42 ducats in 1497 (74-75 per sporta) and about 45 in 1498; it rose to 50-58 only in early 1501, during the Mamluk succession troubles. In Venice it was 'rarely above 55' until 1499 (56 in Jan 1498); it reached about 70 in July 1499, about 90 in 1500, a record 130 in Feb 1501, then fell to 102 and 62. So 52 is high for Alexandria in a normal year, and 80 for Venice fits only the 1499-1500 crisis, when Alexandria was not at 52. No Antwerp price in ducats was found: van der Wee's Antwerp series is in Brabant groats and is not quoted here. The sentence gives no year and mixes figures that cannot be checked against each other.",
+   "oneri": "A load of pepper bought in Alexandria for about forty ducats sold in Venice for fifty or more, and the price kept climbing on the way north."
+  },
+  {
+   "id": "i002",
+   "sahne": "s04",
+   "cumle": "Sixteen hundred tons in fourteen ninety-five, barely five hundred seven years later.",
+   "alintilar": [
+    "Sixteen hundred",
+    "fourteen ninety-five",
+    "five hundred seven"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Venetian (pepper/spice) imports were 1,600 tons in 1495 and barely 500 tons seven years later (1502).",
+   "kaynak": "https://www.nber.org/papers/w11884.pdf",
+   "kaynak_baslik": "O'Rourke & Williamson, 'Did Vasco da Gama Matter for European Markets?', NBER Working Paper 11884 (2005)",
+   "durum": "supheli",
+   "not_": "No figure for 1495 itself was found. O'Rourke & Williamson, citing Maddison (2002), say annual Venetian spice imports in the late 15th century were about 1,700 tons. Citing Friedman (2005), they say four Alexandria galleys brought 2 million kg of spices in 1496, of which 1,364 t was pepper. So 'about 1,600-1,700 tons' is plausible as an approximate annual level, but not as an exact 1495 figure, and the sentence does not say whether it means pepper or all spices. No source was found for 'barely 500 tons' in 1502. A blog citing Crowley's 'City of Fortune' (a weak source) says the 1502 Beirut galleys brought back only four bales of pepper. That points to a collapse but gives no tonnage figure.",
+   "oneri": "Around seventeen hundred tons of spices a year in the late fourteen-nineties; by fifteen-oh-two, the galleys came home with a fraction of that."
+  },
+  {
+   "id": "i003",
+   "sahne": "s07",
+   "cumle": "One hundred and twenty ducats, for the same sack.",
+   "alintilar": [
+    "One hundred and twenty ducats"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The same sack (load) of pepper cost 120 ducats (in Antwerp, per the earlier scene).",
+   "kaynak": "",
+   "kaynak_baslik": "",
+   "durum": "dogrulanamadi",
+   "not_": "Searched for a 120-ducat pepper price per load in Antwerp (Lane 1968, O'Rourke & Williamson 2005, van der Wee citations); nothing was found. The nearest figure is Lane's record Venetian price of 130 ducats per cargo in February 1501, which was a short-lived peak in Venice, not Antwerp. The sentence also says 'sack' while i001 says 'load', which is a unit inconsistency. Its fate depends on i001.",
+   "oneri": "Several times what it had cost in Alexandria, for the same sack."
+  }
+ ],
+ "oneriler": []
+}

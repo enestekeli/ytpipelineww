@@ -169,7 +169,9 @@ def _grup_isle(p, k, grup, rapor):
     d = p.yol("ses")
     metin = "\n\n".join(sh["metin"].strip() for sh in grup)
     kim = seslendirme.kimlik()
-    anahtar = hashlib.sha1((kim + "\n" + metin).encode("utf-8")).hexdigest()[:16]
+    # telaffuz sözlüğü anahtara metin üzerinden girer: sözlüğe kelime eklenince yalnız o kelimeyi içeren gruplar
+    # yeniden seslendirilir (boş sözlükte anahtar eskisiyle aynı)
+    anahtar = hashlib.sha1((kim + "\n" + seslendirme.telaffuz_uygula(metin)).encode("utf-8")).hexdigest()[:16]
     mp3, meta = d / f"tam_{k:02d}.mp3", d / f"tam_{k:02d}.json"
     m = json.loads(meta.read_text("utf-8")) if meta.exists() else {}
     yeni_ses = m.get("anahtar") != anahtar or not mp3.exists()
@@ -286,7 +288,7 @@ def _grup_metinleri(gruplar):
 def _ses_gerekli(p, k, metin):
     """Bu grup için yeni ses üretilecek mi (önbellek anahtarı _grup_isle ile aynı)."""
     import hashlib
-    anahtar = hashlib.sha1((seslendirme.kimlik() + "\n" + metin).encode("utf-8")).hexdigest()[:16]
+    anahtar = hashlib.sha1((seslendirme.kimlik() + "\n" + seslendirme.telaffuz_uygula(metin)).encode("utf-8")).hexdigest()[:16]
     meta, mp3 = p.yol("ses") / f"tam_{k:02d}.json", p.yol("ses") / f"tam_{k:02d}.mp3"
     m = json.loads(meta.read_text("utf-8")) if meta.exists() else {}
     return m.get("anahtar") != anahtar or not mp3.exists()
@@ -312,9 +314,35 @@ def _tam_metin(p, s):
     return rapor
 
 
+def sablon_denetimi(p, s):
+    """Seslendirmeden ÖNCEKİ kapılar: şablon içerik koruması (hat/sablon.py) + Konu ver projesinde kaynaklı iddia tablosu
+    (hat/iddia.py). Konu ver projesinde hata aşamayı durdurur; Metin ver projesinde (kullanıcının kelimeleri; iddia
+    tablosu hazırlıkta denetlendi) ve deneme projesinde yalnız uyarır. Dönüş: şablon sonucu, "iddia" anahtarıyla."""
+    import os
+    import sablon
+    from proje import PROJELER
+    sd = sablon.denetle(s, PROJELER, slug=p.slug)
+    sd["iddia"] = None
+    if p.mod != "metin":
+        import iddia
+        sd["iddia"] = iddia.denetle(p, s)
+    kati = p.mod != "metin" and not p.d.get("deneme")
+    hatalar = []
+    if kati and os.environ.get("HAT_SABLON_GEC") != "1":
+        hatalar += [f"Şablon: {h}" for h in sd["hatalar"]]
+    if kati and sd["iddia"] and os.environ.get("HAT_IDDIA_GEC") != "1":
+        hatalar += [f"İddia: {h}" for h in sd["iddia"]["hatalar"]]
+    if hatalar:
+        kisa = hatalar[:25] + ([f"… ve {len(hatalar) - 25} satır daha"] if len(hatalar) > 25 else [])
+        raise SystemExit("Seslendirme öncesi denetim — senaryo seslendirilmedi:\n  - " + "\n  - ".join(kisa)
+                         + ("\nŞablon uyarıları:\n  - " + "\n  - ".join(sd["uyarilar"]) if sd["uyarilar"] else ""))
+    return sd
+
+
 def calistir(p):
     s = yukle(p)
     dogrula(s)
+    sd = sablon_denetimi(p, s)
     seslendirme.dil_ayarla(p.dil)
     if p.mod == "metin":                 # Metin ver: kullanıcının kelimeleri seslendirmeden önce bir kez daha denetlenir
         from asamalar import hazirlik
@@ -347,7 +375,13 @@ def calistir(p):
     from motor.zaman import ritim_denetimi
     ritim, ritim_uyari, ritim_hata = ritim_denetimi(ogeler)
     uyarilar += ritim_uyari
-    satirlar[3:3] = ["", "## Stil rehberi denetimi", *[f"- {d}" for d in denetim], "",
+    uyarilar += [f"Şablon: {x}" for x in sd["hatalar"] + sd["uyarilar"]]
+    idd = sd.get("iddia")
+    if idd:
+        uyarilar += [f"İddia: {x}" for x in idd["hatalar"] + idd["uyarilar"]]
+    satirlar[3:3] = ["", "## Şablon denetimi (YPP: tekrar eden içerik)", *[f"- {d}" for d in sd["satirlar"]], "",
+                     *(["## İddia tablosu (iddialar.json)", *[f"- {d}" for d in idd["satirlar"]], ""] if idd else []),
+                     "## Stil rehberi denetimi", *[f"- {d}" for d in denetim], "",
                      "## Plan ritmi denetimi", "Montaj dışı en kısa plan: film 1,2 sn, fotoğraf 1,5 sn (sahne sonu dahil); "
                      "2 sn'den kısa en çok 2 plan art arda; 1 sn altı yalnız `\"sayim\": true` sahnede. ⚠ satırlarını "
                      "ipucuyla ya da `atla` ile elle düzelt; ✂ satırlarını render'da güvenlik ağı düşürür.", *ritim, ""]
@@ -381,6 +415,27 @@ DENETIM_DIL = {
                ort=(13.5, 17.5, "14–17"), kisa=(0.08, 0.20, "%10–16"), uzun=(0.12, "%15–20"), soru=0.03,
                duzeltme_az=12),
 }
+
+
+# İngilizce çift okunuşlu kelimeler (diğer kanalın kalite listesi madde 23: izleyici "bow"un üç ayrı okunuşunu yakaladı).
+# Tarih anlatımında sık geçenler; bağlam okunuşu zorlamıyorsa seslendirme yanlış vurguyla okuyabilir.
+CIFT_OKUNUS = ("lead", "read", "live", "wound", "tear", "tears", "close", "wind", "bow", "object", "present", "record",
+               "refuse", "minute", "desert", "content", "conduct", "project", "produce", "invalid", "row", "sow", "bass",
+               "polish", "august")
+
+
+def cift_okunus(s):
+    """[(kelime, sahne)] — çift okunuşlu kelimelerin ilk geçişleri (August ay adı olarak büyük harfle geçiyorsa atlanır)."""
+    import re
+    bulunan, gorulen = [], set()
+    for sh in s.get("sahneler", []):
+        for m in re.finditer(r"\b[A-Za-z]+\b", sh.get("metin", "") or ""):
+            w = m.group(0)
+            lw = w.lower()
+            if lw in CIFT_OKUNUS and lw not in gorulen and not (lw == "august" and w[0].isupper()) \
+                    and not (lw == "polish" and w[0].isupper()):
+                gorulen.add(lw); bulunan.append((lw, sh.get("id", "?")))
+    return bulunan
 
 
 def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
@@ -421,5 +476,10 @@ def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
         (not uzun_video or cta_sonda, "CTA son sahnede" if cta_sonda else "Son sahnede CTA yok (yorum + abone çağrısı son 20–35 sn'de olmalı)"),
         (not cta_ortada, "Ortada CTA yok" if not cta_ortada else f"Ortada CTA var: {', '.join(cta_ortada)} (rehber: yalnızca sonda)"),
     ]
+    if dil == "en":
+        co = cift_okunus(s)
+        kontroller.append((not co, "Çift okunuşlu kelime yok" if not co else
+                           "Çift okunuşlu kelime (seslendirme yanlış okuyabilir; bağlamı netleştir ya da eşanlamlı kullan): "
+                           + ", ".join(f"{w} ({sid})" for w, sid in co[:12])))
     satirlar = [("✓ " if ok else "⚠ ") + yazi for ok, yazi in kontroller]
     return satirlar, [yazi for ok, yazi in kontroller if not ok]

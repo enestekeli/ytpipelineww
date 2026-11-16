@@ -109,6 +109,7 @@ python hat/vid.py sec <slug> <yuva> <kod>     # görsel seçimini değiştir: s0
 python hat/vid.py geri <slug> <aşama>         # senaryo | gorsel | onizleme | final
 python hat/vid.py durum [<slug>]
 python hat/vid.py ritim <slug>                # plan ritmi denetimi (seslendirmeden sonra; ipucu düzeltirken)
+python hat/vid.py sablon <slug>               # şablon içerik denetimi (seslendirmeden önce; stil_rehberi §4b)
 python hat/vid.py temizle <slug>              # dışa aktarılmış projenin final/ara dosyalarını sil (kopya doğrulanırsa)
 python hat/vid.py calistir <slug>             # kullanıcı terminalde kendisi kullanırsa: her aşamada e/h sorar
 ```
@@ -175,7 +176,36 @@ başlat ya da kullanıcıdan "Video Hattı" kısayolunu açmasını iste.
    `"sinirlar": true` Natural Earth ülke sınırlarını çizer — bunlar **bugünkü** sınırlardır, yalnız dönemle aynıysa
    kullan. `bolge` dolgusu kara maskesiyle kırpılır (varsayılan renk kiremit; bej karada altın okunmuyor). Vurgu
    etiketi zemine göre renk alır (koyu zeminde krem, bej karada mürekkep).
-7. `devam` ile çalıştır, `senaryo_ozet.md`'deki “Stil rehberi denetimi” uyarılarını düzelt, sonra kullanıcıya sun.
+7. **Yapı çeşidi ve şablon denetimi (KURAL, 2026-11-17; diğer kanalın YPP "tekrar eden içerik" reddi dersi):**
+   yazmaya başlamadan önceki videoların `senaryo.json → yapi` alanlarına bak ve bu video için farklı bir
+   `{"kanca", "iskelet", "kapanis"}` seç (stil_rehberi.md §4b); senaryoya `"yapi"` olarak yaz. Yazınca
+   `python hat/vid.py sablon <slug>` çalıştır (seslendirmeden önce, saniyeler sürer): ⛔ satırları (yasak kalıp, eksik
+   `yapi`) senaryo aşamasını durdurur; ⚠ satırlarındaki ortak parçaları ve kanal kalıplarını yeniden kur, sınırlı
+   kalıpları azalt. Denetimi geçmek için cümleyi bir kelime değiştirmek yetmez: yapıyı değiştir. `HAT_SABLON_GEC=1`
+   yalnız kullanıcı açıkça isterse. Metin ver projesinde denetim yalnız uyarır (kullanıcının kelimeleri); deneme
+   projesi (`proje.json → "deneme": true`) karşılaştırmaya girmez.
+8. **İddia tablosu (KURAL, 2026-11-17):** `python hat/vid.py iddialar <slug>` senaryodaki tarih/rakam içeren her
+   cümleyi `iddialar.json`'a yazar (Metin ver'deki tabloyla aynı biçim; senaryo değişince yeniden çalıştır — doldurulmuş
+   satırlar aynı cümle için korunur). Satırları **yazandan bağımsız olgu denetçisi ajanlarıyla** doldur:
+   `denetim.py iddia-girdi <slug> [--grup 30]` → her `denetim/iddia/girdi_N.json` için bir ajan (brifing
+   `denetim_brifing/iddia.md`; çıktı `denetim/iddia/sonuc_N.json`) → `denetim.py iddia-uygula <slug> "sonuc_*.json" --yaz`.
+   `yanlis` satırı düzelt; `supheli`/`dogrulanamadi` satırı çekinceyle yeniden kur ya da çıkar (ajanın `oneri`'si),
+   sonra `vid.py iddialar` ile yeniden eşitle. Senaryo aşaması seslendirmeden önce tabloyu denetler: bekleyen satır,
+   kaynaksız `dogru`, `yanlis` ya da tabloda olmayan cümle aşamayı **durdurur** (`HAT_IDDIA_GEC=1` yalnız kullanıcı
+   açıkça isterse). Durumlar: `dogru` (kaynak URL zorunlu) · `supheli` · `yanlis` · `dogrulanamadi` · `iddia_degil`.
+9. **Senaryo eleştirisi (KURAL, 2026-11-17):** `denetim.py elestiri-girdi <slug>` → iki eleştirmen ajanı, aynı girdiyle
+   farklı mercek: `izleyici` (tutma: açılış, köprü, merak, ilk 3 dk, tohum–ödeme, bölüm sonları, sarkma) ve `editor`
+   (yapay zekâ ağzı, şablon, belirsiz otorite, kulak için netlik, çift okunuş, ton). Brifing
+   `denetim_brifing/elestirmen.md` (`{MERCEK}`, `{GIRDI}` = `denetim/elestiri/girdi.md`, `{CIKTI}` =
+   `denetim/elestiri/sonuc_<mercek>.json`, `{HAT}`). Sonra `denetim.py elestiri-ozet <slug>` → `ozet.md`. `yuksek`
+   bulguların hepsini uygula ya da neden uygulamadığını kullanıcıya söyle; `orta` bulgulardan anlamlı olanları uygula.
+   Eleştirmen dersleri diğer kanalın izlenme verisinden ölçüldü (bkz. brifing); izleyici merceği onları arar.
+10. Şablon denetimini (7) ve iddia eşitlemesini (8) son metinle bir kez daha çalıştır, `devam` ile çalıştır,
+    `senaryo_ozet.md`'deki “Şablon denetimi”, “İddia tablosu” ve “Stil rehberi denetimi” uyarılarını düzelt, sonra
+    kullanıcıya sun: eleştiri özetinden uygulananları ve uygulanmayanları, iddia tablosunun durum sayılarını da söyle.
+11. **Telaffuz:** kullanıcı bir adın yanlış okunduğunu söylerse kökteki `telaffuz.json`'a ekle (dil → {yazım: okunuş},
+    okunuş tek kelime, tire serbest); seslendirmeye giden metne uygulanır, ekran yazısı/altyazı asıl yazımla kalır, yalnız
+    o kelimeyi içeren ses grupları yeniden üretilir. Videoya özel eski yol (`senaryo.json → "yazim"`) da çalışır.
 
 ## Metin ver: hazırlık (kullanıcı “<slug> metnini hazırla” dediğinde)
 
@@ -720,7 +750,14 @@ saklanır. Görsel aşaması önce kütüphanede arar; kullanılan öğeler `pro
 `hat/vid.py` (CLI) · `hat/proje.py` (durum/onay) · `hat/asamalar/` (senaryo, gorsel, uretim) ·
 `hat/kaynaklar/` (commons, internet_archive, nara, filtre, ag) · `hat/kutuphane.py` ·
 `hat/motor/` (zaman, sahneler, render [çok çekirdekli], ses, kaynakca) · `hat/seslendirme.py` · `hat/ayarlar.py`
-(+ panelin yazdığı `ayarlar_kullanici.json`) · `hat/panel/` (sunucu + statik arayüz).
+(+ panelin yazdığı `ayarlar_kullanici.json`) · `hat/panel/` (sunucu + statik arayüz) · `hat/sablon.py` (şablon
+içerik denetimi, stil_rehberi §4b; eşikler 12 referans transkriptiyle ayarlandı, dosyanın başında) · `hat/iddia.py`
+(Konu ver iddia tablosu: eşitleme + seslendirme öncesi kapı) · kökte `telaffuz.json` (kanal geneli okunuş sözlüğü,
+`seslendirme.telaffuz_uygula`).
+**Git ve testler (2026-11-17):** klasör git deposudur (`.gitignore`: `.venv`, büyük kütüphane dosyaları, `araclar/`,
+projelerin ses/kare/render dosyaları ve e-posta içeren `ayarlar_kullanici.json` dışarıda). Testler `tests/`
+(unittest, ek paket gerekmez): `.venv\Scripts\python.exe -m unittest discover -s tests` — kod değişikliğinden sonra
+çalıştır; yeni denetim ya da kural eklerken testini de yaz. Commit yalnız kullanıcı isteyince.
 `referans_notlari/` ve `stil_rehberi.md` analiz çıktısıdır; referans videolar silindi. **Referans transkriptleri
 saklanır (kullanıcı kararı 2026-11-07):** `referans_metinler/<id>/` (yt-dlp YouTube otomatik altyazısı `.json3`,
 `info.json`, okunur `<id>.txt` [dk:sn] paragraflı, `<id>.kelimeler.json`). Yeni link: `yt-dlp --skip-download

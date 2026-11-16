@@ -60,6 +60,16 @@ DESENLER = {
                              rf"(?:million|billion|trillion)\b", re.I)),
         ("rakam", re.compile(rf"{YAKLASIK_EN}\b\d{{1,3}}(?:,\d{{3}})+(?:\.\d+)?\b", re.I)),                # 70,000
         ("rakam", re.compile(rf"{YAKLASIK_EN}\b(?:hundreds|thousands|millions)\s+of\b", re.I)),
+        # yazıyla sayılar (2026-11-17: seslendirme için yazıyla yazılan rakamlar kaçıyordu): yazıyla yıl
+        # ("fourteen ninety-five", "nineteen oh-five"), bileşik sayı ("fifty-two", "a hundred and twenty"), para birimi
+        ("tarih", re.compile(r"\b(?:ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)"
+                             r"[\s-](?:oh[\s-](?:one|two|three|four|five|six|seven|eight|nine)|ten|eleven|twelve|thirteen|"
+                             r"fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|(?:twenty|thirty|forty|fifty|sixty|"
+                             r"seventy|eighty|ninety)(?:-(?:one|two|three|four|five|six|seven|eight|nine))?)\b", re.I)),
+        ("rakam", re.compile(rf"{YAKLASIK_EN}\b(?:\d[\d.,]*|a|one|{NUM_EN})(?:[\s-]+(?:and[\s-]+)?(?:{NUM_EN}|one))*\s+"
+                             r"(?:ducats|dollars|pounds|francs|marks|reichsmarks|rubles|roubles|crowns|florins|guilders|"
+                             r"lire|pesos|reales|shillings|pence|yen|talers|thalers|livres|sterling)\b", re.I)),
+        ("rakam", re.compile(rf"{YAKLASIK_EN}\b(?:a|one|{NUM_EN})(?:[\s-]+(?:and[\s-]+)?(?:{NUM_EN}|one))+\b", re.I)),
         ("rakam", re.compile(rf"{YAKLASIK_EN}\b(?:\d+|{NUM_EN})(?:[\s-]+(?:{NUM_EN}))*\s+(?:years?|months?|days?|weeks?|"
                              r"hours?|minutes?|miles?|kilometers?|km|tons?|soldiers|men|people|dead|troops|tanks|"
                              r"aircraft|planes|ships|divisions|inhabitants)\b", re.I)),

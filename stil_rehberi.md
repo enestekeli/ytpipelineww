@@ -42,13 +42,16 @@ belgesel bağlamında, ön plana çıkarılmadan görünebilir (ayrıntı: CLAUD
 - Rahatsız edici bir ahlaki boyut (kim kazandı, kim bedel ödedi) ve **bugüne uzanan bir bağ** çıkarılabilmeli.
 - [TEK] Mit çürütmesi olmayan konu (Meiji) serinin en az izlenen videolarından; çürütülecek mit şart.
 
-**Başlık kalıpları (Türkçe uyarlama)**
+**Başlık kalıpları (Türkçe uyarlama)** — ⚠ aşağıdaki [RR]/[TO] formülleri kurucu kanalın imzasıdır; yapıyı göstermek
+için duruyor, **aynen kullanılmaz** (denetim "The Real Reason …", "… It Wasn't …", "What Historians Get Wrong",
+"The True Origin …" başlıklarını durdurur; §4b).
 - [RR] “{Aktör} Neden {Beklenen Şeyi} Yapmadı? — Gerçek Sebep” · “{Olayın} Gerçek Sebebi”
 - [TO] “{Olayın} Asıl Kökeni: Tarihçilerin Atladığı Gerçek” · “{Olay} {Yaygın Tarihte} Başlamadı”
 - [RR] Alt başlıkla yaygın suçluyu dışlama: “… — Sadece {Yaygın Suçlu} Değildi”
 - Başlık anlatıcı tarafından **neredeyse aynen sesli okunur** [GENEL]. İki yer var (2026-11-07 transkriptleri):
   (a) kancanın sonunda, ~1:30–2:00 (MotP İsviçre, İsveç, Latin Amerika); (b) **sonda mühür olarak**: son vuruştan
-  hemen sonra “And that is the real reason {başlık}.”, ardından CTA (Okeanos 4/4, MotP Yamamoto/Pearl Harbor/Barbarossa;
+  hemen sonra “And that is the real reason {başlık}.” (bu cümlenin kendisi **yasak**, referans kanalların imzası;
+  mührü her videoda kendi cümlenle kur — §4b), ardından CTA (Okeanos 4/4, MotP Yamamoto/Pearl Harbor/Barbarossa;
   ya da hükmün açılış sorusu olarak). (b)'de kanca başlığı yalnız paradoks sorusu olarak ima eder. İkisi birlikte de olur.
 
 ## 3. Süre, hız ve ses
@@ -100,6 +103,45 @@ belgesel bağlamında, ön plana çıkarılmadan görünebilir (ayrıntı: CLAUD
 - **Sınama vakası** [OK]: tezden sonra 1–2 küçük vaka tezin işlediğini gösterir (Küba 1906 müdahalesi).
 - **Kendi tarafının bedeli** [OK]: “iyi işler → But alongside … → millî mitin bıraktığı” iki kefeli bölüm.
 
+## 4b. Yapı çeşitleri ve çeşitlilik kuralı (KURAL, 2026-11-17)
+
+**Neden:** kullanıcının diğer kanalı YouTube İş Ortağı Programı'ndan "tekrar eden / şablon içerik" (*templated
+storylines*) gerekçesiyle reddedildi; itiraz da reddedildi. Ders: her videoda aynı kanca, aynı iskelet, aynı geçiş ve
+kapanış cümlesi kanalı şablon gibi gösterir. Yukarıdaki 8 adımlı kanca ve katmanlı iskelet **tek bir kanaldan**
+çıkarıldı; bunlar seçeneklerden yalnız biridir, her videonun kalıbı değildir. Referans kanalların kendisi de bu yüzden
+kalıplıdır: videolar arası tekrar eden cümleler ölçüldü ("and that is the real reason", "that story is on your screen
+right now, I'll see you there", "if you made it this far") — biz bunu yapmayız.
+
+Her senaryo `senaryo.json → "yapi"` alanında hangi çeşidi kullandığını yazar; `hat/sablon.py` denetler
+(`python hat/vid.py sablon <slug>`, senaryo aşaması da seslendirmeden önce kendiliğinden çalıştırır):
+
+```json
+"yapi": {"kanca": "belge", "iskelet": "karakter", "kapanis": "acik-soru"}
+```
+
+| alan | seçenekler |
+|---|---|
+| `kanca` | `kesin-sahne` (yukarıdaki 8 adım) · `mit-masal` · `uc-nesne` · `canlandirma` · `sonuctan-geri` · `belge` (mektup/kayıt/tablodan tek satır) · `soru-paradoks` |
+| `iskelet` | `katmanli` (yukarıdaki §4 tablosu) · `kronolojik-gerilim` · `mit-once` · `karakter` · `iki-kefe` · `dosya` (kanıt kanıt soruşturma) |
+| `kapanis` | `kisa-muhur` · `uzun-karar-sorusu` · `cember-ders` · `acik-soru` |
+
+Kurallar (denetim uyarır; yasak kalıp ve eksik/geçersiz `yapi` aşamayı **durdurur**):
+- Aynı kanca türü art arda iki videoda kullanılmaz; aynı (kanca, iskelet, kapanış) üçlüsü son 4 videoda tekrar etmez;
+  tek bir tür son 4 videonun 3'ünde varsa başka tür seçilir.
+- **Yasak:** kurucu kanalın imzası ("The Real Reason …", "… — It Wasn't …", "What Historians Get Wrong",
+  "And that is the real reason …"), yapay zekâ ağzı ("dive in", "tapestry", "delve", "a testament to", "it's worth
+  noting"), YouTube klişesi ("in this video", "stay tuned", "smash that like", "without further ado", "buckle up",
+  "little did they know", "the rest is history"), ilk 3 dakikada yol haritası ve köprü cümlesi ("We'll look at three
+  …", "Let's start with …", "That is the first layer").
+- **Sınırlı** (videoda en çok): "It wasn't X. It was Y." biçimi 8 (öteki düzeltme biçimleriyle karıştır), "To
+  understand X, we first need to …" 1, "only half of the story / not wrong, just incomplete" 1, "darkest turn / where
+  it gets darker" 1, "And this is where …" 2, "But even this wasn't enough" 2, "next time someone tells you" 1,
+  "here's the thing" 1.
+- **Benzerlik:** senaryo son 20 senaryoyla karşılaştırılır. ≥8 kelimelik ortak parça ya da önceki 2+ senaryoda geçen
+  6'lı dizi ("kanal kalıbı") bulunursa o cümle yeniden kurulur. Kapanış ve geçiş cümleleri özellikle her videoda yeni
+  yazılır; §6 kalıp bankası **yapıdır**, cümle değildir.
+- **Başlık:** ilk üç kelimesi son 5 videodan biriyle aynı olmaz (bilinçli seri adı `senaryo.json → "seri"` hariç).
+
 ## 5. Cümle ve anlatım kuralları  [GENEL]
 
 İngilizce projede **“İngilizce hedef”**, Türkçe projede “Türkçe uygulama” geçerlidir (2026-11-07: V6 eski Türkçe
@@ -124,7 +166,9 @@ belgesel bağlamında, ön plana çıkarılmadan görünebilir (ayrıntı: CLAUD
 
 ## 6. Geçiş ve kalıp bankası (bizim cümlelerimiz)  [GENEL]
 
-Bunlar referanslardan çıkarılan **yapılar**; cümleler bizimdir. Her videoda kelimeleri değiştir.
+Bunlar referanslardan çıkarılan **yapılar**; cümleler bizimdir. Her videoda kelimeleri değiştir. Bir videoda her
+yapıdan en çok bir tane; art arda iki videoda aynı geçiş cümlesi yok (§4b, `hat/sablon.py` önceki senaryolarla
+karşılaştırır).
 
 - Köprü: *“{Aktör}'ün neden {X yapmadığını} anlamak için önce neden {Y yapmak istediğini} anlamamız gerek.”*
 - Yaygın açıklamayı sayıp düşürme: *“Onlarca yıl verilen cevap basitti: {a}, {b} ya da {c}. Ama {belgeler} açıldığında hiçbiri ayakta kalmıyor.”*
@@ -152,7 +196,8 @@ Bunlar referanslardan çıkarılan **yapılar**; cümleler bizimdir. Her videoda
 - **Kısa varyant [OK] (2026-11-07; Okeanos 4/4, MotP Pearl Harbor):** 12–26 sn, teşekkür/abone/yorum yok:
   (1) başlığın mühür okunuşu → (2) açılış imgesine bağlı koşullu beğeni (“If that flag in {yer} looks different to
   you now, give this video a like.”) → (3) **videonun içindeki bir iplikten** kurulan sonraki video paradoksu (“{Kişi}
-  {yer}'de … de baskı yaptı. {Aktör} {orayı} da hiç işgal etmedi.”) → (4) “That story is on your screen right now.”
+  {yer}'de … de baskı yaptı. {Aktör} {orayı} da hiç işgal etmedi.”) → (4) sonraki videoya yönlendiren tek cümle
+  (Okeanos'un “That story is on your screen right now.” cümlesi onun imzasıdır, kullanma; her videoda yeni kur).
   Köprü ipliği videonun kendi bir ayrıntısıdır, konu benzerliği değil.
 - **Uzun varyant (MotP Yamamoto, ~35 sn):** karar sorusu (“Nimitz'in yerinde olsaydınız…”) → yorum çağrısı →
   beğeni + abone → sonraki video köprüsü → soruyla bitiş.

@@ -17,6 +17,10 @@ videoya özel konu ve kabul listesi `projeler/<slug>/denetim/konu.md`'dedir (bri
   python hat/denetim.py kenar <slug> [yuvalar]                                     # seçili fotoğraflarda düz kenar şeridi ölçümü
   python hat/denetim.py bak <slug> <yuva,…>                                        # yuvanın okunan metni + seçili görsel
   python hat/denetim.py ornek-kareler <slug> [--tip harita,grafik] [--oran 0.5,0.97]  # medyasız sahnelerin kareleri (önizlemeden ÖNCE)
+  python hat/denetim.py iddia-girdi <slug> [--grup 30] [--hepsi]                  # Konu ver: olgu denetçisi girdileri (iddia.md)
+  python hat/denetim.py iddia-uygula <slug> "sonuc_*.json" [--yaz]                # olgu denetçisi sonuçları → iddialar.json
+  python hat/denetim.py elestiri-girdi <slug>                                      # senaryo eleştirmeni girdisi (elestirmen.md)
+  python hat/denetim.py elestiri-ozet <slug>                                       # eleştirmen bulgularının özeti
 """
 import argparse, glob, io, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
@@ -633,6 +637,133 @@ def temas(a):
         c = D / f"temas_{s0 // (n * sat) + 1:02d}.jpg"; im.save(c, quality=84); print(c)
 
 
+# ------------------------------------------------------------------ olgu denetimi (Konu ver iddia tablosu, 2026-11-17)
+IDDIA_ALANLAR = ("iddia", "kaynak", "kaynak_baslik", "durum", "not_", "oneri")
+
+
+def iddia_girdi(a):
+    """Bekleyen (ya da --hepsi ile tüm) iddia satırlarını gruplara böler → denetim/iddia/girdi_N.json. Her satırda cümlenin
+    öncesi/sonrası da verilir (bağlam). Ajan brifingi: denetim_brifing/iddia.md."""
+    import iddia
+    p = _proje(a.slug); S = _yukle(p, "senaryo.json")
+    tablo, yeni, dusen = iddia.esitle(p, S)
+    cumleler = {}
+    from asamalar.hazirlik import cumleler as bol
+    for sh in S["sahneler"]:
+        cumleler[sh["id"]] = bol(sh.get("metin", ""))
+    secilen = [x for x in tablo if a.hepsi or x.get("durum", "bekliyor") == "bekliyor"]
+    d = _klasor(p, "iddia")
+    for f in d.glob("girdi_*.json"):
+        f.unlink()
+    satirlar = []
+    for x in secilen:
+        cs = cumleler.get(x["sahne"], [])
+        i = next((k for k, c in enumerate(cs) if c == x["cumle"]), None)
+        satirlar.append(dict(id=x["id"], sahne=x["sahne"], cumle=x["cumle"], alintilar=x.get("alintilar", []),
+                             once=" ".join(cs[max(0, i - 2):i]) if i is not None else "",
+                             sonra=" ".join(cs[i + 1:i + 2]) if i is not None else ""))
+    n = 0
+    for n, k in enumerate(range(0, len(satirlar), a.grup), 1):
+        (d / f"girdi_{n}.json").write_text(json.dumps(dict(konu=S.get("baslik"), dil=p.dil, satirlar=satirlar[k:k + a.grup]),
+                                                      ensure_ascii=False, indent=1), "utf-8")
+    print(f"iddialar.json eşitlendi ({len(tablo)} satır, {yeni} yeni, {dusen} düştü); {len(satirlar)} satır → {n} girdi "
+          f"({d}\\girdi_N.json). Brifing: hat/denetim_brifing/iddia.md, çıktı sonuc_N.json")
+
+
+def iddia_uygula(a):
+    """Ajan sonuçlarını (denetim/iddia/<desen>) iddialar.json'a yazar. Yalnız IDDIA_ALANLAR; bilinmeyen id atlanır."""
+    p = _proje(a.slug)
+    yol = p.yol("iddialar.json"); veri = json.loads(yol.read_text("utf-8"))
+    sat = {x["id"]: x for x in veri["iddialar"]}
+    say, sorun = 0, []
+    from iddia import DURUMLAR
+    for f in sorted(p.yol("denetim", "iddia").glob(a.desen)):
+        for r in json.loads(f.read_text("utf-8")):
+            x = sat.get(r.get("id"))
+            if not x:
+                sorun.append(f"{f.name}: bilinmeyen id {r.get('id')}"); continue
+            if r.get("durum") not in DURUMLAR or r.get("durum") == "bekliyor":
+                sorun.append(f"{r['id']}: geçersiz durum {r.get('durum')!r}"); continue
+            if r["durum"] == "dogru" and not str(r.get("kaynak", "")).startswith("http"):
+                sorun.append(f"{r['id']}: 'dogru' ama kaynak URL yok → supheli yazıldı")
+                r["durum"] = "supheli"
+            x.update({k: r[k] for k in IDDIA_ALANLAR if k in r}); say += 1
+    for s_ in sorun:
+        print("!", s_)
+    sayim = {}
+    for x in veri["iddialar"]:
+        sayim[x.get("durum", "bekliyor")] = sayim.get(x.get("durum", "bekliyor"), 0) + 1
+    print(f"{say} satır güncellendi · {sayim}")
+    for x in veri["iddialar"]:
+        if x.get("durum") in ("yanlis", "supheli", "dogrulanamadi"):
+            print(f"  {x['durum']:13} {x['id']} {x['sahne']}: {x['cumle'][:90]}\n                {x.get('not_', '')}"
+                  + (f"\n                öneri: {x['oneri']}" if x.get("oneri") else ""))
+    if a.yaz:
+        yol.write_text(json.dumps(veri, ensure_ascii=False, indent=1), "utf-8")
+        print("iddialar.json yazıldı")
+    else:
+        print("(deneme; yazmak için --yaz)")
+
+
+# ------------------------------------------------------------------ senaryo eleştirisi (2026-11-17)
+def elestiri_girdi(a):
+    """Bağımsız senaryo eleştirmeni ajanlarının girdisi → denetim/elestiri/girdi.md: numaralı cümleler (tahmini zaman
+    damgasıyla, 175 kelime/dk), yapı alanı, stil ölçümleri, şablon denetimi, önceki videoların başlık ve yapıları.
+    Brifing: denetim_brifing/elestirmen.md (iki mercek: izleyici, editör)."""
+    import sablon
+    from asamalar.hazirlik import cumleler as bol
+    from proje import PROJELER
+    p = _proje(a.slug); S = _yukle(p, "senaryo.json")
+    sd = sablon.denetle(S, PROJELER, slug=p.slug)
+    onceki = sablon.onceki_senaryolar(PROJELER, haric=p.slug)[-8:]
+    satir, kelime, no = [], 0, 0
+    for sh in S["sahneler"]:
+        if not (sh.get("metin") or "").strip():
+            continue
+        satir.append(f"\n### {sh['id']} · {sh['tip']}" + (f" · ekranda: {sh.get('satir1', '')} {sh.get('satir2', '')}".rstrip()
+                                                          if sh["tip"] in ("tez", "baslik") else ""))
+        for c in bol(sh["metin"]):
+            no += 1
+            sn = kelime / 175 * 60
+            satir.append(f"[{no}] ({int(sn // 60)}:{int(sn % 60):02d}) {c}")
+            kelime += len(c.split())
+    y = S.get("yapi") or {}
+    md = [f"# Eleştiri girdisi — {S.get('baslik', p.slug)}", "",
+          f"- Kelime: {kelime} (≈{kelime / 175:.0f} dk, 175 kelime/dk) · cümle: {no}",
+          f"- Yapı: kanca **{y.get('kanca')}** ({sablon.YAPI['kanca'].get(y.get('kanca'), '?')}) · iskelet **{y.get('iskelet')}**"
+          f" ({sablon.YAPI['iskelet'].get(y.get('iskelet'), '?')}) · kapanış **{y.get('kapanis')}**",
+          "", "## Şablon denetimi (otomatik)", *[f"- {x}" for x in sd["satirlar"]],
+          "", "## Önceki videolar (eskiden yeniye)", *[f"- {x[2].get('baslik')} — {x[2].get('yapi')}" for x in onceki],
+          "", "## Senaryo (numaralı cümleler; parantezde tahmini zaman)", *satir]
+    d = _klasor(p, "elestiri")
+    (d / "girdi.md").write_text("\n".join(md), "utf-8")
+    print(f"{no} cümle → {d / 'girdi.md'}. Brifing: hat/denetim_brifing/elestirmen.md (mercek: izleyici | editor), "
+          f"çıktı sonuc_<mercek>.json; özet: denetim.py elestiri-ozet {p.slug}")
+
+
+def elestiri_ozet(a):
+    """Eleştirmen sonuçlarını (denetim/elestiri/sonuc_*.json) önceliğe göre birleştirir → denetim/elestiri/ozet.md."""
+    p = _proje(a.slug); d = p.yol("denetim", "elestiri")
+    hepsi = []
+    for f in sorted(d.glob("sonuc_*.json")):
+        for r in json.loads(f.read_text("utf-8")):
+            hepsi.append(dict(r, mercek=f.stem.removeprefix("sonuc_")))
+    sira = {"yuksek": 0, "orta": 1, "dusuk": 2}
+    hepsi.sort(key=lambda r: (sira.get(r.get("oncelik"), 3), r.get("cumle") or 0))
+    md = [f"# Eleştiri özeti — {p.slug}", "", f"{len(hepsi)} bulgu · "
+          + " · ".join(f"{k} {sum(1 for r in hepsi if r.get('oncelik') == k)}" for k in sira), "",
+          "| Öncelik | Mercek | Cümle | Tür | Sorun | Öneri |", "|---|---|---|---|---|---|"]
+    for r in hepsi:
+        md.append(f"| {r.get('oncelik')} | {r['mercek']} | {r.get('cumle', '')} | {r.get('tur', '')} | "
+                  f"{str(r.get('sorun', '')).replace('|', '/')} | {str(r.get('oneri', '')).replace('|', '/')} |")
+    (d / "ozet.md").write_text("\n".join(md), "utf-8")
+    print("\n".join(md[:3]))
+    for r in hepsi:
+        if r.get("oncelik") == "yuksek":
+            print(f"  [{r['mercek']}] {r.get('cumle', '')} {r.get('tur', '')}: {r.get('sorun', '')}")
+    print(f"→ {d / 'ozet.md'}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     alt = ap.add_subparsers(dest="komut", required=True)
@@ -663,6 +794,12 @@ def main():
     k = alt.add_parser("temas"); k.add_argument("slug"); k.add_argument("--tur", default="a"); k.set_defaults(f=temas)
     k = alt.add_parser("ornek-kareler"); k.add_argument("slug"); k.add_argument("--tip"); k.add_argument("--oran", default="0.5,0.97")
     k.set_defaults(f=ornek_kareler)
+    k = alt.add_parser("iddia-girdi"); k.add_argument("slug"); k.add_argument("--grup", type=int, default=30)
+    k.add_argument("--hepsi", action="store_true", help="kaynaklanmış satırları da yeniden denetlet"); k.set_defaults(f=iddia_girdi)
+    k = alt.add_parser("iddia-uygula"); k.add_argument("slug"); k.add_argument("desen"); k.add_argument("--yaz", action="store_true")
+    k.set_defaults(f=iddia_uygula)
+    k = alt.add_parser("elestiri-girdi"); k.add_argument("slug"); k.set_defaults(f=elestiri_girdi)
+    k = alt.add_parser("elestiri-ozet"); k.add_argument("slug"); k.set_defaults(f=elestiri_ozet)
     a = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")

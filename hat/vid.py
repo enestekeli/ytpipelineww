@@ -10,6 +10,8 @@
 #   python hat/vid.py calistir <proje>         etkileşimli: her aşamadan sonra terminalde e/h sorar
 #   python hat/vid.py haritalar                12 aylık NASA harita mozaiğini bir kez indir (kutuphane/haritalar)
 #   python hat/vid.py ritim <proje>            plan ritmi denetimi (kısa planlar, art arda kısa, ilk 60 sn kesme sayısı)
+#   python hat/vid.py sablon <proje>           şablon içerik denetimi (YPP): yasak/sınırlı kalıp, benzerlik, yapı çeşidi
+#   python hat/vid.py iddialar <proje>         Konu ver: iddia tablosunu senaryoyla eşitle (kaynak/durum doldurulur)
 #   python hat/vid.py temizle <proje>          dışa aktarılmış projenin final/ara dosyalarını sil (kopya doğrulanırsa)
 import argparse, sys, time
 from pathlib import Path
@@ -94,6 +96,10 @@ def main():
                                    "doğrulanırsa), görsel onaylıysa aday karelerini sil, plan önbelleğini sınırla").add_argument("proje")
     alt.add_parser("haritalar")
     alt.add_parser("ritim", help="plan ritmi denetimi (seslendirmeden sonra; ipucu düzeltirken)").add_argument("proje")
+    alt.add_parser("sablon", help="şablon içerik denetimi (yasak/sınırlı kalıp, benzerlik, yapı çeşidi); "
+                                  "seslendirmeden önce, senaryo yazarken").add_argument("proje")
+    alt.add_parser("iddialar", help="Konu ver: iddialar.json'u senaryoyla eşitle (tarih/rakam cümleleri) ve "
+                                    "denetim durumunu yaz").add_argument("proje")
     g = ap.parse_args()
 
     if g.komut == "metin":
@@ -129,6 +135,22 @@ def main():
     elif g.komut == "disa_aktar":
         import disa_aktar
         print("↗", disa_aktar.disa_aktar(Proje(g.proje), zorla=g.yeniden))
+    elif g.komut == "sablon":
+        import json, sablon
+        p = Proje(g.proje)
+        sd = sablon.denetle(json.loads(p.yol("senaryo.json").read_text("utf-8")), PROJELER, slug=p.slug)
+        print("\n".join(sd["satirlar"]))
+        if sd["hatalar"]:
+            sys.exit(1)
+    elif g.komut == "iddialar":
+        import json, iddia
+        p = Proje(g.proje)
+        if p.mod == "metin":
+            sys.exit("Metin ver projesinin iddia tablosu hazırlık aşamasındadır (hazirlik_ozet.md).")
+        s = json.loads(p.yol("senaryo.json").read_text("utf-8"))
+        tablo, yeni, dusen = iddia.esitle(p, s)
+        print(f"iddialar.json: {len(tablo)} satır ({yeni} yeni, {dusen} satır senaryodan çıktığı için düştü)")
+        print("\n".join(iddia.denetle(p, s)["satirlar"][:30]))
     elif g.komut == "ritim":
         import json
         from motor.zaman import ritim_denetimi, zaman_cizelgesi

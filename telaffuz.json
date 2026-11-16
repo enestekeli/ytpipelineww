@@ -1,0 +1,5 @@
+{
+ "_aciklama": "Kanal geneli telaffuz sözlüğü (hat/seslendirme.py → telaffuz_uygula). Dil → {yazım: okunuş}. Okunuş TEK kelime (tire serbest). Yalnız seslendirmeye giden metne uygulanır; ekran yazısı ve altyazı asıl yazımla kalır. Dinleyince yanlış okunan her adı buraya ekle.",
+ "en": {},
+ "de": {}
+}

@@ -13,6 +13,31 @@ def dil_ayarla(dil):
     DIL = dil
 
 
+# ------------------------------------------------------------------ kanal geneli telaffuz sözlüğü (2026-11-17)
+# Kök klasörde `telaffuz.json`: {"en": {"Khedive": "keh-DEEV", "Mannerheim": "MAN-er-hime"}, "de": {…}}. Seslendirmeye
+# giden metne uygulanır (tam metin yolu: Chatterbox / GenAIPro / ai33); senaryo, ekran yazıları, altyazı ve hizalama asıl
+# yazımla kalır. Anahtar büyük/küçük harfe duyarlı, tam kelime eşleşir; iyelik ("Mannerheim's") de yakalanır.
+# Okunuş TEK kelime olmalı (tire serbest, boşluk yok) — kelime sayısı değişmesin. Edge ve doğrudan ElevenLabs yolunda
+# uygulanmaz (kelime zamanlarını sağlayıcı verir). Eski yol `senaryo.json → "yazim"` (videoya özel) çalışmaya devam eder.
+TELAFFUZ_DOSYA = A.HAT.parent / "telaffuz.json"
+
+
+def telaffuz_sozlugu(dil=None):
+    try:
+        import json
+        d = json.loads(TELAFFUZ_DOSYA.read_text("utf-8")).get(dil or DIL) or {}
+    except (OSError, ValueError):
+        return {}
+    return {k: v for k, v in d.items() if isinstance(v, str) and v.strip() and " " not in v.strip() and not k.startswith("_")}
+
+
+def telaffuz_uygula(metin, dil=None):
+    import re
+    for k, v in sorted(telaffuz_sozlugu(dil).items(), key=lambda x: -len(x[0])):
+        metin = re.sub(rf"(?<![\w-]){re.escape(k)}(?![\w-])", lambda _m, v=v.strip(): v, metin)
+    return metin
+
+
 def edge_sesi():
     """Seçili Edge sesi projenin diline uymuyorsa o dilin varsayılan sesi."""
     return A.SES if A.SES.lower().startswith(DIL + "-") else A.EDGE_SES_DIL.get(DIL, A.SES)
@@ -71,7 +96,9 @@ def tam_azami_karakter():
 
 
 def tam_ses_uret(metin):
-    """Tam metin yolunun sağlayıcıya göre ses üreticisi: mp3 baytları."""
+    """Tam metin yolunun sağlayıcıya göre ses üreticisi: mp3 baytları. Telaffuz sözlüğü burada uygulanır; hizalama
+    çağıranda asıl metinle yapılır."""
+    metin = telaffuz_uygula(metin)
     if A.SES_SAGLAYICI == "chatterbox":
         return chatterbox_ses_uret(metin)
     return genaipro_ses_uret(metin) if A.SES_SAGLAYICI == "genaipro" else ai33_ses_uret(metin)
@@ -207,7 +234,7 @@ def ai33_kredi():
 
 def _ai33(metin):
     import hizalama
-    ses = ai33_ses_uret(metin)
+    ses = ai33_ses_uret(telaffuz_uygula(metin))
     return ses, hizalama.kelime_zamanlari(ses, metin, DIL)
 
 
@@ -302,7 +329,7 @@ def genaipro_kredi():
 
 def _genaipro(metin):
     import hizalama
-    ses = genaipro_ses_uret(metin)
+    ses = genaipro_ses_uret(telaffuz_uygula(metin))
     return ses, hizalama.kelime_zamanlari(ses, metin, DIL)
 
 
@@ -433,5 +460,5 @@ def chatterbox_ses_uret(metin):
 
 def _chatterbox(metin):
     import hizalama
-    ses = chatterbox_ses_uret(metin)
+    ses = chatterbox_ses_uret(telaffuz_uygula(metin))
     return ses, hizalama.kelime_zamanlari(ses, metin, DIL)
