@@ -1,0 +1,122 @@
+{
+ "kimlik": "1956-07-30_Suez_Canal_Seized",
+ "yil": 1956,
+ "baslik": "Universal Newsreel: Suez Canal Seized By Egyptians (30.7.1956)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1956-07-30_Suez_Canal_Seized/1956-07-30_Suez_Canal_Seized_512kb.mp4",
+ "dosya": "https://archive.org/download/1956-07-30_Suez_Canal_Seized/1956-07-30_Suez_Canal_Seized.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 41.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 4.0,
+   "kare": "un560730/00000.5.jpg",
+   "parlaklik": 76.2,
+   "hareket": 4.9,
+   "aciklama": "Universal-International News title card 'Suez Canal Seized by Egyptians'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 5.0,
+   "son": 13.5,
+   "kare": "un560730/00005.0.jpg",
+   "parlaklik": 54.7,
+   "hareket": 22.7,
+   "aciklama": "Nasser speaking at microphones at night rally with festive lights, Alexandria (26 July 1956 nationalisation speech); seated crowd",
+   "etiketler": [
+    "nasser",
+    "speech",
+    "alexandria",
+    "nationalisation",
+    "crowd",
+    "egypt",
+    "microphone"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 14.5,
+   "son": 27.0,
+   "kare": "un560730/00014.5.jpg",
+   "parlaklik": 51.4,
+   "hareket": 16.4,
+   "aciklama": "Nasser speaking at microphones, applauding audience, Alexandria rally",
+   "etiketler": [
+    "nasser",
+    "speech",
+    "crowd",
+    "applause",
+    "egypt",
+    "nationalisation"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 28.0,
+   "son": 30.5,
+   "kare": "un560730/00028.0.jpg",
+   "parlaklik": 96.0,
+   "hareket": 8.2,
+   "aciklama": "Suez Canal port town seen from balcony, ships in the canal",
+   "etiketler": [
+    "suez canal",
+    "port",
+    "harbour",
+    "egypt",
+    "ships"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 31.5,
+   "son": 40.5,
+   "kare": "un560730/00031.5.jpg",
+   "parlaklik": 108.7,
+   "hareket": 19.2,
+   "aciklama": "Cargo stacked on quay, freighters passing through the Suez Canal",
+   "etiketler": [
+    "suez canal",
+    "ship",
+    "freighter",
+    "cargo",
+    "egypt"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  }
+ ],
+ "haric_aralik": [
+  [
+   0.5,
+   4.0
+  ]
+ ]
+}

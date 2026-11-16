@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "arsiv-masasi",
+      "runtimeExecutable": "C:/Users/Tekeli/Desktop/Youtube Pipeline-3/.venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "hat/panel/sunucu.py",
+        "--tarayici-yok"
+      ],
+      "port": 8765
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "gorunum-denemesi",
+ "konu": "Gorunum Denemesi",
+ "mod": "konu",
+ "olusturma": "2026-11-16 23:20",
+ "asama": "senaryo",
+ "durum": "onay_bekliyor",
+ "gecmis": [
+  "2026-11-16 23:23  senaryo: tamamlandı, onay bekliyor"
+ ],
+ "dil": "en",
+ "inceleme": {
+  "dosyalar": [
+   "senaryo_ozet.md",
+   "ses/"
+  ],
+  "toplam_sure": 53.8,
+  "uyarilar": [
+   "Anlatım hızı 158 kelime/dk (hedef 165–185)",
+   "Ortalama cümle 9.2 kelime (hedef 14–17)",
+   "Kısa yumruk cümle (≤6 kelime) oranı %54 (hedef %10–16)",
+   "Uzun cümle (≥25 kelime) oranı %0 (hedef %15–20)",
+   "İlk 60 sn: 8 kesme (hedef 14–16)",
+   "s03: atlanan cümle yüzünden sahne ayrı seslendirildi (108 karakter)"
+  ],
+  "sure_rapor": "Seslendirme: 698 karakter tek istek, ses 63 sn, hizalama (whisper, eşleşme %82) 46 sn",
+  "sure_sn": 165
+ }
+}

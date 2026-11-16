@@ -1,0 +1,217 @@
+{
+ "kimlik": "111-adc-8582",
+ "yil": 1950,
+ "baslik": "MacArthur at Yongpo; Turkish Troops and Refugees at Pyongyang, Dec 1950 (U.S. Army Signal Corps)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-adc-8582/111-adc-8582.mp4",
+ "dosya": "https://archive.org/download/111-adc-8582/111-adc-8582.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 491.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "korea1950tr/00000.5.jpg",
+   "parlaklik": 57.1,
+   "hareket": 14.7
+  },
+  {
+   "bas": 3.5,
+   "son": 5.5,
+   "kare": "korea1950tr/00003.5.jpg",
+   "parlaklik": 5.7,
+   "hareket": 1.4
+  },
+  {
+   "bas": 6.5,
+   "son": 7.0,
+   "kare": "korea1950tr/00006.5.jpg",
+   "parlaklik": 144.7,
+   "hareket": 6.9
+  },
+  {
+   "bas": 8.5,
+   "son": 10.0,
+   "kare": "korea1950tr/00008.5.jpg",
+   "parlaklik": 1.0,
+   "hareket": 15.3
+  },
+  {
+   "bas": 11.0,
+   "son": 111.0,
+   "kare": "korea1950tr/00011.0.jpg",
+   "parlaklik": 78.2,
+   "hareket": 11.6
+  },
+  {
+   "bas": 112.5,
+   "son": 203.0,
+   "kare": "korea1950tr/00112.5.jpg",
+   "parlaklik": 87.6,
+   "hareket": 10.8
+  },
+  {
+   "bas": 204.0,
+   "son": 227.0,
+   "kare": "korea1950tr/00204.0.jpg",
+   "parlaklik": 80.7,
+   "hareket": 11.1
+  },
+  {
+   "bas": 228.5,
+   "son": 251.0,
+   "kare": "korea1950tr/00228.5.jpg",
+   "parlaklik": 82.4,
+   "hareket": 7.9
+  },
+  {
+   "bas": 252.0,
+   "son": 260.0,
+   "kare": "korea1950tr/00252.0.jpg",
+   "parlaklik": 81.1,
+   "hareket": 5.9
+  },
+  {
+   "bas": 261.0,
+   "son": 265.0,
+   "kare": "korea1950tr/00261.0.jpg",
+   "parlaklik": 92.9,
+   "hareket": 7.7
+  },
+  {
+   "bas": 266.0,
+   "son": 271.0,
+   "kare": "korea1950tr/00266.0.jpg",
+   "parlaklik": 56.7,
+   "hareket": 4.7
+  },
+  {
+   "bas": 272.0,
+   "son": 293.5,
+   "kare": "korea1950tr/00272.0.jpg",
+   "parlaklik": 64.9,
+   "hareket": 4.7
+  },
+  {
+   "bas": 294.5,
+   "son": 305.0,
+   "kare": "korea1950tr/00294.5.jpg",
+   "parlaklik": 67.6,
+   "hareket": 7.1
+  },
+  {
+   "bas": 306.0,
+   "son": 307.5,
+   "kare": "korea1950tr/00306.0.jpg",
+   "parlaklik": 69.5,
+   "hareket": 6.4
+  },
+  {
+   "bas": 308.5,
+   "son": 308.5,
+   "kare": "korea1950tr/00308.5.jpg",
+   "parlaklik": 113.2,
+   "hareket": 2.5
+  },
+  {
+   "bas": 309.5,
+   "son": 309.5,
+   "kare": "korea1950tr/00309.5.jpg",
+   "parlaklik": 78.3,
+   "hareket": 2.6
+  },
+  {
+   "bas": 310.5,
+   "son": 358.5,
+   "kare": "korea1950tr/00310.5.jpg",
+   "parlaklik": 73.9,
+   "hareket": 7.4
+  },
+  {
+   "bas": 359.5,
+   "son": 365.0,
+   "kare": "korea1950tr/00359.5.jpg",
+   "parlaklik": 82.8,
+   "hareket": 10.2
+  },
+  {
+   "bas": 366.5,
+   "son": 366.5,
+   "kare": "korea1950tr/00366.5.jpg",
+   "parlaklik": 91.8,
+   "hareket": 8.1
+  },
+  {
+   "bas": 367.5,
+   "son": 369.0,
+   "kare": "korea1950tr/00367.5.jpg",
+   "parlaklik": 125.2,
+   "hareket": 2.0
+  },
+  {
+   "bas": 370.0,
+   "son": 393.0,
+   "kare": "korea1950tr/00370.0.jpg",
+   "parlaklik": 88.9,
+   "hareket": 3.2
+  },
+  {
+   "bas": 394.0,
+   "son": 407.5,
+   "kare": "korea1950tr/00394.0.jpg",
+   "parlaklik": 95.0,
+   "hareket": 7.6
+  },
+  {
+   "bas": 408.5,
+   "son": 419.0,
+   "kare": "korea1950tr/00408.5.jpg",
+   "parlaklik": 84.9,
+   "hareket": 8.5
+  },
+  {
+   "bas": 420.5,
+   "son": 431.5,
+   "kare": "korea1950tr/00420.5.jpg",
+   "parlaklik": 79.1,
+   "hareket": 10.7
+  },
+  {
+   "bas": 432.5,
+   "son": 480.5,
+   "kare": "korea1950tr/00432.5.jpg",
+   "parlaklik": 82.2,
+   "hareket": 6.6
+  },
+  {
+   "bas": 481.5,
+   "son": 483.0,
+   "kare": "korea1950tr/00481.5.jpg",
+   "parlaklik": 1.0,
+   "hareket": 27.3
+  },
+  {
+   "bas": 484.0,
+   "son": 487.5,
+   "kare": "korea1950tr/00484.0.jpg",
+   "parlaklik": 146.9,
+   "hareket": 5.9
+  },
+  {
+   "bas": 488.5,
+   "son": 490.5,
+   "kare": "korea1950tr/00488.5.jpg",
+   "parlaklik": 4.8,
+   "hareket": 1.1
+  }
+ ]
+}

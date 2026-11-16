@@ -1,0 +1,4090 @@
+{
+ "kimlik": "HERE_IS_GERMANY",
+ "yil": 1945,
+ "lisans": "Public domain (U.S. War Department)",
+ "baslik": "Here Is Germany (U.S. War Department, 1945)",
+ "katalog_url": "https://archive.org/download/HERE_IS_GERMANY/HERE_IS_GERMANY_512kb.mp4",
+ "dosya": "https://archive.org/download/HERE_IS_GERMANY/HERE_IS_GERMANY.mp4",
+ "sure": 3004.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 1.5,
+   "kare": "hereisgermany1945/00000.5.jpg",
+   "parlaklik": 15.1,
+   "hareket": 0.0,
+   "aciklama": "Schwarzbild am Filmanfang",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2.5,
+   "son": 23.0,
+   "kare": "hereisgermany1945/00002.5.jpg",
+   "parlaklik": 78.9,
+   "hareket": 20.9,
+   "aciklama": "Luftaufnahme einer Stadt mit Kuppelbau",
+   "etiketler": [
+    "luftaufnahme",
+    "totale",
+    "berlin"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 24.0,
+   "son": 25.5,
+   "kare": "hereisgermany1945/00024.0.jpg",
+   "parlaklik": 117.7,
+   "hareket": 10.6,
+   "aciklama": "Ausflugsdampfer auf dem Fluss unter Brückenbogen",
+   "etiketler": [
+    "schiff",
+    "freizeit"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 26.5,
+   "son": 33.5,
+   "kare": "hereisgermany1945/00026.5.jpg",
+   "parlaklik": 121.2,
+   "hareket": 24.9,
+   "aciklama": "Kaiser-Wilhelm-Denkmal am Deutschen Eck",
+   "etiketler": [
+    "totale"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 34.5,
+   "son": 34.5,
+   "kare": "hereisgermany1945/00034.5.jpg",
+   "parlaklik": 120.4,
+   "hareket": 8.0,
+   "aciklama": "Fassade von Schloss Sanssouci mit Inschrift",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 35.5,
+   "son": 36.0,
+   "kare": "hereisgermany1945/00035.5.jpg",
+   "parlaklik": 130.3,
+   "hareket": 7.8,
+   "aciklama": "Reichstagsgebäude Außenansicht",
+   "etiketler": [
+    "reichstag",
+    "berlin",
+    "totale"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Reichstagsgebäude von außen",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 37.0,
+   "son": 37.5,
+   "kare": "hereisgermany1945/00037.0.jpg",
+   "parlaklik": 182.0,
+   "hareket": 4.2,
+   "aciklama": "Viktoria auf der Siegessäule gegen Himmel",
+   "etiketler": [
+    "berlin"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 38.5,
+   "son": 39.0,
+   "kare": "hereisgermany1945/00038.5.jpg",
+   "parlaklik": 173.0,
+   "hareket": 4.5,
+   "aciklama": "Quadriga des Brandenburger Tors",
+   "etiketler": [
+    "berlin"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 40.0,
+   "son": 40.0,
+   "kare": "hereisgermany1945/00040.0.jpg",
+   "parlaklik": 100.7,
+   "hareket": 6.4,
+   "aciklama": "Reiterdenkmal mit Figurengruppe",
+   "etiketler": [],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 41.0,
+   "son": 95.5,
+   "kare": "hereisgermany1945/00041.0.jpg",
+   "parlaklik": 112.1,
+   "hareket": 37.2,
+   "aciklama": "Großer Schriftzug BERLIN aus der Luft",
+   "etiketler": [
+    "berlin",
+    "luftaufnahme",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Schrift im Bild",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 96.5,
+   "son": 97.0,
+   "kare": "hereisgermany1945/00096.5.jpg",
+   "parlaklik": 72.3,
+   "hareket": 7.8,
+   "aciklama": "Schulklasse, Kinder heben die Hände",
+   "etiketler": [
+    "kinder"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "El kaldıran sınıf, Hitler selamı olabilir; 1930'lar NS kültür/okul filmi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 98.0,
+   "son": 98.5,
+   "kare": "hereisgermany1945/00098.0.jpg",
+   "parlaklik": 89.8,
+   "hareket": 14.8,
+   "aciklama": "Frauen arbeiten am Schreibtisch am Fenster",
+   "etiketler": [
+    "frauen",
+    "buero"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 99.5,
+   "son": 115.5,
+   "kare": "hereisgermany1945/00099.5.jpg",
+   "parlaklik": 91.8,
+   "hareket": 40.3,
+   "aciklama": "Junge bastelt mit Werkzeug",
+   "etiketler": [
+    "kinder",
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 116.5,
+   "son": 118.0,
+   "kare": "hereisgermany1945/00116.5.jpg",
+   "parlaklik": 87.3,
+   "hareket": 13.8,
+   "aciklama": "Blaskapelle, Tuba im Vordergrund",
+   "etiketler": [
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Üniformalı bando, büyük olasılıkla NS dönemi; NS kültür filmi / Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 119.0,
+   "son": 120.0,
+   "kare": "hereisgermany1945/00119.0.jpg",
+   "parlaklik": 83.4,
+   "hareket": 5.8,
+   "aciklama": "Uniformierte Blaskapelle spielt im Freien",
+   "etiketler": [
+    "militaer",
+    "marsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Üniformalı bando, büyük olasılıkla NS dönemi; NS kültür filmi / Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 121.0,
+   "son": 122.5,
+   "kare": "hereisgermany1945/00121.0.jpg",
+   "parlaklik": 107.2,
+   "hareket": 7.4,
+   "aciklama": "Nahaufnahme Tuba eines Musikers",
+   "etiketler": [
+    "nahaufnahme",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Üniformalı bando, büyük olasılıkla NS dönemi; NS kültür filmi / Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 123.5,
+   "son": 137.0,
+   "kare": "hereisgermany1945/00123.5.jpg",
+   "parlaklik": 113.4,
+   "hareket": 28.8,
+   "aciklama": "Mann dreht großes Rad an Holzgestell",
+   "etiketler": [
+    "arbeiter"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 138.0,
+   "son": 187.5,
+   "kare": "hereisgermany1945/00138.0.jpg",
+   "parlaklik": 187.5,
+   "hareket": 41.3,
+   "aciklama": "Mann gegen hellen Himmel, Untersicht",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Gökyüzüne karşı kahramanca alt açı, tipik NS film estetiği; NS kültür filmi / RAD filmi? (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 188.5,
+   "son": 195.5,
+   "kare": "hereisgermany1945/00188.5.jpg",
+   "parlaklik": 76.8,
+   "hareket": 29.8,
+   "aciklama": "Menschen an einem Tor, Frau mit Kind",
+   "etiketler": [
+    "menschenmenge",
+    "frauen",
+    "kinder"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 196.5,
+   "son": 211.0,
+   "kare": "hereisgermany1945/00196.5.jpg",
+   "parlaklik": 109.7,
+   "hareket": 29.0,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 212.0,
+   "son": 213.5,
+   "kare": "hereisgermany1945/00212.0.jpg",
+   "parlaklik": 97.3,
+   "hareket": 15.6,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 214.5,
+   "son": 225.5,
+   "kare": "hereisgermany1945/00214.5.jpg",
+   "parlaklik": 108.3,
+   "hareket": 26.4,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 226.5,
+   "son": 233.0,
+   "kare": "hereisgermany1945/00226.5.jpg",
+   "parlaklik": 111.1,
+   "hareket": 23.9,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 234.0,
+   "son": 234.5,
+   "kare": "hereisgermany1945/00234.0.jpg",
+   "parlaklik": 107.6,
+   "hareket": 6.8,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 235.5,
+   "son": 241.0,
+   "kare": "hereisgermany1945/00235.5.jpg",
+   "parlaklik": 116.6,
+   "hareket": 30.8,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 242.0,
+   "son": 242.5,
+   "kare": "hereisgermany1945/00242.0.jpg",
+   "parlaklik": 108.3,
+   "hareket": 7.0,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 243.5,
+   "son": 244.0,
+   "kare": "hereisgermany1945/00243.5.jpg",
+   "parlaklik": 102.2,
+   "hareket": 8.3,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 245.0,
+   "son": 246.0,
+   "kare": "hereisgermany1945/00245.0.jpg",
+   "parlaklik": 81.2,
+   "hareket": 4.2,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 247.0,
+   "son": 247.5,
+   "kare": "hereisgermany1945/00247.0.jpg",
+   "parlaklik": 84.8,
+   "hareket": 6.3,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 248.5,
+   "son": 249.5,
+   "kare": "hereisgermany1945/00248.5.jpg",
+   "parlaklik": 99.8,
+   "hareket": 4.5,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 250.5,
+   "son": 251.5,
+   "kare": "hereisgermany1945/00250.5.jpg",
+   "parlaklik": 82.6,
+   "hareket": 13.2,
+   "aciklama": "Ausgemergelter KZ-Häftling 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 252.5,
+   "son": 253.5,
+   "kare": "hereisgermany1945/00252.5.jpg",
+   "parlaklik": 136.8,
+   "hareket": 14.9,
+   "aciklama": "Ausgemergelter Junge vor Mauer, KZ 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 254.5,
+   "son": 290.5,
+   "kare": "hereisgermany1945/00254.5.jpg",
+   "parlaklik": 121.7,
+   "hareket": 26.5,
+   "aciklama": "Kranker Häftling auf Trage, KZ 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 291.5,
+   "son": 292.0,
+   "kare": "hereisgermany1945/00291.5.jpg",
+   "parlaklik": 86.0,
+   "hareket": 9.3,
+   "aciklama": "Krematoriumsofen mit Asche",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 293.0,
+   "son": 294.0,
+   "kare": "hereisgermany1945/00293.0.jpg",
+   "parlaklik": 130.0,
+   "hareket": 3.5,
+   "aciklama": "Haufen aus Knochen und Kleidung",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 295.0,
+   "son": 298.0,
+   "kare": "hereisgermany1945/00295.0.jpg",
+   "parlaklik": 86.1,
+   "hareket": 6.8,
+   "aciklama": "Dunkler Raum, Tür im KZ",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 299.0,
+   "son": 318.0,
+   "kare": "hereisgermany1945/00299.0.jpg",
+   "parlaklik": 91.3,
+   "hareket": 35.6,
+   "aciklama": "Schuhberg im Konzentrationslager",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 319.0,
+   "son": 349.0,
+   "kare": "hereisgermany1945/00319.0.jpg",
+   "parlaklik": 86.1,
+   "hareket": 32.1,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 350.0,
+   "son": 351.0,
+   "kare": "hereisgermany1945/00350.0.jpg",
+   "parlaklik": 85.5,
+   "hareket": 5.7,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 352.0,
+   "son": 352.5,
+   "kare": "hereisgermany1945/00352.0.jpg",
+   "parlaklik": 105.3,
+   "hareket": 7.3,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 353.5,
+   "son": 354.5,
+   "kare": "hereisgermany1945/00353.5.jpg",
+   "parlaklik": 102.1,
+   "hareket": 4.5,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 355.5,
+   "son": 360.5,
+   "kare": "hereisgermany1945/00355.5.jpg",
+   "parlaklik": 125.1,
+   "hareket": 23.7,
+   "aciklama": "Leichen im befreiten Konzentrationslager 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 361.5,
+   "son": 362.0,
+   "kare": "hereisgermany1945/00361.5.jpg",
+   "parlaklik": 106.9,
+   "hareket": 5.1,
+   "aciklama": "Amerikanischer Sanitäter bei Leichen",
+   "etiketler": [
+    "soldaten",
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 363.0,
+   "son": 408.0,
+   "kare": "hereisgermany1945/00363.0.jpg",
+   "parlaklik": 110.6,
+   "hareket": 38.0,
+   "aciklama": "Menschen vor Baracken mit Rauch, KZ",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 409.0,
+   "son": 410.0,
+   "kare": "hereisgermany1945/00409.0.jpg",
+   "parlaklik": 123.6,
+   "hareket": 13.7,
+   "aciklama": "Deutscher Soldat mit Stahlhelm vor Fahne",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Fahne am Bildrand",
+   "propaganda": "evet",
+   "propaganda_neden": "NS sembollü, kahramanlaştırılmış asker yakın çekimi; NS-Wochenschau / sefer filmi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 411.0,
+   "son": 411.5,
+   "kare": "hereisgermany1945/00411.0.jpg",
+   "parlaklik": 107.5,
+   "hareket": 23.9,
+   "aciklama": "Soldat mit SS-Runen am Stahlhelm",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "NS sembollü, kahramanlaştırılmış asker yakın çekimi; NS-Wochenschau / sefer filmi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 412.5,
+   "son": 415.0,
+   "kare": "hereisgermany1945/00412.5.jpg",
+   "parlaklik": 62.6,
+   "hareket": 19.9,
+   "aciklama": "Dunkles Gesicht im Schatten",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "44–47 asker yakın çekim dizisinin parçası; NS-Wochenschau"
+  },
+  {
+   "bas": 416.0,
+   "son": 416.5,
+   "kare": "hereisgermany1945/00416.0.jpg",
+   "parlaklik": 114.1,
+   "hareket": 9.6,
+   "aciklama": "Junger Wehrmachtsoldat mit Stahlhelm, Nahaufnahme",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "Kahramanlaştırılmış Wehrmacht yakın çekimi; NS-Wochenschau / sefer filmi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 417.5,
+   "son": 426.5,
+   "kare": "hereisgermany1945/00417.5.jpg",
+   "parlaklik": 83.2,
+   "hareket": 32.5,
+   "aciklama": "Amerikanische Zivilisten in einem Raum",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 427.5,
+   "son": 428.5,
+   "kare": "hereisgermany1945/00427.5.jpg",
+   "parlaklik": 75.2,
+   "hareket": 7.3,
+   "aciklama": "Admiral Nimitz mit Namenseinblendung",
+   "etiketler": [
+    "ausland",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 429.5,
+   "son": 430.5,
+   "kare": "hereisgermany1945/00429.5.jpg",
+   "parlaklik": 68.0,
+   "hareket": 3.9,
+   "aciklama": "Henry J. Kaiser mit Namenseinblendung",
+   "etiketler": [
+    "ausland",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 431.5,
+   "son": 437.5,
+   "kare": "hereisgermany1945/00431.5.jpg",
+   "parlaklik": 134.3,
+   "hareket": 27.3,
+   "aciklama": "Amerikaner im Flur",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 438.5,
+   "son": 439.5,
+   "kare": "hereisgermany1945/00438.5.jpg",
+   "parlaklik": 112.7,
+   "hareket": 6.3,
+   "aciklama": "Amerikanisches Haus, Soldat davor",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 440.5,
+   "son": 449.5,
+   "kare": "hereisgermany1945/00440.5.jpg",
+   "parlaklik": 144.0,
+   "hareket": 19.1,
+   "aciklama": "Segelschiff auf dem Meer",
+   "etiketler": [
+    "schiff",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 450.5,
+   "son": 456.0,
+   "kare": "hereisgermany1945/00450.5.jpg",
+   "parlaklik": 90.6,
+   "hareket": 7.8,
+   "aciklama": "Text der Gettysburg-Rede",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 457.5,
+   "son": 457.5,
+   "kare": "hereisgermany1945/00457.5.jpg",
+   "parlaklik": 96.8,
+   "hareket": 6.4,
+   "aciklama": "Amerikanischer Kirchturm",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 458.5,
+   "son": 459.5,
+   "kare": "hereisgermany1945/00458.5.jpg",
+   "parlaklik": 77.3,
+   "hareket": 5.6,
+   "aciklama": "Gottesdienstbesucher in einer Kirche",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 460.5,
+   "son": 461.5,
+   "kare": "hereisgermany1945/00460.5.jpg",
+   "parlaklik": 74.1,
+   "hareket": 3.4,
+   "aciklama": "Kirchenfenster mit Kreuz",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 462.5,
+   "son": 463.0,
+   "kare": "hereisgermany1945/00462.5.jpg",
+   "parlaklik": 133.8,
+   "hareket": 6.9,
+   "aciklama": "Kirchturm in Untersicht",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 464.0,
+   "son": 492.5,
+   "kare": "hereisgermany1945/00464.0.jpg",
+   "parlaklik": 134.1,
+   "hareket": 36.4,
+   "aciklama": "Arzt behandelt Patienten",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 493.5,
+   "son": 499.5,
+   "kare": "hereisgermany1945/00493.5.jpg",
+   "parlaklik": 66.1,
+   "hareket": 7.4,
+   "aciklama": "Soldat mit Stahlhelm, dunkle Nahaufnahme",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "inszenierte Nahaufnahme",
+   "propaganda": "supheli",
+   "propaganda_neden": "Sahnelenmiş çelik miğfer yakın çekimi; NS uzun metraj filmi ya da Wochenschau (ör. sefer filmi)"
+  },
+  {
+   "bas": 500.5,
+   "son": 502.0,
+   "kare": "hereisgermany1945/00500.5.jpg",
+   "parlaklik": 82.7,
+   "hareket": 8.5,
+   "aciklama": "Soldat mit Stahlhelm im Profil, Nahaufnahme",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "inszenierte Nahaufnahme",
+   "propaganda": "supheli",
+   "propaganda_neden": "Sahnelenmiş çelik miğfer yakın çekimi; NS uzun metraj filmi ya da Wochenschau (ör. sefer filmi)"
+  },
+  {
+   "bas": 503.0,
+   "son": 505.0,
+   "kare": "hereisgermany1945/00503.0.jpg",
+   "parlaklik": 80.7,
+   "hareket": 7.3,
+   "aciklama": "Junger Soldat im Profil, Nahaufnahme",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "inszenierte Nahaufnahme",
+   "propaganda": "supheli",
+   "propaganda_neden": "Sahnelenmiş çelik miğfer yakın çekimi; NS uzun metraj filmi ya da Wochenschau (ör. sefer filmi)"
+  },
+  {
+   "bas": 506.0,
+   "son": 510.5,
+   "kare": "hereisgermany1945/00506.0.jpg",
+   "parlaklik": 101.0,
+   "hareket": 8.6,
+   "aciklama": "Soldat mit Stahlhelm, Gesicht im Licht",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "inszenierte Nahaufnahme",
+   "propaganda": "supheli",
+   "propaganda_neden": "Sahnelenmiş çelik miğfer yakın çekimi; NS uzun metraj filmi ya da Wochenschau (ör. sefer filmi)"
+  },
+  {
+   "bas": 511.5,
+   "son": 525.0,
+   "kare": "hereisgermany1945/00511.5.jpg",
+   "parlaklik": 125.6,
+   "hareket": 21.7,
+   "aciklama": "Preußische Soldaten im Stechschritt bei Parade",
+   "etiketler": [
+    "soldaten",
+    "militaer",
+    "marsch"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Kaiserzeit",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 526.0,
+   "son": 533.5,
+   "kare": "hereisgermany1945/00526.0.jpg",
+   "parlaklik": 101.9,
+   "hareket": 25.2,
+   "aciklama": "Kolonne marschierender Soldaten",
+   "etiketler": [
+    "soldaten",
+    "marsch",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Çelik miğferli yürüyüş kolu, Wehrmacht geçidi olabilir; NS-Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 534.5,
+   "son": 536.0,
+   "kare": "hereisgermany1945/00534.5.jpg",
+   "parlaklik": 147.3,
+   "hareket": 3.0,
+   "aciklama": "Porträt Kaiser Wilhelm II.",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 537.0,
+   "son": 547.5,
+   "kare": "hereisgermany1945/00537.0.jpg",
+   "parlaklik": 141.6,
+   "hareket": 25.0,
+   "aciklama": "US-Zeitung: Huns kill civilians in Belgium",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 548.5,
+   "son": 581.0,
+   "kare": "hereisgermany1945/00548.5.jpg",
+   "parlaklik": 73.8,
+   "hareket": 26.2,
+   "aciklama": "Masse marschierender Soldaten",
+   "etiketler": [
+    "soldaten",
+    "marsch",
+    "militaer",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Toplu asker yürüyüşü; Reichsparteitag / Wehrmacht geçidi olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 582.5,
+   "son": 587.5,
+   "kare": "hereisgermany1945/00582.5.jpg",
+   "parlaklik": 92.9,
+   "hareket": 4.9,
+   "aciklama": "Spielfilmszene: Herren in Kostümen am Tisch",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Tarihî kostüm filmi; NS uzun metrajı olabilir (Fridericus filmleri, Der große König 1942)"
+  },
+  {
+   "bas": 588.5,
+   "son": 592.0,
+   "kare": "hereisgermany1945/00588.5.jpg",
+   "parlaklik": 46.0,
+   "hareket": 3.5,
+   "aciklama": "Spielfilmszene: Versammlung im Saal",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Tarihî kostüm filmi; NS uzun metrajı olabilir (Fridericus filmleri, Der große König 1942)"
+  },
+  {
+   "bas": 593.0,
+   "son": 614.0,
+   "kare": "hereisgermany1945/00593.0.jpg",
+   "parlaklik": 83.0,
+   "hareket": 18.9,
+   "aciklama": "Spielfilmszene: Offiziere im 18. Jahrhundert",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Tarihî kostüm filmi; NS uzun metrajı olabilir (Fridericus filmleri, Der große König 1942)"
+  },
+  {
+   "bas": 615.0,
+   "son": 619.0,
+   "kare": "hereisgermany1945/00615.0.jpg",
+   "parlaklik": 88.9,
+   "hareket": 4.5,
+   "aciklama": "Historische Garde-Parade im Schlosshof",
+   "etiketler": [
+    "soldaten",
+    "militaer",
+    "marsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Tarihî kostüm filmi; NS uzun metrajı olabilir (Fridericus filmleri, Der große König 1942)"
+  },
+  {
+   "bas": 620.0,
+   "son": 623.0,
+   "kare": "hereisgermany1945/00620.0.jpg",
+   "parlaklik": 72.1,
+   "hareket": 7.0,
+   "aciklama": "Spielfilmszene: Hofstaat in Kostümen",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Tarihî kostüm filmi; NS uzun metrajı olabilir (Fridericus filmleri, Der große König 1942)"
+  },
+  {
+   "bas": 624.5,
+   "son": 651.5,
+   "kare": "hereisgermany1945/00624.5.jpg",
+   "parlaklik": 56.0,
+   "hareket": 26.9,
+   "aciklama": "Reitersilhouette im Dunkeln",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 652.5,
+   "son": 762.5,
+   "kare": "hereisgermany1945/00652.5.jpg",
+   "parlaklik": 79.0,
+   "hareket": 25.6,
+   "aciklama": "Spielfilm-Schlachtszene im Rauch",
+   "etiketler": [
+    "krieg"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Kurgu film savaş sahnesi; NS uzun metrajı olabilir (Fridericus / Kolberg)"
+  },
+  {
+   "bas": 763.5,
+   "son": 766.5,
+   "kare": "hereisgermany1945/00763.5.jpg",
+   "parlaklik": 84.4,
+   "hareket": 3.7,
+   "aciklama": "Gemälde eines preußischen Generals",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 768.0,
+   "son": 771.0,
+   "kare": "hereisgermany1945/00768.0.jpg",
+   "parlaklik": 76.9,
+   "hareket": 2.7,
+   "aciklama": "Gerahmtes Porträt Clausewitz",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 772.0,
+   "son": 774.0,
+   "kare": "hereisgermany1945/00772.0.jpg",
+   "parlaklik": 41.1,
+   "hareket": 10.8,
+   "aciklama": "Buch „Vom Kriege“ von Clausewitz",
+   "etiketler": [
+    "text",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 775.0,
+   "son": 791.5,
+   "kare": "hereisgermany1945/00775.0.jpg",
+   "parlaklik": 102.6,
+   "hareket": 6.8,
+   "aciklama": "Aufgeschlagene Buchseite mit Text",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 793.0,
+   "son": 800.5,
+   "kare": "hereisgermany1945/00793.0.jpg",
+   "parlaklik": 64.3,
+   "hareket": 12.0,
+   "aciklama": "Menschenmenge in einem Saal",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 801.5,
+   "son": 815.0,
+   "kare": "hereisgermany1945/00801.5.jpg",
+   "parlaklik": 62.1,
+   "hareket": 14.3,
+   "aciklama": "Spielfilmszene: Herren im Gehrock",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Bismarck kurgu film sahnesi; NS filmi „Bismarck“ (1940, Liebeneiner) olabilir"
+  },
+  {
+   "bas": 816.0,
+   "son": 837.5,
+   "kare": "hereisgermany1945/00816.0.jpg",
+   "parlaklik": 59.5,
+   "hareket": 17.0,
+   "aciklama": "Pferd im Dunkeln",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 838.5,
+   "son": 856.0,
+   "kare": "hereisgermany1945/00838.5.jpg",
+   "parlaklik": 108.1,
+   "hareket": 18.5,
+   "aciklama": "Frauen in langen Mänteln auf der Straße",
+   "etiketler": [
+    "frauen",
+    "strasse",
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 857.0,
+   "son": 867.0,
+   "kare": "hereisgermany1945/00857.0.jpg",
+   "parlaklik": 86.1,
+   "hareket": 11.2,
+   "aciklama": "Bismarck-Darsteller in Uniform",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Bismarck kurgu film sahnesi; NS filmi „Bismarck“ (1940, Liebeneiner) olabilir"
+  },
+  {
+   "bas": 868.5,
+   "son": 900.0,
+   "kare": "hereisgermany1945/00868.5.jpg",
+   "parlaklik": 96.4,
+   "hareket": 13.4,
+   "aciklama": "Bismarck-Zitat „Blut und Eisen“ als Text",
+   "etiketler": [
+    "text",
+    "zwischentitel"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 901.0,
+   "son": 903.0,
+   "kare": "hereisgermany1945/00901.0.jpg",
+   "parlaklik": 68.4,
+   "hareket": 13.5,
+   "aciklama": "Spielfilmszene: Rede im Parlament",
+   "etiketler": [
+    "parlament",
+    "rede"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Bismarck kurgu film sahnesi; NS filmi „Bismarck“ (1940, Liebeneiner) olabilir"
+  },
+  {
+   "bas": 904.0,
+   "son": 1022.5,
+   "kare": "hereisgermany1945/00904.0.jpg",
+   "parlaklik": 86.5,
+   "hareket": 27.1,
+   "aciklama": "Spielfilmszene: Festsaal mit Uniformierten",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Bismarck kurgu film sahnesi; NS filmi „Bismarck“ (1940, Liebeneiner) olabilir"
+  },
+  {
+   "bas": 1023.5,
+   "son": 1025.5,
+   "kare": "hereisgermany1945/01023.5.jpg",
+   "parlaklik": 135.7,
+   "hareket": 5.8,
+   "aciklama": "Quadriga als Silhouette gegen Himmel",
+   "etiketler": [
+    "berlin"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1026.5,
+   "son": 1027.0,
+   "kare": "hereisgermany1945/01026.5.jpg",
+   "parlaklik": 99.0,
+   "hareket": 5.4,
+   "aciklama": "Freiheitsglocke in Philadelphia",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1028.0,
+   "son": 1029.0,
+   "kare": "hereisgermany1945/01028.0.jpg",
+   "parlaklik": 136.4,
+   "hareket": 6.7,
+   "aciklama": "Magna-Carta-Dokument",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1030.0,
+   "son": 1033.0,
+   "kare": "hereisgermany1945/01030.0.jpg",
+   "parlaklik": 96.9,
+   "hareket": 3.0,
+   "aciklama": "Wappen Liberté Egalité Fraternité",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1034.0,
+   "son": 1035.0,
+   "kare": "hereisgermany1945/01034.0.jpg",
+   "parlaklik": 46.8,
+   "hareket": 2.4,
+   "aciklama": "Freiheitsstatue als Silhouette",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1036.0,
+   "son": 1061.0,
+   "kare": "hereisgermany1945/01036.0.jpg",
+   "parlaklik": 98.0,
+   "hareket": 24.4,
+   "aciklama": "Jubelnde Menschenmenge",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Dönemi belirsiz coşkulu kalabalık; Wochenschau'dan NS mitingi olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 1062.0,
+   "son": 1063.5,
+   "kare": "hereisgermany1945/01062.0.jpg",
+   "parlaklik": 75.4,
+   "hareket": 8.8,
+   "aciklama": "Fabrikhalle mit Maschinen",
+   "etiketler": [
+    "fabrik",
+    "maschine",
+    "industrie"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1064.5,
+   "son": 1065.5,
+   "kare": "hereisgermany1945/01064.5.jpg",
+   "parlaklik": 102.6,
+   "hareket": 9.5,
+   "aciklama": "Große Schwungräder einer Maschine",
+   "etiketler": [
+    "maschine",
+    "industrie",
+    "fabrik"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1066.5,
+   "son": 1067.5,
+   "kare": "hereisgermany1945/01066.5.jpg",
+   "parlaklik": 107.2,
+   "hareket": 9.6,
+   "aciklama": "Hafen mit Frachtschiff und Kränen",
+   "etiketler": [
+    "hafen",
+    "schiff",
+    "industrie"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1068.5,
+   "son": 1069.0,
+   "kare": "hereisgermany1945/01068.5.jpg",
+   "parlaklik": 109.0,
+   "hareket": 8.9,
+   "aciklama": "Schlepper und Dampfer im Hafen",
+   "etiketler": [
+    "hafen",
+    "schiff"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1070.0,
+   "son": 1072.0,
+   "kare": "hereisgermany1945/01070.0.jpg",
+   "parlaklik": 147.7,
+   "hareket": 10.2,
+   "aciklama": "Hafenbecken mit Dampfern",
+   "etiketler": [
+    "hafen",
+    "schiff"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1073.0,
+   "son": 1110.5,
+   "kare": "hereisgermany1945/01073.0.jpg",
+   "parlaklik": 107.1,
+   "hareket": 22.1,
+   "aciklama": "Bauernhaus auf dem Land mit Garten",
+   "etiketler": [
+    "dorf",
+    "landwirtschaft",
+    "natur"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": "",
+   "not": "tek plan değil: bira içen adam, tersane, bağ, öküz, köy evi, kalabalık"
+  },
+  {
+   "bas": 1111.5,
+   "son": 1119.0,
+   "kare": "hereisgermany1945/01111.5.jpg",
+   "parlaklik": 93.6,
+   "hareket": 11.4,
+   "aciklama": "Schreiende Gesichter, Nahaufnahme",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich Spielfilm",
+   "propaganda": "supheli",
+   "propaganda_neden": "Bağıran kitle yakın çekim; NS uzun metrajı olabilir"
+  },
+  {
+   "bas": 1120.0,
+   "son": 1188.0,
+   "kare": "hereisgermany1945/01120.0.jpg",
+   "parlaklik": 99.4,
+   "hareket": 21.2,
+   "aciklama": "Animierte Karte Deutschlands mit Linien",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1189.0,
+   "son": 1191.0,
+   "kare": "hereisgermany1945/01189.0.jpg",
+   "parlaklik": 74.0,
+   "hareket": 10.1,
+   "aciklama": "Männer mit Mützen im Gespräch",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1192.0,
+   "son": 1193.0,
+   "kare": "hereisgermany1945/01192.0.jpg",
+   "parlaklik": 95.5,
+   "hareket": 7.0,
+   "aciklama": "Männergesicht im Profil, Nahaufnahme",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1194.0,
+   "son": 1195.5,
+   "kare": "hereisgermany1945/01194.0.jpg",
+   "parlaklik": 101.6,
+   "hareket": 11.6,
+   "aciklama": "Offiziere am Tisch beim Gespräch",
+   "etiketler": [
+    "militaer",
+    "soldaten"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1196.5,
+   "son": 1208.5,
+   "kare": "hereisgermany1945/01196.5.jpg",
+   "parlaklik": 93.4,
+   "hareket": 21.4,
+   "aciklama": "Deutsche Generäle im Ersten Weltkrieg",
+   "etiketler": [
+    "militaer",
+    "soldaten"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Heerführung 1914-18, evtl. Hindenburg",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1209.5,
+   "son": 1211.0,
+   "kare": "hereisgermany1945/01209.5.jpg",
+   "parlaklik": 50.8,
+   "hareket": 5.4,
+   "aciklama": "Schiffsgeschütze im Dunkeln",
+   "etiketler": [
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1213.0,
+   "son": 1217.5,
+   "kare": "hereisgermany1945/01213.0.jpg",
+   "parlaklik": 163.6,
+   "hareket": 6.9,
+   "aciklama": "Preußischer Adler als Skulptur",
+   "etiketler": [],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1219.0,
+   "son": 1222.0,
+   "kare": "hereisgermany1945/01219.0.jpg",
+   "parlaklik": 87.7,
+   "hareket": 2.9,
+   "aciklama": "Porträt Kaiser Wilhelm II. in Uniform",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1223.5,
+   "son": 1273.5,
+   "kare": "hereisgermany1945/01223.5.jpg",
+   "parlaklik": 88.6,
+   "hareket": 18.9,
+   "aciklama": "Texttafel über Kaiserporträt",
+   "etiketler": [
+    "text",
+    "zwischentitel"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1274.5,
+   "son": 1286.5,
+   "kare": "hereisgermany1945/01274.5.jpg",
+   "parlaklik": 71.5,
+   "hareket": 24.5,
+   "aciklama": "Kaiser und Offiziere auf Freitreppe",
+   "etiketler": [
+    "militaer",
+    "soldaten"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1287.5,
+   "son": 1287.5,
+   "kare": "hereisgermany1945/01287.5.jpg",
+   "parlaklik": 110.0,
+   "hareket": 78.7,
+   "aciklama": "Karikaturhafte Spielfilmszene",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Spielfilm",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1289.0,
+   "son": 1290.5,
+   "kare": "hereisgermany1945/01289.0.jpg",
+   "parlaklik": 99.7,
+   "hareket": 3.6,
+   "aciklama": "US-Zeitung: Attentat von Sarajevo",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1291.5,
+   "son": 1293.0,
+   "kare": "hereisgermany1945/01291.5.jpg",
+   "parlaklik": 96.5,
+   "hareket": 6.1,
+   "aciklama": "US-Zeitung: Ultimatum an Serbien",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1294.0,
+   "son": 1295.5,
+   "kare": "hereisgermany1945/01294.0.jpg",
+   "parlaklik": 93.4,
+   "hareket": 3.3,
+   "aciklama": "US-Zeitung: Germany backs Austrian demands",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1297.0,
+   "son": 1299.5,
+   "kare": "hereisgermany1945/01297.0.jpg",
+   "parlaklik": 88.4,
+   "hareket": 29.0,
+   "aciklama": "US-Zeitung: Kaiser calls up army",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1300.5,
+   "son": 1354.0,
+   "kare": "hereisgermany1945/01300.5.jpg",
+   "parlaklik": 78.5,
+   "hareket": 33.4,
+   "aciklama": "Frau mit Kaiserbild und Orden",
+   "etiketler": [
+    "frauen"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich inszeniert",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1355.0,
+   "son": 1358.0,
+   "kare": "hereisgermany1945/01355.0.jpg",
+   "parlaklik": 74.2,
+   "hareket": 27.8,
+   "aciklama": "Marschierende Soldaten 1914",
+   "etiketler": [
+    "soldaten",
+    "marsch",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1359.0,
+   "son": 1376.5,
+   "kare": "hereisgermany1945/01359.0.jpg",
+   "parlaklik": 76.7,
+   "hareket": 29.3,
+   "aciklama": "Soldaten mit Pickelhaube in jubelnder Menge",
+   "etiketler": [
+    "soldaten",
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Kriegsbeginn 1914",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1378.0,
+   "son": 1381.0,
+   "kare": "hereisgermany1945/01378.0.jpg",
+   "parlaklik": 116.7,
+   "hareket": 4.6,
+   "aciklama": "US-Zeitung: Germans start gas warfare",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1382.0,
+   "son": 1385.5,
+   "kare": "hereisgermany1945/01382.0.jpg",
+   "parlaklik": 78.3,
+   "hareket": 16.2,
+   "aciklama": "Soldaten mit Gasmasken am Geschütz",
+   "etiketler": [
+    "soldaten",
+    "krieg",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Erster Weltkrieg",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1386.5,
+   "son": 1387.0,
+   "kare": "hereisgermany1945/01386.5.jpg",
+   "parlaklik": 100.6,
+   "hareket": 18.4,
+   "aciklama": "Geschütz feuert im Gelände",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1388.5,
+   "son": 1392.0,
+   "kare": "hereisgermany1945/01388.5.jpg",
+   "parlaklik": 112.8,
+   "hareket": 4.7,
+   "aciklama": "US-Zeitung: unbeschränkter U-Boot-Krieg",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1393.0,
+   "son": 1406.0,
+   "kare": "hereisgermany1945/01393.0.jpg",
+   "parlaklik": 109.6,
+   "hareket": 29.8,
+   "aciklama": "Schlachtszene mit Einblendung 1870",
+   "etiketler": [
+    "krieg",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1407.0,
+   "son": 1408.5,
+   "kare": "hereisgermany1945/01407.0.jpg",
+   "parlaklik": 152.2,
+   "hareket": 36.6,
+   "aciklama": "Soldaten-Silhouetten im Gefecht",
+   "etiketler": [
+    "krieg",
+    "soldaten"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Erster Weltkrieg",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1409.5,
+   "son": 1427.5,
+   "kare": "hereisgermany1945/01409.5.jpg",
+   "parlaklik": 85.7,
+   "hareket": 13.4,
+   "aciklama": "Wilson-Zitat als Texttafel",
+   "etiketler": [
+    "text",
+    "zwischentitel"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1429.0,
+   "son": 1430.5,
+   "kare": "hereisgermany1945/01429.0.jpg",
+   "parlaklik": 95.2,
+   "hareket": 19.5,
+   "aciklama": "Schiff auf See mit Rauch",
+   "etiketler": [
+    "schiff",
+    "krieg"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1431.5,
+   "son": 1465.5,
+   "kare": "hereisgermany1945/01431.5.jpg",
+   "parlaklik": 69.1,
+   "hareket": 28.8,
+   "aciklama": "Riesige Soldatenmasse",
+   "etiketler": [
+    "soldaten",
+    "militaer",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Dev asker düzeni; 1914 yerine Reichsparteitag / Wehrmacht geçidi olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 1466.5,
+   "son": 1495.0,
+   "kare": "hereisgermany1945/01466.5.jpg",
+   "parlaklik": 113.2,
+   "hareket": 23.9,
+   "aciklama": "Geschützrohr im Rauch",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1496.0,
+   "son": 1514.5,
+   "kare": "hereisgermany1945/01496.0.jpg",
+   "parlaklik": 84.0,
+   "hareket": 28.4,
+   "aciklama": "Unscharfe Bewegung eines Soldaten",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1515.5,
+   "son": 1551.5,
+   "kare": "hereisgermany1945/01515.5.jpg",
+   "parlaklik": 71.4,
+   "hareket": 22.9,
+   "aciklama": "Offiziere grüßen, Truppenbesuch",
+   "etiketler": [
+    "soldaten",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1552.5,
+   "son": 1560.0,
+   "kare": "hereisgermany1945/01552.5.jpg",
+   "parlaklik": 95.1,
+   "hareket": 15.2,
+   "aciklama": "Staatsmänner mit Zylinder, US-Soldaten dahinter",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich Versailles 1919 (Ausland), ggf. nützlich",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1561.0,
+   "son": 1594.5,
+   "kare": "hereisgermany1945/01561.0.jpg",
+   "parlaklik": 78.3,
+   "hareket": 23.7,
+   "aciklama": "Riesige Menschenmenge auf einem Platz",
+   "etiketler": [
+    "menschenmenge",
+    "demonstration"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "ABD'de ateşkes kutlaması (Pershing) — Almanya değil",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1595.5,
+   "son": 1596.5,
+   "kare": "hereisgermany1945/01595.5.jpg",
+   "parlaklik": 92.3,
+   "hareket": 5.8,
+   "aciklama": "Politiker vor Hauseingang",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "evtl. Friedrich Ebert",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1597.5,
+   "son": 1598.5,
+   "kare": "hereisgermany1945/01597.5.jpg",
+   "parlaklik": 113.3,
+   "hareket": 5.9,
+   "aciklama": "Politiker mit Schnurrbart, Porträt",
+   "etiketler": [
+    "politiker",
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1599.5,
+   "son": 1602.0,
+   "kare": "hereisgermany1945/01599.5.jpg",
+   "parlaklik": 153.0,
+   "hareket": 7.3,
+   "aciklama": "Schwarz-Rot-Goldene Fahne weht",
+   "etiketler": [
+    "fahne"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "Fahne der Republik",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1603.0,
+   "son": 1628.0,
+   "kare": "hereisgermany1945/01603.0.jpg",
+   "parlaklik": 102.3,
+   "hareket": 25.6,
+   "aciklama": "Redner vor US-Flaggen",
+   "etiketler": [
+    "rede",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1629.0,
+   "son": 1630.0,
+   "kare": "hereisgermany1945/01629.0.jpg",
+   "parlaklik": 84.7,
+   "hareket": 4.7,
+   "aciklama": "Parlamentssitzung, Abgeordnete im Saal",
+   "etiketler": [
+    "parlament",
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "evtl. Nationalversammlung 1919",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1631.0,
+   "son": 1632.5,
+   "kare": "hereisgermany1945/01631.0.jpg",
+   "parlaklik": 85.2,
+   "hareket": 2.7,
+   "aciklama": "Delegierte an langem Konferenztisch",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "evtl. Friedensverhandlungen 1919",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1633.5,
+   "son": 1648.5,
+   "kare": "hereisgermany1945/01633.5.jpg",
+   "parlaklik": 85.5,
+   "hareket": 22.0,
+   "aciklama": "Würdenträger in Zylinder mit Schärpe",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1649.5,
+   "son": 1650.5,
+   "kare": "hereisgermany1945/01649.5.jpg",
+   "parlaklik": 79.0,
+   "hareket": 3.1,
+   "aciklama": "Publikum in einem Saal",
+   "etiketler": [
+    "menschenmenge",
+    "parlament"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1651.5,
+   "son": 1676.5,
+   "kare": "hereisgermany1945/01651.5.jpg",
+   "parlaklik": 156.2,
+   "hareket": 20.8,
+   "aciklama": "Quadriga mit Fahne",
+   "etiketler": [
+    "berlin",
+    "fahne"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "Brandenburger Tor, evtl. Revolution 1918",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1677.5,
+   "son": 1728.5,
+   "kare": "hereisgermany1945/01677.5.jpg",
+   "parlaklik": 88.6,
+   "hareket": 29.9,
+   "aciklama": "Menschenmenge vor Denkmal, Fahnen",
+   "etiketler": [
+    "menschenmenge",
+    "demonstration",
+    "berlin",
+    "fahne"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "Massenkundgebung in Berlin, evtl. 1918/19",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1729.5,
+   "son": 1731.0,
+   "kare": "hereisgermany1945/01729.5.jpg",
+   "parlaklik": 112.4,
+   "hareket": 10.3,
+   "aciklama": "Mann liest am Tisch",
+   "etiketler": [],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1732.0,
+   "son": 1760.0,
+   "kare": "hereisgermany1945/01732.0.jpg",
+   "parlaklik": 61.2,
+   "hareket": 20.6,
+   "aciklama": "Menge mit Hüten auf der Straße",
+   "etiketler": [
+    "menschenmenge",
+    "strasse"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1761.0,
+   "son": 1766.0,
+   "kare": "hereisgermany1945/01761.0.jpg",
+   "parlaklik": 95.7,
+   "hareket": 8.7,
+   "aciklama": "Männer in Mänteln vor Gebäude",
+   "etiketler": [
+    "menschenmenge",
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1767.0,
+   "son": 1768.0,
+   "kare": "hereisgermany1945/01767.0.jpg",
+   "parlaklik": 145.9,
+   "hareket": 14.0,
+   "aciklama": "Offiziere in Feldgrau stehen beisammen",
+   "etiketler": [
+    "soldaten",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1769.0,
+   "son": 1790.0,
+   "kare": "hereisgermany1945/01769.0.jpg",
+   "parlaklik": 71.4,
+   "hareket": 29.1,
+   "aciklama": "Männer mit Hüten in der Menge",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1791.0,
+   "son": 1791.5,
+   "kare": "hereisgermany1945/01791.0.jpg",
+   "parlaklik": 59.9,
+   "hareket": 10.2,
+   "aciklama": "Porträt Kaiser Wilhelm II.",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1792.5,
+   "son": 1801.5,
+   "kare": "hereisgermany1945/01792.5.jpg",
+   "parlaklik": 58.8,
+   "hareket": 18.0,
+   "aciklama": "Versammlung von Männern im Freien",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": true,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": "",
+   "not": "başında gamalı haçlı kartal heykeli (1793–1796 sn)"
+  },
+  {
+   "bas": 1802.5,
+   "son": 1809.0,
+   "kare": "hereisgermany1945/01802.5.jpg",
+   "parlaklik": 58.5,
+   "hareket": 29.0,
+   "aciklama": "Soldaten mit Mützen in der Menge",
+   "etiketler": [
+    "soldaten",
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1810.0,
+   "son": 1811.0,
+   "kare": "hereisgermany1945/01810.0.jpg",
+   "parlaklik": 144.8,
+   "hareket": 11.8,
+   "aciklama": "Kriegsschiff und Flugzeug auf See",
+   "etiketler": [
+    "schiff",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1812.0,
+   "son": 1813.5,
+   "kare": "hereisgermany1945/01812.0.jpg",
+   "parlaklik": 104.2,
+   "hareket": 4.8,
+   "aciklama": "Zerstörte Landschaft unter Brücke",
+   "etiketler": [
+    "ruinen"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1814.5,
+   "son": 1838.0,
+   "kare": "hereisgermany1945/01814.5.jpg",
+   "parlaklik": 89.4,
+   "hareket": 30.2,
+   "aciklama": "Soldaten marschieren durch Straße",
+   "etiketler": [
+    "soldaten",
+    "marsch",
+    "strasse",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "Truppen in der Stadt, evtl. Freikorps",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1839.0,
+   "son": 1841.0,
+   "kare": "hereisgermany1945/01839.0.jpg",
+   "parlaklik": 77.6,
+   "hareket": 4.5,
+   "aciklama": "Konferenz am Tisch, Delegierte",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "evtl. Völkerbund/Ausland",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1842.0,
+   "son": 1843.0,
+   "kare": "hereisgermany1945/01842.0.jpg",
+   "parlaklik": 105.2,
+   "hareket": 5.6,
+   "aciklama": "Delegierte am runden Konferenztisch",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "evtl. Völkerbund/Ausland",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1844.0,
+   "son": 1915.0,
+   "kare": "hereisgermany1945/01844.0.jpg",
+   "parlaklik": 89.7,
+   "hareket": 31.1,
+   "aciklama": "Herren gehen über Bürgersteig",
+   "etiketler": [
+    "strasse",
+    "politiker",
+    "fussgaenger"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": "",
+   "not": "1874–1907 enflasyon bölümü (banknot montajı, kuyruk, işsizler) bu aralığın sonrasında; 1845,5–1872 Wehrmacht → haric_aralik"
+  },
+  {
+   "bas": 1916.0,
+   "son": 1932.0,
+   "kare": "hereisgermany1945/01916.0.jpg",
+   "parlaklik": 89.7,
+   "hareket": 26.3,
+   "aciklama": "Politiker spricht in die Kamera",
+   "etiketler": [
+    "politiker",
+    "rede",
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1933.0,
+   "son": 1936.0,
+   "kare": "hereisgermany1945/01933.0.jpg",
+   "parlaklik": 74.8,
+   "hareket": 11.8,
+   "aciklama": "Mann und Frau lesen Zeitung",
+   "etiketler": [
+    "zeitung",
+    "frauen"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1937.0,
+   "son": 1940.5,
+   "kare": "hereisgermany1945/01937.0.jpg",
+   "parlaklik": 80.6,
+   "hareket": 8.9,
+   "aciklama": "Politiker spricht im Freien",
+   "etiketler": [
+    "politiker",
+    "rede"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1941.5,
+   "son": 1956.0,
+   "kare": "hereisgermany1945/01941.5.jpg",
+   "parlaklik": 96.0,
+   "hareket": 27.9,
+   "aciklama": "Riesige Menschenmenge von oben",
+   "etiketler": [
+    "menschenmenge",
+    "demonstration"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1957.0,
+   "son": 1958.5,
+   "kare": "hereisgermany1945/01957.0.jpg",
+   "parlaklik": 132.6,
+   "hareket": 16.1,
+   "aciklama": "Menge mit Mützen, Mann klettert",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1959.5,
+   "son": 1993.5,
+   "kare": "hereisgermany1945/01959.5.jpg",
+   "parlaklik": 75.0,
+   "hareket": 25.1,
+   "aciklama": "Plenarsaal mit Abgeordneten",
+   "etiketler": [
+    "parlament",
+    "reichstag",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "Reichstag değil: Versay imzası (Aynalı Salon), ABD Kongresi, ABD ordusu dönüşü — eşleştirme kontrolü",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1994.5,
+   "son": 2034.0,
+   "kare": "hereisgermany1945/01994.5.jpg",
+   "parlaklik": 101.3,
+   "hareket": 24.5,
+   "aciklama": "Panzer fahren über Feld",
+   "etiketler": [
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Arazide tanklar; Reichswehr'in tankı yoktu, büyük olasılıkla Wehrmacht, NS-Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2035.0,
+   "son": 2037.5,
+   "kare": "hereisgermany1945/02035.0.jpg",
+   "parlaklik": 92.1,
+   "hareket": 3.5,
+   "aciklama": "Konferenzsaal mit Hufeisentisch",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "evtl. Völkerbund Genf",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2038.5,
+   "son": 2041.5,
+   "kare": "hereisgermany1945/02038.5.jpg",
+   "parlaklik": 109.5,
+   "hareket": 4.7,
+   "aciklama": "Delegierte am Hufeisentisch",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "evtl. Völkerbund Genf",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2042.5,
+   "son": 2069.0,
+   "kare": "hereisgermany1945/02042.5.jpg",
+   "parlaklik": 86.7,
+   "hareket": 17.2,
+   "aciklama": "Bewaffnete mit Armbinden in Reihe",
+   "etiketler": [
+    "soldaten",
+    "militaer"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "Bewaffnete mit Armbinden, evtl. Freikorps/Putsch 1919-23",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2070.0,
+   "son": 2081.0,
+   "kare": "hereisgermany1945/02070.0.jpg",
+   "parlaklik": 78.5,
+   "hareket": 19.1,
+   "aciklama": "Marschierende Stiefel auf Kopfsteinpflaster",
+   "etiketler": [
+    "marsch",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Yakın çekim yürüyen çizmeler, tipik NS geçit motifi; Parteitag filmi / Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2082.0,
+   "son": 2085.5,
+   "kare": "hereisgermany1945/02082.0.jpg",
+   "parlaklik": 94.9,
+   "hareket": 15.6,
+   "aciklama": "Politiker mit Hut in Menschenmenge",
+   "etiketler": [
+    "politiker",
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2086.5,
+   "son": 2096.5,
+   "kare": "hereisgermany1945/02086.5.jpg",
+   "parlaklik": 93.9,
+   "hareket": 5.0,
+   "aciklama": "Politiker mit Brille spricht",
+   "etiketler": [
+    "politiker",
+    "rede"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": "",
+   "not": "görüntüye basılı 'VON PAPEN' yazısı"
+  },
+  {
+   "bas": 2097.5,
+   "son": 2103.5,
+   "kare": "hereisgermany1945/02097.5.jpg",
+   "parlaklik": 82.3,
+   "hareket": 10.5,
+   "aciklama": "Älterer Politiker, Nahaufnahme",
+   "etiketler": [
+    "politiker",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": "",
+   "not": "görüntüye basılı 'THE CROWN PRINCE' yazısı"
+  },
+  {
+   "bas": 2104.5,
+   "son": 2147.5,
+   "kare": "hereisgermany1945/02104.5.jpg",
+   "parlaklik": 56.7,
+   "hareket": 15.0,
+   "aciklama": "Politiker mit eingeblendetem Text",
+   "etiketler": [
+    "text",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2148.5,
+   "son": 2154.5,
+   "kare": "hereisgermany1945/02148.5.jpg",
+   "parlaklik": 75.5,
+   "hareket": 15.2,
+   "aciklama": "Frau verteilt Suppe an Kinder",
+   "etiketler": [
+    "suppenkueche",
+    "armut",
+    "kinder",
+    "frauen",
+    "essen"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "Armenspeisung für Kinder, Nachkriegsnot",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2155.5,
+   "son": 2164.5,
+   "kare": "hereisgermany1945/02155.5.jpg",
+   "parlaklik": 69.4,
+   "hareket": 22.2,
+   "aciklama": "Truppen mit Pferden in Straße",
+   "etiketler": [
+    "soldaten",
+    "militaer",
+    "strasse"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1918-1923",
+   "not": "evtl. Besatzungstruppen Ruhr 1923",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2165.5,
+   "son": 2180.5,
+   "kare": "hereisgermany1945/02165.5.jpg",
+   "parlaklik": 95.9,
+   "hareket": 30.8,
+   "aciklama": "Unscharfe Nahaufnahme",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2181.5,
+   "son": 2192.0,
+   "kare": "hereisgermany1945/02181.5.jpg",
+   "parlaklik": 90.1,
+   "hareket": 42.2,
+   "aciklama": "Gewehrlauf in Nahaufnahme",
+   "etiketler": [
+    "militaer",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2193.0,
+   "son": 2231.0,
+   "kare": "hereisgermany1945/02193.0.jpg",
+   "parlaklik": 90.0,
+   "hareket": 33.8,
+   "aciklama": "Unklare Nahaufnahme, Rad oder Helm",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2232.0,
+   "son": 2234.5,
+   "kare": "hereisgermany1945/02232.0.jpg",
+   "parlaklik": 95.4,
+   "hareket": 21.9,
+   "aciklama": "Riesige Menge auf Platz",
+   "etiketler": [
+    "menschenmenge",
+    "aufmarsch"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2235.5,
+   "son": 2238.5,
+   "kare": "hereisgermany1945/02235.5.jpg",
+   "parlaklik": 55.7,
+   "hareket": 18.5,
+   "aciklama": "Balkon mit Reichsadler, Würdenträger",
+   "etiketler": [
+    "politiker",
+    "fahne"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "Weimarer Reichsadler (kein NS-Symbol), Staatsfeier",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2239.5,
+   "son": 2242.0,
+   "kare": "hereisgermany1945/02239.5.jpg",
+   "parlaklik": 50.9,
+   "hareket": 3.3,
+   "aciklama": "Tribüne mit Reichsadler und Menge",
+   "etiketler": [
+    "politiker",
+    "fahne",
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2243.0,
+   "son": 2245.5,
+   "kare": "hereisgermany1945/02243.0.jpg",
+   "parlaklik": 140.7,
+   "hareket": 8.8,
+   "aciklama": "Truppenparade auf Feld",
+   "etiketler": [
+    "soldaten",
+    "militaer",
+    "aufmarsch"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2246.5,
+   "son": 2257.0,
+   "kare": "hereisgermany1945/02246.5.jpg",
+   "parlaklik": 56.1,
+   "hareket": 15.4,
+   "aciklama": "Festtribüne mit Reichsadler, Menge davor",
+   "etiketler": [
+    "politiker",
+    "menschenmenge",
+    "fahne"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2258.0,
+   "son": 2260.0,
+   "kare": "hereisgermany1945/02258.0.jpg",
+   "parlaklik": 75.4,
+   "hareket": 5.8,
+   "aciklama": "Menge vor dem Reichstag",
+   "etiketler": [
+    "reichstag",
+    "berlin",
+    "menschenmenge",
+    "aufmarsch"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1924-1929",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2261.0,
+   "son": 2263.5,
+   "kare": "hereisgermany1945/02261.0.jpg",
+   "parlaklik": 109.2,
+   "hareket": 9.4,
+   "aciklama": "Reiterstandbild",
+   "etiketler": [],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2264.5,
+   "son": 2266.5,
+   "kare": "hereisgermany1945/02264.5.jpg",
+   "parlaklik": 99.5,
+   "hareket": 10.6,
+   "aciklama": "Steinernes Monumentalstandbild",
+   "etiketler": [],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2267.5,
+   "son": 2268.5,
+   "kare": "hereisgermany1945/02267.5.jpg",
+   "parlaklik": 47.4,
+   "hareket": 1.5,
+   "aciklama": "Porträt Kaiser Wilhelm II.",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2269.5,
+   "son": 2271.0,
+   "kare": "hereisgermany1945/02269.5.jpg",
+   "parlaklik": 74.1,
+   "hareket": 8.3,
+   "aciklama": "Junger Hitler spricht unter freiem Himmel",
+   "etiketler": [
+    "hitler",
+    "rede",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "früher Hitler als Redner",
+   "propaganda": "supheli",
+   "propaganda_neden": "Genç Hitler konuşuyor; NS geçmişe bakış filminden alınmış olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2272.0,
+   "son": 2275.0,
+   "kare": "hereisgermany1945/02272.0.jpg",
+   "parlaklik": 126.8,
+   "hareket": 4.2,
+   "aciklama": "Redner an Pult mit Hakenkreuz",
+   "etiketler": [
+    "nazi",
+    "rede",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1930-1933",
+   "propaganda": "evet",
+   "propaganda_neden": "Gamalı haçlı kürsüde NSDAP toplantısı; parti filmi / Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2276.0,
+   "son": 2279.0,
+   "kare": "hereisgermany1945/02276.0.jpg",
+   "parlaklik": 43.9,
+   "hareket": 12.1,
+   "aciklama": "Menge mit Männern im Freien",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS hatip planları (187/189) arasında kalabalık; NS mitingi olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2280.0,
+   "son": 2294.0,
+   "kare": "hereisgermany1945/02280.0.jpg",
+   "parlaklik": 94.0,
+   "hareket": 19.7,
+   "aciklama": "Hitler, Nahaufnahme im Profil",
+   "etiketler": [
+    "hitler",
+    "nahaufnahme",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler konuşması yakın çekim; NS propaganda filmi (Sieg des Glaubens / Triumph des Willens ya da Wochenschau) (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2295.0,
+   "son": 2306.5,
+   "kare": "hereisgermany1945/02295.0.jpg",
+   "parlaklik": 118.1,
+   "hareket": 31.9,
+   "aciklama": "Dichte Menschenmenge, Männer mit Mützen",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "propaganda": "supheli",
+   "propaganda_neden": "Hitler planları arasında yoğun kalabalık; NS mitingi olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2307.5,
+   "son": 2311.0,
+   "kare": "hereisgermany1945/02307.5.jpg",
+   "parlaklik": 134.2,
+   "hareket": 6.4,
+   "aciklama": "Redner gestikuliert, evtl. Goebbels",
+   "etiketler": [
+    "nazi",
+    "rede",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "propaganda": "evet",
+   "propaganda_neden": "Goebbels konuşması; NS propaganda filmi / Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2312.0,
+   "son": 2348.0,
+   "kare": "hereisgermany1945/02312.0.jpg",
+   "parlaklik": 47.1,
+   "hareket": 20.6,
+   "aciklama": "Sitzende Männer, Kabinettsgruppe",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "not": "evtl. Kabinett Hitler Januar 1933",
+   "propaganda": "supheli",
+   "propaganda_neden": "1933 Hitler kabinesi; Ufa-Tonwoche 1933 olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2349.0,
+   "son": 2386.5,
+   "kare": "hereisgermany1945/02349.0.jpg",
+   "parlaklik": 85.4,
+   "hareket": 22.8,
+   "aciklama": "Menge mit Hitlergruß, SA-Mütze",
+   "etiketler": [
+    "nazi",
+    "sa",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler selamı veren kalabalık ve SA; miting, NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2387.5,
+   "son": 2389.0,
+   "kare": "hereisgermany1945/02387.5.jpg",
+   "parlaklik": 83.5,
+   "hareket": 11.0,
+   "aciklama": "Kinder mit Erwachsenen am Tisch",
+   "etiketler": [
+    "kinder"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS dizisi içinde masada çocuklar; NS-Wochenschau olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2390.0,
+   "son": 2412.0,
+   "kare": "hereisgermany1945/02390.0.jpg",
+   "parlaklik": 74.0,
+   "hareket": 31.3,
+   "aciklama": "Hitler mit SA-Männern",
+   "etiketler": [
+    "hitler",
+    "nazi",
+    "sa"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler SA adamlarıyla; Parteitag filmi (Sieg des Glaubens 1933 / Triumph des Willens 1934) (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2413.0,
+   "son": 2415.0,
+   "kare": "hereisgermany1945/02413.0.jpg",
+   "parlaklik": 41.1,
+   "hareket": 1.7,
+   "aciklama": "Hitler und Hindenburg bei Feier",
+   "etiketler": [
+    "hitler",
+    "hindenburg",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "evtl. Tag von Potsdam März 1933",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler ve Hindenburg, Potsdam Günü 1933; Ufa-Tonwoche 1933 / NS-Wochenschau (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2416.0,
+   "son": 2429.5,
+   "kare": "hereisgermany1945/02416.0.jpg",
+   "parlaklik": 84.6,
+   "hareket": 16.8,
+   "aciklama": "Menge mit Hitlergruß und Fahnen",
+   "etiketler": [
+    "nazi",
+    "menschenmenge",
+    "fahne",
+    "aufmarsch"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Bayraklı kitle, Hitler selamı; NS mitingi, NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2430.5,
+   "son": 2432.5,
+   "kare": "hereisgermany1945/02430.5.jpg",
+   "parlaklik": 33.5,
+   "hareket": 4.8,
+   "aciklama": "Dunkler Balkon",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "1933 Reichstag dizisinde karanlık balkon; NS-Wochenschau / 1933 sonrası Ufa-Tonwoche"
+  },
+  {
+   "bas": 2433.5,
+   "son": 2451.5,
+   "kare": "hereisgermany1945/02433.5.jpg",
+   "parlaklik": 51.7,
+   "hareket": 16.8,
+   "aciklama": "Sitzung mit Hitlergruß im Saal",
+   "etiketler": [
+    "parlament",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Reichstagssitzung 1933",
+   "propaganda": "evet",
+   "propaganda_neden": "1933 Reichstag oturumu, Hitler selamı; NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2452.5,
+   "son": 2455.0,
+   "kare": "hereisgermany1945/02452.5.jpg",
+   "parlaklik": 44.3,
+   "hareket": 14.9,
+   "aciklama": "Abgeordnete im dunklen Saal",
+   "etiketler": [
+    "parlament"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "1933 Reichstag dizisinde milletvekilleri; NS-Wochenschau / 1933 sonrası Ufa-Tonwoche"
+  },
+  {
+   "bas": 2456.0,
+   "son": 2457.5,
+   "kare": "hereisgermany1945/02456.0.jpg",
+   "parlaklik": 94.8,
+   "hareket": 10.7,
+   "aciklama": "Reichstag in Krolloper mit Hakenkreuz und Adler",
+   "etiketler": [
+    "parlament",
+    "reichstag",
+    "nazi",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Kroll Operası'nda gamalı haç ve kartal altında Reichstag; NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2458.5,
+   "son": 2472.0,
+   "kare": "hereisgermany1945/02458.5.jpg",
+   "parlaklik": 61.0,
+   "hareket": 24.3,
+   "aciklama": "Junge Männer im Profil",
+   "etiketler": [
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "Profilden genç adamlar, HJ/RAD yemini olabilir; NS propaganda filmi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2473.0,
+   "son": 2483.0,
+   "kare": "hereisgermany1945/02473.0.jpg",
+   "parlaklik": 56.7,
+   "hareket": 21.4,
+   "aciklama": "Männer vor Geschäft, SA-Mann",
+   "etiketler": [
+    "sa",
+    "geschaeft",
+    "strasse",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "evtl. Boykott April 1933",
+   "propaganda": "supheli",
+   "propaganda_neden": "Dükkân önünde SA, 1933 boykotu; NS-Wochenschau ya da yabancı haber filmi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2484.0,
+   "son": 2508.5,
+   "kare": "hereisgermany1945/02484.0.jpg",
+   "parlaklik": 79.0,
+   "hareket": 23.4,
+   "aciklama": "Uniformierte Kolonne marschiert durch Straße",
+   "etiketler": [
+    "marsch",
+    "aufmarsch",
+    "sa",
+    "strasse",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "SA kolu yürüyüşü (toplu yürüyüş); Parteitag filmi / NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2509.5,
+   "son": 2510.5,
+   "kare": "hereisgermany1945/02509.5.jpg",
+   "parlaklik": 100.5,
+   "hareket": 9.4,
+   "aciklama": "Menge hinter Zaun",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS dizisi içinde çit arkasında kalabalık; kaynağı belirsiz (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2511.5,
+   "son": 2512.0,
+   "kare": "hereisgermany1945/02511.5.jpg",
+   "parlaklik": 38.1,
+   "hareket": 22.2,
+   "aciklama": "Dunkle Unschärfe",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS dizisi içinde karanlık bulanık kare; kaynağı belirsiz"
+  },
+  {
+   "bas": 2513.0,
+   "son": 2513.5,
+   "kare": "hereisgermany1945/02513.0.jpg",
+   "parlaklik": 107.1,
+   "hareket": 7.3,
+   "aciklama": "Leiche am Boden",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS dizisi içinde yerde ceset; kaynağı belirsiz"
+  },
+  {
+   "bas": 2514.5,
+   "son": 2516.5,
+   "kare": "hereisgermany1945/02514.5.jpg",
+   "parlaklik": 79.9,
+   "hareket": 16.5,
+   "aciklama": "Auto fährt durch Menschenmenge",
+   "etiketler": [
+    "auto",
+    "menschenmenge",
+    "strasse"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Coşkulu kalabalık içinden geçen araç konvoyu (Hitler'in gelişi); Triumph des Willens 1934 tarzı (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2517.5,
+   "son": 2545.0,
+   "kare": "hereisgermany1945/02517.5.jpg",
+   "parlaklik": 53.8,
+   "hareket": 23.2,
+   "aciklama": "Kinder in der Menge",
+   "etiketler": [
+    "kinder",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Coşkulu kalabalıkta çocuklar; Triumph des Willens 1934 Nürnberg tarzı (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2546.0,
+   "son": 2547.0,
+   "kare": "hereisgermany1945/02546.0.jpg",
+   "parlaklik": 34.1,
+   "hareket": 3.9,
+   "aciklama": "Uniformierter Redner am Mikrofon",
+   "etiketler": [
+    "rede",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Mikrofon başında üniformalı NS hatibi; Parteitag filmi / NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2548.0,
+   "son": 2553.5,
+   "kare": "hereisgermany1945/02548.0.jpg",
+   "parlaklik": 46.7,
+   "hareket": 23.9,
+   "aciklama": "Mann mit Zeitungen auf der Straße",
+   "etiketler": [
+    "zeitung",
+    "strasse"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS dizisi içinde gazete dağıtan adam; NS-Wochenschau olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2554.5,
+   "son": 2555.5,
+   "kare": "hereisgermany1945/02554.5.jpg",
+   "parlaklik": 76.9,
+   "hareket": 5.9,
+   "aciklama": "Saal mit Hakenkreuzbanner und Rednerpult",
+   "etiketler": [
+    "nazi",
+    "rede",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Gamalı haç pankartlı salon ve kürsü; NS parti toplantısı, Parteitag filmi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2556.5,
+   "son": 2564.5,
+   "kare": "hereisgermany1945/02556.5.jpg",
+   "parlaklik": 82.8,
+   "hareket": 53.3,
+   "aciklama": "Unscharfe Bewegung",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS dizisi içinde bulanık hareket; kaynağı belirsiz"
+  },
+  {
+   "bas": 2565.5,
+   "son": 2565.5,
+   "kare": "hereisgermany1945/02565.5.jpg",
+   "parlaklik": 102.4,
+   "hareket": 10.8,
+   "aciklama": "Hitlerbild und Jugendliche",
+   "etiketler": [
+    "hitler",
+    "plakat",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler portresi ve Hitler Gençliği; NS propaganda filmi (HJ) (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2566.5,
+   "son": 2586.0,
+   "kare": "hereisgermany1945/02566.5.jpg",
+   "parlaklik": 107.2,
+   "hareket": 32.1,
+   "aciklama": "Hitlerjungen, Gesichter in Nahaufnahme",
+   "etiketler": [
+    "kinder",
+    "nazi",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler Gençliği yüzleri yakın çekim; Triumph des Willens 1934 (HJ mitingi) tarzı (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2587.0,
+   "son": 2595.0,
+   "kare": "hereisgermany1945/02587.0.jpg",
+   "parlaklik": 90.1,
+   "hareket": 20.8,
+   "aciklama": "Jubelnde Menschenmenge",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "NS mitinginde coşkulu kalabalık; Triumph des Willens / NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2596.0,
+   "son": 2598.0,
+   "kare": "hereisgermany1945/02596.0.jpg",
+   "parlaklik": 115.1,
+   "hareket": 19.7,
+   "aciklama": "Kameramann an Filmkamera",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "Kameraman, Riefenstahl ekibi olabilir; Triumph des Willens / Olympia kamera arkası (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2599.0,
+   "son": 2649.0,
+   "kare": "hereisgermany1945/02599.0.jpg",
+   "parlaklik": 74.6,
+   "hareket": 34.7,
+   "aciklama": "Hitler-Zitat als Text mit Hakenkreuz",
+   "etiketler": [
+    "text",
+    "zwischentitel",
+    "hitler"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "Gamalı haçlı Hitler görüntüsü üstünde ABD yazısı; arka plan NS propaganda filminden"
+  },
+  {
+   "bas": 2650.0,
+   "son": 2713.0,
+   "kare": "hereisgermany1945/02650.0.jpg",
+   "parlaklik": 65.5,
+   "hareket": 28.3,
+   "aciklama": "Menschen gehen durch Straße",
+   "etiketler": [
+    "strasse",
+    "fussgaenger",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "NS dizisinde (44:10) sokak sahnesi; NS-Wochenschau olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2714.0,
+   "son": 2718.0,
+   "kare": "hereisgermany1945/02714.0.jpg",
+   "parlaklik": 84.9,
+   "hareket": 18.3,
+   "aciklama": "Soldat mit Stahlhelm, Nahaufnahme",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Kahramanlaştırılmış çelik miğferli asker; NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2719.0,
+   "son": 2719.5,
+   "kare": "hereisgermany1945/02719.0.jpg",
+   "parlaklik": 146.0,
+   "hareket": 11.0,
+   "aciklama": "Uniformierter vor Fahne, Gegenlicht",
+   "etiketler": [
+    "nazi",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Bayrak önünde ters ışıkta üniformalı; Parteitag filmi (Triumph des Willens 1934) (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2720.5,
+   "son": 2721.0,
+   "kare": "hereisgermany1945/02720.5.jpg",
+   "parlaklik": 68.6,
+   "hareket": 5.8,
+   "aciklama": "Uniformierter salutiert",
+   "etiketler": [
+    "soldaten",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "SS/Wehrmacht selamı; NS-Wochenschau / 1933 sonrası Ufa-Tonwoche (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2722.0,
+   "son": 2752.5,
+   "kare": "hereisgermany1945/02722.0.jpg",
+   "parlaklik": 57.4,
+   "hareket": 29.7,
+   "aciklama": "Leichenberg im KZ 1945",
+   "etiketler": [
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2753.5,
+   "son": 2763.5,
+   "kare": "hereisgermany1945/02753.5.jpg",
+   "parlaklik": 121.4,
+   "hareket": 10.0,
+   "aciklama": "Soldat mit Stahlhelm, inszenierte Nahaufnahme",
+   "etiketler": [
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "Sahnelenmiş çelik miğfer yakın çekimi; NS-Wochenschau / uzun metraj"
+  },
+  {
+   "bas": 2764.5,
+   "son": 2773.5,
+   "kare": "hereisgermany1945/02764.5.jpg",
+   "parlaklik": 123.5,
+   "hareket": 27.5,
+   "aciklama": "Massengymnastik im Stadion",
+   "etiketler": [
+    "sport",
+    "aufmarsch",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "evet",
+   "propaganda_neden": "Stadyumda toplu jimnastik gösterisi; Olympia 1936 / Reichsparteitag ya da RAD gösterisi (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2774.5,
+   "son": 2782.0,
+   "kare": "hereisgermany1945/02774.5.jpg",
+   "parlaklik": 103.8,
+   "hareket": 13.0,
+   "aciklama": "Sprengung auf Gebäude, Rauchwolke",
+   "etiketler": [
+    "krieg"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2783.0,
+   "son": 2813.5,
+   "kare": "hereisgermany1945/02783.0.jpg",
+   "parlaklik": 109.1,
+   "hareket": 23.6,
+   "aciklama": "Menschenmenge vor Denkmal",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "supheli",
+   "propaganda_neden": "Anıt önünde kalabalık; NS mitingi mi 1945 mi belirsiz (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2814.5,
+   "son": 2839.5,
+   "kare": "hereisgermany1945/02814.5.jpg",
+   "parlaklik": 114.6,
+   "hareket": 23.9,
+   "aciklama": "Deutscher General 1945",
+   "etiketler": [
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2840.5,
+   "son": 2847.5,
+   "kare": "hereisgermany1945/02840.5.jpg",
+   "parlaklik": 105.6,
+   "hareket": 23.0,
+   "aciklama": "Deutsche Männer mit US-Militärpolizei",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2848.5,
+   "son": 2853.0,
+   "kare": "hereisgermany1945/02848.5.jpg",
+   "parlaklik": 132.6,
+   "hareket": 21.5,
+   "aciklama": "Militärregierung: Gesetz zur Auflösung der NSDAP",
+   "etiketler": [
+    "text",
+    "plakat"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2854.0,
+   "son": 2867.5,
+   "kare": "hereisgermany1945/02854.0.jpg",
+   "parlaklik": 68.0,
+   "hareket": 18.3,
+   "aciklama": "US-Soldaten 1945",
+   "etiketler": [
+    "soldaten",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2868.5,
+   "son": 2871.5,
+   "kare": "hereisgermany1945/02868.5.jpg",
+   "parlaklik": 53.6,
+   "hareket": 6.0,
+   "aciklama": "Mann mit Globus",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2872.5,
+   "son": 2882.5,
+   "kare": "hereisgermany1945/02872.5.jpg",
+   "parlaklik": 109.3,
+   "hareket": 21.2,
+   "aciklama": "Aufgeschlagenes Buch",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2883.5,
+   "son": 2892.5,
+   "kare": "hereisgermany1945/02883.5.jpg",
+   "parlaklik": 81.5,
+   "hareket": 16.2,
+   "aciklama": "Karte mit Schriftzug GERMANY",
+   "etiketler": [
+    "karte",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2893.5,
+   "son": 2906.0,
+   "kare": "hereisgermany1945/02893.5.jpg",
+   "parlaklik": 104.5,
+   "hareket": 33.4,
+   "aciklama": "Alliierte Generäle 1945",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2907.0,
+   "son": 2920.0,
+   "kare": "hereisgermany1945/02907.0.jpg",
+   "parlaklik": 87.3,
+   "hareket": 13.2,
+   "aciklama": "US-Soldaten mit Deutschen",
+   "etiketler": [
+    "soldaten",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2921.0,
+   "son": 2946.0,
+   "kare": "hereisgermany1945/02921.0.jpg",
+   "parlaklik": 90.5,
+   "hareket": 22.9,
+   "aciklama": "Menge mit Porträt",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Portreli kalabalık; Führer portreli NS mitingi olabilir (eski haric: false — propaganda nedeniyle true yapıldı)"
+  },
+  {
+   "bas": 2947.0,
+   "son": 2950.5,
+   "kare": "hereisgermany1945/02947.0.jpg",
+   "parlaklik": 100.0,
+   "hareket": 8.0,
+   "aciklama": "Männergesicht, Nahaufnahme",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2951.5,
+   "son": 3003.5,
+   "kare": "hereisgermany1945/02951.5.jpg",
+   "parlaklik": 62.8,
+   "hareket": 22.1,
+   "aciklama": "Amerikanische Flagge weht",
+   "etiketler": [
+    "fahne",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  }
+ ],
+ "yapimci": "U.S. War Department / Army Signal Corps (Frank Capra birimi)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "Frank Capra",
+   1991
+  ],
+  [
+   "yonetmen",
+   "Gottfried Reinhardt",
+   1994
+  ],
+  [
+   "senarist",
+   "William L. Shirer",
+   1993
+  ],
+  [
+   "senarist",
+   "Ernst Lubitsch",
+   1947
+  ],
+  [
+   "senarist",
+   "Anthony Veiller",
+   1965
+  ],
+  [
+   "besteci",
+   "Dimitri Tiomkin",
+   1979
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser). Almanya: belirsiz — ABD hükümeti eseri yurtdışında korunabilir; korunursa 31.12.2064 (Reinhardt)",
+ "telif_notu": "Film içindeki Alman görüntüleri (haber filmleri, propaganda) ayrıca kendi haklarını taşır; propaganda kaynaklı planlar dışarıda.",
+ "haric_aralik": [
+  [
+   2.5,
+   12.4
+  ],
+  [
+   1845.5,
+   1872.0
+  ],
+  [
+   1792.5,
+   1797.5
+  ]
+ ]
+}

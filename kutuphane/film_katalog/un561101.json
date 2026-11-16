@@ -1,0 +1,500 @@
+{
+ "kimlik": "1956-11-01_War_in_Egypt",
+ "yil": 1956,
+ "baslik": "Universal Newsreel: War in Egypt (1.11.1956)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1956-11-01_War_in_Egypt/1956-11-01_War_in_Egypt_512kb.mp4",
+ "dosya": "https://archive.org/download/1956-11-01_War_in_Egypt/1956-11-01_War_in_Egypt.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 456.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 12.0,
+   "kare": "un561101/00000.5.jpg",
+   "parlaklik": 58.3,
+   "hareket": 9.4,
+   "aciklama": "Universal-International News opening logo",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 13.0,
+   "son": 16.5,
+   "kare": "un561101/00013.0.jpg",
+   "parlaklik": 48.3,
+   "hareket": 5.2,
+   "aciklama": "Title card 'War in Egypt - British and French Bomb Its Key Cities'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 17.5,
+   "son": 20.0,
+   "kare": "un561101/00017.5.jpg",
+   "parlaklik": 89.7,
+   "hareket": 14.2,
+   "aciklama": "Harbour seen from a ship's deck with palm tree, ships at anchor, Egypt",
+   "etiketler": [
+    "harbour",
+    "ships",
+    "egypt",
+    "port"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 21.0,
+   "son": 24.0,
+   "kare": "un561101/00021.0.jpg",
+   "parlaklik": 110.5,
+   "hareket": 9.3,
+   "aciklama": "Ships at sea: liner and other vessels (convoy / evacuation)",
+   "etiketler": [
+    "ships",
+    "sea",
+    "convoy",
+    "liner"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 25.0,
+   "son": 27.5,
+   "kare": "un561101/00025.0.jpg",
+   "parlaklik": 114.3,
+   "hareket": 13.1,
+   "aciklama": "Quay with lamp posts, tanker in the canal",
+   "etiketler": [
+    "suez canal",
+    "tanker",
+    "quay",
+    "port"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 28.5,
+   "son": 46.5,
+   "kare": "un561101/00028.5.jpg",
+   "parlaklik": 68.6,
+   "hareket": 32.7,
+   "aciklama": "Egyptian crowd, Nasser close-up smiling, British troops boarding ship with kit, harbour",
+   "etiketler": [
+    "nasser",
+    "crowd",
+    "troops",
+    "embarkation",
+    "ship",
+    "egypt",
+    "british army"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 47.5,
+   "son": 54.0,
+   "kare": "un561101/00047.5.jpg",
+   "parlaklik": 69.5,
+   "hareket": 22.6,
+   "aciklama": "Troops climbing steps into transport aircraft (airlift)",
+   "etiketler": [
+    "troops",
+    "aircraft",
+    "airlift",
+    "embarkation",
+    "british army"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 55.0,
+   "son": 56.0,
+   "kare": "un561101/00055.0.jpg",
+   "parlaklik": 66.1,
+   "hareket": 15.7,
+   "aciklama": "Troops lined up beside transport aircraft",
+   "etiketler": [
+    "troops",
+    "aircraft",
+    "airlift",
+    "british army"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 57.0,
+   "son": 60.0,
+   "kare": "un561101/00057.0.jpg",
+   "parlaklik": 107.3,
+   "hareket": 10.1,
+   "aciklama": "Aircraft carrier at sea with fleet of warships",
+   "etiketler": [
+    "aircraft carrier",
+    "fleet",
+    "warships",
+    "navy",
+    "sea",
+    "suez"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 61.0,
+   "son": 65.0,
+   "kare": "un561101/00061.0.jpg",
+   "parlaklik": 142.5,
+   "hareket": 8.3,
+   "aciklama": "Warships at sea",
+   "etiketler": [
+    "warships",
+    "fleet",
+    "navy",
+    "sea"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 66.0,
+   "son": 86.0,
+   "kare": "un561101/00066.0.jpg",
+   "parlaklik": 145.5,
+   "hareket": 44.1,
+   "aciklama": "Warship at speed, jet fighters in formation, jet bomber in clouds; White House exterior at end",
+   "etiketler": [
+    "warship",
+    "jets",
+    "bomber",
+    "air strike",
+    "raf",
+    "white house"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 87.0,
+   "son": 98.5,
+   "kare": "un561101/00087.0.jpg",
+   "parlaklik": 42.3,
+   "hareket": 12.7,
+   "aciklama": "Eisenhower and Dulles conferring at desk; newsreel cameras",
+   "etiketler": [
+    "eisenhower",
+    "dulles",
+    "white house",
+    "meeting",
+    "president",
+    "secretary of state"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 99.5,
+   "son": 104.0,
+   "kare": "un561101/00099.5.jpg",
+   "parlaklik": 91.2,
+   "hareket": 16.8,
+   "aciklama": "Eisenhower delivering TV address on the Middle East, close-up (31 Oct 1956)",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "television",
+    "president",
+    "speech",
+    "white house"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 105.0,
+   "son": 115.0,
+   "kare": "un561101/00105.0.jpg",
+   "parlaklik": 112.1,
+   "hareket": 8.0,
+   "aciklama": "Eisenhower delivering TV address, close-up",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "television",
+    "president",
+    "speech"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 116.0,
+   "son": 123.0,
+   "kare": "un561101/00116.0.jpg",
+   "parlaklik": 94.4,
+   "hareket": 6.6,
+   "aciklama": "Eisenhower delivering TV address, close-up",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "television",
+    "president",
+    "speech"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 124.0,
+   "son": 149.5,
+   "kare": "un561101/00124.0.jpg",
+   "parlaklik": 73.2,
+   "hareket": 3.7,
+   "aciklama": "Eisenhower at desk delivering address, wide shot, Oval Office",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "oval office",
+    "president",
+    "white house"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 150.5,
+   "son": 151.5,
+   "kare": "un561101/00150.5.jpg",
+   "parlaklik": 104.1,
+   "hareket": 7.7,
+   "aciklama": "UN Headquarters New York, aerial view",
+   "etiketler": [
+    "united nations",
+    "headquarters",
+    "new york",
+    "un"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 153.0,
+   "son": 155.5,
+   "kare": "un561101/00153.0.jpg",
+   "parlaklik": 48.9,
+   "hareket": 6.0,
+   "aciklama": "UN General Assembly delegates seated",
+   "etiketler": [
+    "united nations",
+    "general assembly",
+    "delegates",
+    "un"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 156.5,
+   "son": 163.0,
+   "kare": "un561101/00156.5.jpg",
+   "parlaklik": 52.9,
+   "hareket": 11.3,
+   "aciklama": "Title card 'Hungary Free But Faces Threat of New Red Invasion'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 164.0,
+   "son": 234.0,
+   "kare": "un561101/00164.0.jpg",
+   "parlaklik": 63.8,
+   "hareket": 28.0,
+   "aciklama": "Hungary: crowds, smiling soldiers and civilians, tank, Budapest streets, Parliament across Danube, rainy streets; 'News in Brief' title at end",
+   "etiketler": [
+    "hungary",
+    "budapest",
+    "1956",
+    "revolution",
+    "tank",
+    "crowd",
+    "parliament"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "title 231.5-234.5; clean 164.0-231.0"
+  },
+  {
+   "bas": 235.0,
+   "son": 250.5,
+   "kare": "un561101/00235.0.jpg",
+   "parlaklik": 76.2,
+   "hareket": 35.0,
+   "aciklama": "'Rome' location card, then anti-Soviet protest crowd in Rome over Hungary",
+   "etiketler": [
+    "rome",
+    "protest",
+    "hungary",
+    "anti-soviet",
+    "crowd"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "location card 235.0-237.5; clean 238.0-250.5"
+  },
+  {
+   "bas": 251.5,
+   "son": 324.5,
+   "kare": "un561101/00251.5.jpg",
+   "parlaklik": 99.4,
+   "hareket": 38.1,
+   "aciklama": "Rome protest over Hungary (anti-Soviet cartoon, crowds, police jeep), then 'Texas' card and cowboy story",
+   "etiketler": [
+    "rome",
+    "protest",
+    "hungary",
+    "anti-soviet",
+    "crowd"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "clean 251.5-285.5; 'Texas' card 286-288, unrelated after"
+  },
+  {
+   "bas": 325.5,
+   "son": 455.0,
+   "kare": "un561101/00325.5.jpg",
+   "parlaklik": 57.9,
+   "hareket": 15.3,
+   "aciklama": "Sports (horse show) and 'Savings Suggestion from Tony Curtis' advertisement",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 456.0,
+   "son": 456.0,
+   "kare": "un561101/00456.0.jpg",
+   "parlaklik": 61.4,
+   "hareket": 11.6,
+   "aciklama": "'The End - Universal International Newsreel'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  }
+ ],
+ "haric_aralik": [
+  [
+   0.5,
+   12.0
+  ],
+  [
+   13.0,
+   16.5
+  ],
+  [
+   156.5,
+   163.0
+  ],
+  [
+   231.5,
+   235.0
+  ],
+  [
+   235.0,
+   237.8
+  ],
+  [
+   285.8,
+   324.5
+  ],
+  [
+   325.5,
+   455.0
+  ],
+  [
+   456.0,
+   456.0
+  ]
+ ]
+}

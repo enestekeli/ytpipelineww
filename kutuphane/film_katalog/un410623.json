@@ -1,0 +1,140 @@
+{
+ "kimlik": "1941-06-23_Nazis_War_On_Russia",
+ "yil": 1941,
+ "baslik": "Universal Newsreel: Nazis War On Russia (23.6.1941)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1941-06-23_Nazis_War_On_Russia/1941-06-23_Nazis_War_On_Russia_512kb.mp4",
+ "dosya": "https://archive.org/download/1941-06-23_Nazis_War_On_Russia/1941-06-23_Nazis_War_On_Russia.mpeg",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 236.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 13.0,
+   "kare": "un410623/00000.5.jpg",
+   "parlaklik": 88.4,
+   "hareket": 12.8
+  },
+  {
+   "bas": 14.0,
+   "son": 29.0,
+   "kare": "un410623/00014.0.jpg",
+   "parlaklik": 91.5,
+   "hareket": 13.6
+  },
+  {
+   "bas": 30.0,
+   "son": 30.5,
+   "kare": "un410623/00030.0.jpg",
+   "parlaklik": 95.8,
+   "hareket": 20.3
+  },
+  {
+   "bas": 31.5,
+   "son": 63.5,
+   "kare": "un410623/00031.5.jpg",
+   "parlaklik": 90.2,
+   "hareket": 19.6
+  },
+  {
+   "bas": 64.5,
+   "son": 68.0,
+   "kare": "un410623/00064.5.jpg",
+   "parlaklik": 107.4,
+   "hareket": 12.5
+  },
+  {
+   "bas": 69.0,
+   "son": 87.5,
+   "kare": "un410623/00069.0.jpg",
+   "parlaklik": 101.2,
+   "hareket": 18.5
+  },
+  {
+   "bas": 88.5,
+   "son": 92.5,
+   "kare": "un410623/00088.5.jpg",
+   "parlaklik": 140.9,
+   "hareket": 11.4
+  },
+  {
+   "bas": 93.5,
+   "son": 97.0,
+   "kare": "un410623/00093.5.jpg",
+   "parlaklik": 87.2,
+   "hareket": 13.9
+  },
+  {
+   "bas": 98.0,
+   "son": 103.0,
+   "kare": "un410623/00098.0.jpg",
+   "parlaklik": 85.2,
+   "hareket": 10.7
+  },
+  {
+   "bas": 104.0,
+   "son": 104.5,
+   "kare": "un410623/00104.0.jpg",
+   "parlaklik": 99.2,
+   "hareket": 13.6
+  },
+  {
+   "bas": 105.5,
+   "son": 116.0,
+   "kare": "un410623/00105.5.jpg",
+   "parlaklik": 69.5,
+   "hareket": 12.5
+  },
+  {
+   "bas": 117.0,
+   "son": 119.5,
+   "kare": "un410623/00117.0.jpg",
+   "parlaklik": 114.3,
+   "hareket": 4.0
+  },
+  {
+   "bas": 120.5,
+   "son": 152.0,
+   "kare": "un410623/00120.5.jpg",
+   "parlaklik": 108.5,
+   "hareket": 3.9
+  },
+  {
+   "bas": 153.0,
+   "son": 160.0,
+   "kare": "un410623/00153.0.jpg",
+   "parlaklik": 96.8,
+   "hareket": 11.1
+  },
+  {
+   "bas": 161.0,
+   "son": 221.5,
+   "kare": "un410623/00161.0.jpg",
+   "parlaklik": 94.8,
+   "hareket": 16.3
+  },
+  {
+   "bas": 222.5,
+   "son": 234.0,
+   "kare": "un410623/00222.5.jpg",
+   "parlaklik": 86.1,
+   "hareket": 6.3
+  },
+  {
+   "bas": 235.0,
+   "son": 235.5,
+   "kare": "un410623/00235.0.jpg",
+   "parlaklik": 43.8,
+   "hareket": 15.4
+  }
+ ]
+}

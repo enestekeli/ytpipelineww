@@ -1,0 +1,77 @@
+{
+ "kimlik": "111-m-454-r2",
+ "yil": 1918,
+ "baslik": "American War Review, Reel 2 (U.S. Army Signal Corps, 1918)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-m-454-r2/111-m-454-r2.mp4",
+ "dosya": "https://archive.org/download/111-m-454-r2/111-m-454-r2.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 336.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 37.0,
+   "kare": "warreview1918/00000.5.jpg",
+   "parlaklik": 4.0,
+   "hareket": 0.4
+  },
+  {
+   "bas": 38.0,
+   "son": 89.5,
+   "kare": "warreview1918/00038.0.jpg",
+   "parlaklik": 104.8,
+   "hareket": 17.5
+  },
+  {
+   "bas": 90.5,
+   "son": 98.5,
+   "kare": "warreview1918/00090.5.jpg",
+   "parlaklik": 26.0,
+   "hareket": 5.0
+  },
+  {
+   "bas": 99.5,
+   "son": 130.5,
+   "kare": "warreview1918/00099.5.jpg",
+   "parlaklik": 125.4,
+   "hareket": 30.3
+  },
+  {
+   "bas": 131.5,
+   "son": 140.0,
+   "kare": "warreview1918/00131.5.jpg",
+   "parlaklik": 36.9,
+   "hareket": 1.4
+  },
+  {
+   "bas": 141.0,
+   "son": 162.0,
+   "kare": "warreview1918/00141.0.jpg",
+   "parlaklik": 91.0,
+   "hareket": 25.9
+  },
+  {
+   "bas": 163.0,
+   "son": 302.0,
+   "kare": "warreview1918/00163.0.jpg",
+   "parlaklik": 130.7,
+   "hareket": 22.3
+  },
+  {
+   "bas": 303.5,
+   "son": 336.0,
+   "kare": "warreview1918/00303.5.jpg",
+   "parlaklik": 2.3,
+   "hareket": 0.1
+  }
+ ]
+}

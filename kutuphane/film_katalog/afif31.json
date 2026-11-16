@@ -1,0 +1,925 @@
+{
+ "kimlik": "gov.archives.arc.654133",
+ "yil": 1952,
+ "baslik": "Turkey: The Land of \"In-Between\" (Armed Forces Information Film No. 31, 1952)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/gov.archives.arc.654133/gov.archives.arc.654133.mp4",
+ "dosya": "https://archive.org/download/gov.archives.arc.654133/gov.archives.arc.654133.mp4",
+ "yapimci": "U.S. Department of Defense, Office of Armed Forces Information & Education (NARA LI 263.2457)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Federal yapım (CC0, NARA). Açılış kartları 8–30 sn ve harita 100–112 sn kullanılmaz.",
+ "sure": 990.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 4.5,
+   "kare": "afif31/00000.5.jpg",
+   "parlaklik": 3.9,
+   "hareket": 0.3
+  },
+  {
+   "bas": 5.5,
+   "son": 6.5,
+   "kare": "afif31/00005.5.jpg",
+   "parlaklik": 109.7,
+   "hareket": 20.8
+  },
+  {
+   "bas": 7.5,
+   "son": 10.5,
+   "kare": "afif31/00007.5.jpg",
+   "parlaklik": 93.8,
+   "hareket": 10.4
+  },
+  {
+   "bas": 12.0,
+   "son": 25.5,
+   "kare": "afif31/00012.0.jpg",
+   "parlaklik": 91.3,
+   "hareket": 9.0
+  },
+  {
+   "bas": 26.5,
+   "son": 30.5,
+   "kare": "afif31/00026.5.jpg",
+   "parlaklik": 119.9,
+   "hareket": 6.7
+  },
+  {
+   "bas": 31.5,
+   "son": 37.0,
+   "kare": "afif31/00031.5.jpg",
+   "parlaklik": 125.3,
+   "hareket": 5.8
+  },
+  {
+   "bas": 38.0,
+   "son": 42.0,
+   "kare": "afif31/00038.0.jpg",
+   "parlaklik": 117.6,
+   "hareket": 3.6
+  },
+  {
+   "bas": 43.0,
+   "son": 46.0,
+   "kare": "afif31/00043.0.jpg",
+   "parlaklik": 121.7,
+   "hareket": 6.4
+  },
+  {
+   "bas": 47.0,
+   "son": 62.0,
+   "kare": "afif31/00047.0.jpg",
+   "parlaklik": 114.1,
+   "hareket": 9.3
+  },
+  {
+   "bas": 63.0,
+   "son": 73.0,
+   "kare": "afif31/00063.0.jpg",
+   "parlaklik": 130.7,
+   "hareket": 10.0
+  },
+  {
+   "bas": 74.0,
+   "son": 77.5,
+   "kare": "afif31/00074.0.jpg",
+   "parlaklik": 118.3,
+   "hareket": 18.5
+  },
+  {
+   "bas": 78.5,
+   "son": 94.5,
+   "kare": "afif31/00078.5.jpg",
+   "parlaklik": 121.8,
+   "hareket": 12.6
+  },
+  {
+   "bas": 95.5,
+   "son": 99.0,
+   "kare": "afif31/00095.5.jpg",
+   "parlaklik": 136.5,
+   "hareket": 6.1
+  },
+  {
+   "bas": 100.5,
+   "son": 113.5,
+   "kare": "afif31/00100.5.jpg",
+   "parlaklik": 107.7,
+   "hareket": 4.6
+  },
+  {
+   "bas": 114.5,
+   "son": 116.5,
+   "kare": "afif31/00114.5.jpg",
+   "parlaklik": 127.7,
+   "hareket": 4.3
+  },
+  {
+   "bas": 117.5,
+   "son": 120.0,
+   "kare": "afif31/00117.5.jpg",
+   "parlaklik": 117.4,
+   "hareket": 22.1
+  },
+  {
+   "bas": 121.0,
+   "son": 128.5,
+   "kare": "afif31/00121.0.jpg",
+   "parlaklik": 104.2,
+   "hareket": 21.5
+  },
+  {
+   "bas": 129.5,
+   "son": 131.5,
+   "kare": "afif31/00129.5.jpg",
+   "parlaklik": 136.6,
+   "hareket": 16.1
+  },
+  {
+   "bas": 132.5,
+   "son": 168.0,
+   "kare": "afif31/00132.5.jpg",
+   "parlaklik": 117.9,
+   "hareket": 25.6
+  },
+  {
+   "bas": 169.0,
+   "son": 180.5,
+   "kare": "afif31/00169.0.jpg",
+   "parlaklik": 106.3,
+   "hareket": 20.7
+  },
+  {
+   "bas": 181.5,
+   "son": 192.0,
+   "kare": "afif31/00181.5.jpg",
+   "parlaklik": 113.8,
+   "hareket": 21.0
+  },
+  {
+   "bas": 193.0,
+   "son": 199.5,
+   "kare": "afif31/00193.0.jpg",
+   "parlaklik": 106.5,
+   "hareket": 3.6
+  },
+  {
+   "bas": 200.5,
+   "son": 205.0,
+   "kare": "afif31/00200.5.jpg",
+   "parlaklik": 151.0,
+   "hareket": 10.0
+  },
+  {
+   "bas": 206.0,
+   "son": 215.5,
+   "kare": "afif31/00206.0.jpg",
+   "parlaklik": 121.7,
+   "hareket": 20.8
+  },
+  {
+   "bas": 216.5,
+   "son": 219.0,
+   "kare": "afif31/00216.5.jpg",
+   "parlaklik": 133.0,
+   "hareket": 4.2
+  },
+  {
+   "bas": 220.0,
+   "son": 224.0,
+   "kare": "afif31/00220.0.jpg",
+   "parlaklik": 119.0,
+   "hareket": 10.1
+  },
+  {
+   "bas": 225.0,
+   "son": 229.0,
+   "kare": "afif31/00225.0.jpg",
+   "parlaklik": 109.5,
+   "hareket": 7.8
+  },
+  {
+   "bas": 230.0,
+   "son": 235.5,
+   "kare": "afif31/00230.0.jpg",
+   "parlaklik": 111.3,
+   "hareket": 3.1
+  },
+  {
+   "bas": 236.5,
+   "son": 240.0,
+   "kare": "afif31/00236.5.jpg",
+   "parlaklik": 131.6,
+   "hareket": 5.6
+  },
+  {
+   "bas": 241.0,
+   "son": 244.0,
+   "kare": "afif31/00241.0.jpg",
+   "parlaklik": 114.9,
+   "hareket": 6.7
+  },
+  {
+   "bas": 245.0,
+   "son": 249.0,
+   "kare": "afif31/00245.0.jpg",
+   "parlaklik": 108.2,
+   "hareket": 17.3
+  },
+  {
+   "bas": 250.0,
+   "son": 252.0,
+   "kare": "afif31/00250.0.jpg",
+   "parlaklik": 113.0,
+   "hareket": 5.4
+  },
+  {
+   "bas": 253.5,
+   "son": 263.0,
+   "kare": "afif31/00253.5.jpg",
+   "parlaklik": 105.0,
+   "hareket": 20.4
+  },
+  {
+   "bas": 264.0,
+   "son": 266.5,
+   "kare": "afif31/00264.0.jpg",
+   "parlaklik": 117.2,
+   "hareket": 8.6
+  },
+  {
+   "bas": 268.0,
+   "son": 271.5,
+   "kare": "afif31/00268.0.jpg",
+   "parlaklik": 134.3,
+   "hareket": 8.6
+  },
+  {
+   "bas": 272.5,
+   "son": 280.0,
+   "kare": "afif31/00272.5.jpg",
+   "parlaklik": 117.3,
+   "hareket": 9.7
+  },
+  {
+   "bas": 281.0,
+   "son": 287.0,
+   "kare": "afif31/00281.0.jpg",
+   "parlaklik": 131.9,
+   "hareket": 8.7
+  },
+  {
+   "bas": 288.0,
+   "son": 290.0,
+   "kare": "afif31/00288.0.jpg",
+   "parlaklik": 119.7,
+   "hareket": 6.2
+  },
+  {
+   "bas": 291.0,
+   "son": 291.5,
+   "kare": "afif31/00291.0.jpg",
+   "parlaklik": 114.9,
+   "hareket": 7.2
+  },
+  {
+   "bas": 292.5,
+   "son": 293.0,
+   "kare": "afif31/00292.5.jpg",
+   "parlaklik": 136.7,
+   "hareket": 8.1
+  },
+  {
+   "bas": 294.0,
+   "son": 295.0,
+   "kare": "afif31/00294.0.jpg",
+   "parlaklik": 120.2,
+   "hareket": 13.1
+  },
+  {
+   "bas": 296.0,
+   "son": 296.5,
+   "kare": "afif31/00296.0.jpg",
+   "parlaklik": 124.8,
+   "hareket": 5.0
+  },
+  {
+   "bas": 297.5,
+   "son": 299.0,
+   "kare": "afif31/00297.5.jpg",
+   "parlaklik": 116.2,
+   "hareket": 5.0
+  },
+  {
+   "bas": 300.0,
+   "son": 304.5,
+   "kare": "afif31/00300.0.jpg",
+   "parlaklik": 117.4,
+   "hareket": 6.8
+  },
+  {
+   "bas": 305.5,
+   "son": 313.0,
+   "kare": "afif31/00305.5.jpg",
+   "parlaklik": 127.7,
+   "hareket": 4.6
+  },
+  {
+   "bas": 314.0,
+   "son": 316.5,
+   "kare": "afif31/00314.0.jpg",
+   "parlaklik": 131.6,
+   "hareket": 3.5
+  },
+  {
+   "bas": 317.5,
+   "son": 319.5,
+   "kare": "afif31/00317.5.jpg",
+   "parlaklik": 137.7,
+   "hareket": 4.7
+  },
+  {
+   "bas": 320.5,
+   "son": 325.0,
+   "kare": "afif31/00320.5.jpg",
+   "parlaklik": 138.1,
+   "hareket": 11.2
+  },
+  {
+   "bas": 326.0,
+   "son": 329.0,
+   "kare": "afif31/00326.0.jpg",
+   "parlaklik": 138.0,
+   "hareket": 5.9
+  },
+  {
+   "bas": 330.0,
+   "son": 379.0,
+   "kare": "afif31/00330.0.jpg",
+   "parlaklik": 146.7,
+   "hareket": 22.9
+  },
+  {
+   "bas": 380.0,
+   "son": 382.5,
+   "kare": "afif31/00380.0.jpg",
+   "parlaklik": 123.8,
+   "hareket": 7.2
+  },
+  {
+   "bas": 383.5,
+   "son": 385.5,
+   "kare": "afif31/00383.5.jpg",
+   "parlaklik": 105.2,
+   "hareket": 8.8
+  },
+  {
+   "bas": 386.5,
+   "son": 388.0,
+   "kare": "afif31/00386.5.jpg",
+   "parlaklik": 99.2,
+   "hareket": 8.1
+  },
+  {
+   "bas": 389.0,
+   "son": 392.5,
+   "kare": "afif31/00389.0.jpg",
+   "parlaklik": 120.7,
+   "hareket": 13.4
+  },
+  {
+   "bas": 393.5,
+   "son": 396.0,
+   "kare": "afif31/00393.5.jpg",
+   "parlaklik": 101.9,
+   "hareket": 12.9
+  },
+  {
+   "bas": 397.0,
+   "son": 408.5,
+   "kare": "afif31/00397.0.jpg",
+   "parlaklik": 120.7,
+   "hareket": 19.8
+  },
+  {
+   "bas": 409.5,
+   "son": 415.0,
+   "kare": "afif31/00409.5.jpg",
+   "parlaklik": 110.9,
+   "hareket": 6.3
+  },
+  {
+   "bas": 416.0,
+   "son": 435.5,
+   "kare": "afif31/00416.0.jpg",
+   "parlaklik": 122.8,
+   "hareket": 16.8
+  },
+  {
+   "bas": 436.5,
+   "son": 438.5,
+   "kare": "afif31/00436.5.jpg",
+   "parlaklik": 119.2,
+   "hareket": 15.7
+  },
+  {
+   "bas": 439.5,
+   "son": 458.0,
+   "kare": "afif31/00439.5.jpg",
+   "parlaklik": 119.3,
+   "hareket": 16.6
+  },
+  {
+   "bas": 459.0,
+   "son": 461.5,
+   "kare": "afif31/00459.0.jpg",
+   "parlaklik": 90.1,
+   "hareket": 9.0
+  },
+  {
+   "bas": 462.5,
+   "son": 464.5,
+   "kare": "afif31/00462.5.jpg",
+   "parlaklik": 110.3,
+   "hareket": 7.1
+  },
+  {
+   "bas": 465.5,
+   "son": 479.0,
+   "kare": "afif31/00465.5.jpg",
+   "parlaklik": 120.2,
+   "hareket": 16.9
+  },
+  {
+   "bas": 480.0,
+   "son": 485.0,
+   "kare": "afif31/00480.0.jpg",
+   "parlaklik": 100.8,
+   "hareket": 19.6
+  },
+  {
+   "bas": 486.0,
+   "son": 489.0,
+   "kare": "afif31/00486.0.jpg",
+   "parlaklik": 110.1,
+   "hareket": 8.6
+  },
+  {
+   "bas": 490.0,
+   "son": 493.5,
+   "kare": "afif31/00490.0.jpg",
+   "parlaklik": 116.9,
+   "hareket": 12.9
+  },
+  {
+   "bas": 494.5,
+   "son": 499.0,
+   "kare": "afif31/00494.5.jpg",
+   "parlaklik": 95.7,
+   "hareket": 9.4
+  },
+  {
+   "bas": 500.0,
+   "son": 501.5,
+   "kare": "afif31/00500.0.jpg",
+   "parlaklik": 121.7,
+   "hareket": 4.0
+  },
+  {
+   "bas": 503.0,
+   "son": 504.5,
+   "kare": "afif31/00503.0.jpg",
+   "parlaklik": 128.4,
+   "hareket": 6.2
+  },
+  {
+   "bas": 505.5,
+   "son": 526.5,
+   "kare": "afif31/00505.5.jpg",
+   "parlaklik": 145.5,
+   "hareket": 30.1
+  },
+  {
+   "bas": 527.5,
+   "son": 530.5,
+   "kare": "afif31/00527.5.jpg",
+   "parlaklik": 121.9,
+   "hareket": 5.4
+  },
+  {
+   "bas": 531.5,
+   "son": 539.0,
+   "kare": "afif31/00531.5.jpg",
+   "parlaklik": 111.3,
+   "hareket": 27.3
+  },
+  {
+   "bas": 540.0,
+   "son": 546.5,
+   "kare": "afif31/00540.0.jpg",
+   "parlaklik": 151.5,
+   "hareket": 16.2
+  },
+  {
+   "bas": 547.5,
+   "son": 555.0,
+   "kare": "afif31/00547.5.jpg",
+   "parlaklik": 131.7,
+   "hareket": 19.2
+  },
+  {
+   "bas": 556.0,
+   "son": 557.5,
+   "kare": "afif31/00556.0.jpg",
+   "parlaklik": 84.4,
+   "hareket": 10.3
+  },
+  {
+   "bas": 558.5,
+   "son": 561.0,
+   "kare": "afif31/00558.5.jpg",
+   "parlaklik": 120.1,
+   "hareket": 10.3
+  },
+  {
+   "bas": 562.0,
+   "son": 565.5,
+   "kare": "afif31/00562.0.jpg",
+   "parlaklik": 86.7,
+   "hareket": 5.6
+  },
+  {
+   "bas": 566.5,
+   "son": 577.5,
+   "kare": "afif31/00566.5.jpg",
+   "parlaklik": 102.1,
+   "hareket": 7.6
+  },
+  {
+   "bas": 578.5,
+   "son": 604.0,
+   "kare": "afif31/00578.5.jpg",
+   "parlaklik": 137.9,
+   "hareket": 23.8
+  },
+  {
+   "bas": 605.0,
+   "son": 611.0,
+   "kare": "afif31/00605.0.jpg",
+   "parlaklik": 125.2,
+   "hareket": 9.8
+  },
+  {
+   "bas": 612.0,
+   "son": 627.5,
+   "kare": "afif31/00612.0.jpg",
+   "parlaklik": 113.4,
+   "hareket": 10.0
+  },
+  {
+   "bas": 628.5,
+   "son": 634.0,
+   "kare": "afif31/00628.5.jpg",
+   "parlaklik": 119.1,
+   "hareket": 6.1
+  },
+  {
+   "bas": 635.0,
+   "son": 639.0,
+   "kare": "afif31/00635.0.jpg",
+   "parlaklik": 113.2,
+   "hareket": 11.2
+  },
+  {
+   "bas": 640.0,
+   "son": 645.0,
+   "kare": "afif31/00640.0.jpg",
+   "parlaklik": 110.0,
+   "hareket": 10.8
+  },
+  {
+   "bas": 646.0,
+   "son": 648.5,
+   "kare": "afif31/00646.0.jpg",
+   "parlaklik": 99.7,
+   "hareket": 10.2
+  },
+  {
+   "bas": 649.5,
+   "son": 668.0,
+   "kare": "afif31/00649.5.jpg",
+   "parlaklik": 127.9,
+   "hareket": 14.6
+  },
+  {
+   "bas": 669.0,
+   "son": 675.0,
+   "kare": "afif31/00669.0.jpg",
+   "parlaklik": 97.6,
+   "hareket": 16.5
+  },
+  {
+   "bas": 676.0,
+   "son": 681.5,
+   "kare": "afif31/00676.0.jpg",
+   "parlaklik": 125.5,
+   "hareket": 4.1
+  },
+  {
+   "bas": 682.5,
+   "son": 685.0,
+   "kare": "afif31/00682.5.jpg",
+   "parlaklik": 122.4,
+   "hareket": 4.0
+  },
+  {
+   "bas": 686.5,
+   "son": 688.5,
+   "kare": "afif31/00686.5.jpg",
+   "parlaklik": 91.4,
+   "hareket": 2.0
+  },
+  {
+   "bas": 689.5,
+   "son": 696.0,
+   "kare": "afif31/00689.5.jpg",
+   "parlaklik": 125.5,
+   "hareket": 4.0
+  },
+  {
+   "bas": 697.0,
+   "son": 701.0,
+   "kare": "afif31/00697.0.jpg",
+   "parlaklik": 123.6,
+   "hareket": 14.0
+  },
+  {
+   "bas": 702.0,
+   "son": 711.0,
+   "kare": "afif31/00702.0.jpg",
+   "parlaklik": 96.0,
+   "hareket": 13.8
+  },
+  {
+   "bas": 712.0,
+   "son": 715.0,
+   "kare": "afif31/00712.0.jpg",
+   "parlaklik": 106.9,
+   "hareket": 8.0
+  },
+  {
+   "bas": 716.5,
+   "son": 728.0,
+   "kare": "afif31/00716.5.jpg",
+   "parlaklik": 140.6,
+   "hareket": 7.7
+  },
+  {
+   "bas": 729.0,
+   "son": 731.5,
+   "kare": "afif31/00729.0.jpg",
+   "parlaklik": 114.3,
+   "hareket": 6.0
+  },
+  {
+   "bas": 732.5,
+   "son": 735.0,
+   "kare": "afif31/00732.5.jpg",
+   "parlaklik": 132.6,
+   "hareket": 4.8
+  },
+  {
+   "bas": 736.0,
+   "son": 740.0,
+   "kare": "afif31/00736.0.jpg",
+   "parlaklik": 96.8,
+   "hareket": 16.4
+  },
+  {
+   "bas": 741.0,
+   "son": 745.0,
+   "kare": "afif31/00741.0.jpg",
+   "parlaklik": 91.7,
+   "hareket": 10.4
+  },
+  {
+   "bas": 746.0,
+   "son": 748.0,
+   "kare": "afif31/00746.0.jpg",
+   "parlaklik": 130.7,
+   "hareket": 8.4
+  },
+  {
+   "bas": 749.0,
+   "son": 750.5,
+   "kare": "afif31/00749.0.jpg",
+   "parlaklik": 120.0,
+   "hareket": 10.5
+  },
+  {
+   "bas": 751.5,
+   "son": 760.0,
+   "kare": "afif31/00751.5.jpg",
+   "parlaklik": 105.8,
+   "hareket": 3.8
+  },
+  {
+   "bas": 761.0,
+   "son": 765.5,
+   "kare": "afif31/00761.0.jpg",
+   "parlaklik": 118.1,
+   "hareket": 5.8
+  },
+  {
+   "bas": 766.5,
+   "son": 770.0,
+   "kare": "afif31/00766.5.jpg",
+   "parlaklik": 98.6,
+   "hareket": 9.9
+  },
+  {
+   "bas": 771.0,
+   "son": 777.5,
+   "kare": "afif31/00771.0.jpg",
+   "parlaklik": 123.0,
+   "hareket": 17.2
+  },
+  {
+   "bas": 778.5,
+   "son": 781.0,
+   "kare": "afif31/00778.5.jpg",
+   "parlaklik": 149.3,
+   "hareket": 11.7
+  },
+  {
+   "bas": 782.0,
+   "son": 828.0,
+   "kare": "afif31/00782.0.jpg",
+   "parlaklik": 87.7,
+   "hareket": 29.5
+  },
+  {
+   "bas": 829.0,
+   "son": 833.0,
+   "kare": "afif31/00829.0.jpg",
+   "parlaklik": 118.8,
+   "hareket": 4.1
+  },
+  {
+   "bas": 834.0,
+   "son": 840.0,
+   "kare": "afif31/00834.0.jpg",
+   "parlaklik": 127.5,
+   "hareket": 16.0
+  },
+  {
+   "bas": 841.0,
+   "son": 850.5,
+   "kare": "afif31/00841.0.jpg",
+   "parlaklik": 139.7,
+   "hareket": 8.3
+  },
+  {
+   "bas": 851.5,
+   "son": 878.0,
+   "kare": "afif31/00851.5.jpg",
+   "parlaklik": 126.2,
+   "hareket": 25.3
+  },
+  {
+   "bas": 879.5,
+   "son": 896.0,
+   "kare": "afif31/00879.5.jpg",
+   "parlaklik": 121.5,
+   "hareket": 21.8
+  },
+  {
+   "bas": 897.0,
+   "son": 914.0,
+   "kare": "afif31/00897.0.jpg",
+   "parlaklik": 125.5,
+   "hareket": 23.4
+  },
+  {
+   "bas": 915.0,
+   "son": 918.0,
+   "kare": "afif31/00915.0.jpg",
+   "parlaklik": 120.1,
+   "hareket": 10.7
+  },
+  {
+   "bas": 919.0,
+   "son": 921.5,
+   "kare": "afif31/00919.0.jpg",
+   "parlaklik": 126.2,
+   "hareket": 7.3
+  },
+  {
+   "bas": 922.5,
+   "son": 926.5,
+   "kare": "afif31/00922.5.jpg",
+   "parlaklik": 116.4,
+   "hareket": 13.0
+  },
+  {
+   "bas": 927.5,
+   "son": 941.5,
+   "kare": "afif31/00927.5.jpg",
+   "parlaklik": 125.2,
+   "hareket": 25.4
+  },
+  {
+   "bas": 942.5,
+   "son": 945.0,
+   "kare": "afif31/00942.5.jpg",
+   "parlaklik": 114.1,
+   "hareket": 11.9
+  },
+  {
+   "bas": 946.0,
+   "son": 947.0,
+   "kare": "afif31/00946.0.jpg",
+   "parlaklik": 131.6,
+   "hareket": 5.5
+  },
+  {
+   "bas": 948.0,
+   "son": 949.5,
+   "kare": "afif31/00948.0.jpg",
+   "parlaklik": 111.7,
+   "hareket": 15.7
+  },
+  {
+   "bas": 950.5,
+   "son": 952.0,
+   "kare": "afif31/00950.5.jpg",
+   "parlaklik": 105.6,
+   "hareket": 8.8
+  },
+  {
+   "bas": 953.0,
+   "son": 958.5,
+   "kare": "afif31/00953.0.jpg",
+   "parlaklik": 118.1,
+   "hareket": 9.8
+  },
+  {
+   "bas": 959.5,
+   "son": 963.5,
+   "kare": "afif31/00959.5.jpg",
+   "parlaklik": 123.1,
+   "hareket": 4.7
+  },
+  {
+   "bas": 964.5,
+   "son": 970.0,
+   "kare": "afif31/00964.5.jpg",
+   "parlaklik": 117.9,
+   "hareket": 4.1
+  },
+  {
+   "bas": 971.0,
+   "son": 974.5,
+   "kare": "afif31/00971.0.jpg",
+   "parlaklik": 121.7,
+   "hareket": 3.3
+  },
+  {
+   "bas": 975.5,
+   "son": 979.0,
+   "kare": "afif31/00975.5.jpg",
+   "parlaklik": 110.2,
+   "hareket": 4.1
+  },
+  {
+   "bas": 980.0,
+   "son": 988.5,
+   "kare": "afif31/00980.0.jpg",
+   "parlaklik": 95.9,
+   "hareket": 16.4
+  }
+ ],
+ "haric_aralik": [
+  [
+   0,
+   30.5
+  ],
+  [
+   100,
+   112
+  ],
+  [
+   980,
+   990
+  ]
+ ],
+ "haric_notu": "2026-11-11: açılış kartları, harita, kapanış kartı kapalı"
+}

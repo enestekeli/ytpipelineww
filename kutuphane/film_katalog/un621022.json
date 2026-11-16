@@ -1,0 +1,179 @@
+{
+ "kimlik": "un-un-v35-r86",
+ "yil": 1962,
+ "baslik": "Universal Newsreel Vol. 35 Rel. 86: The Red Threat — President Orders Cuban Blockade (22.10.1962)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/un-un-v35-r86/un-un-v35-r86.mp4",
+ "dosya": "https://archive.org/download/un-un-v35-r86/un-un-v35-r86.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 377.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "un621022/00000.5.jpg",
+   "parlaklik": 60.0,
+   "hareket": 14.0
+  },
+  {
+   "bas": 3.0,
+   "son": 5.5,
+   "kare": "un621022/00003.0.jpg",
+   "parlaklik": 9.0,
+   "hareket": 4.7
+  },
+  {
+   "bas": 7.5,
+   "son": 11.0,
+   "kare": "un621022/00007.5.jpg",
+   "parlaklik": 50.7,
+   "hareket": 2.6
+  },
+  {
+   "bas": 12.0,
+   "son": 47.5,
+   "kare": "un621022/00012.0.jpg",
+   "parlaklik": 49.3,
+   "hareket": 3.8
+  },
+  {
+   "bas": 48.5,
+   "son": 97.0,
+   "kare": "un621022/00048.5.jpg",
+   "parlaklik": 60.3,
+   "hareket": 8.5
+  },
+  {
+   "bas": 98.0,
+   "son": 115.0,
+   "kare": "un621022/00098.0.jpg",
+   "parlaklik": 54.1,
+   "hareket": 3.5
+  },
+  {
+   "bas": 116.0,
+   "son": 176.5,
+   "kare": "un621022/00116.0.jpg",
+   "parlaklik": 56.1,
+   "hareket": 3.1
+  },
+  {
+   "bas": 177.5,
+   "son": 179.5,
+   "kare": "un621022/00177.5.jpg",
+   "parlaklik": 53.8,
+   "hareket": 4.9
+  },
+  {
+   "bas": 180.5,
+   "son": 182.0,
+   "kare": "un621022/00180.5.jpg",
+   "parlaklik": 94.7,
+   "hareket": 4.0
+  },
+  {
+   "bas": 183.0,
+   "son": 185.5,
+   "kare": "un621022/00183.0.jpg",
+   "parlaklik": 87.1,
+   "hareket": 9.7
+  },
+  {
+   "bas": 186.5,
+   "son": 196.0,
+   "kare": "un621022/00186.5.jpg",
+   "parlaklik": 52.8,
+   "hareket": 3.9
+  },
+  {
+   "bas": 197.0,
+   "son": 199.0,
+   "kare": "un621022/00197.0.jpg",
+   "parlaklik": 44.8,
+   "hareket": 1.9
+  },
+  {
+   "bas": 200.0,
+   "son": 230.5,
+   "kare": "un621022/00200.0.jpg",
+   "parlaklik": 61.6,
+   "hareket": 24.5
+  },
+  {
+   "bas": 231.5,
+   "son": 266.0,
+   "kare": "un621022/00231.5.jpg",
+   "parlaklik": 74.2,
+   "hareket": 24.7
+  },
+  {
+   "bas": 267.0,
+   "son": 268.5,
+   "kare": "un621022/00267.0.jpg",
+   "parlaklik": 83.0,
+   "hareket": 11.7
+  },
+  {
+   "bas": 269.5,
+   "son": 281.0,
+   "kare": "un621022/00269.5.jpg",
+   "parlaklik": 40.5,
+   "hareket": 17.9
+  },
+  {
+   "bas": 282.0,
+   "son": 305.0,
+   "kare": "un621022/00282.0.jpg",
+   "parlaklik": 56.4,
+   "hareket": 18.2
+  },
+  {
+   "bas": 306.0,
+   "son": 309.0,
+   "kare": "un621022/00306.0.jpg",
+   "parlaklik": 44.1,
+   "hareket": 1.6
+  },
+  {
+   "bas": 310.0,
+   "son": 334.0,
+   "kare": "un621022/00310.0.jpg",
+   "parlaklik": 48.7,
+   "hareket": 13.1
+  },
+  {
+   "bas": 335.0,
+   "son": 373.5,
+   "kare": "un621022/00335.0.jpg",
+   "parlaklik": 59.1,
+   "hareket": 14.8
+  },
+  {
+   "bas": 374.5,
+   "son": 376.5,
+   "kare": "un621022/00374.5.jpg",
+   "parlaklik": 6.2,
+   "hareket": 1.6
+  }
+ ],
+ "haric_aralik": [
+  [
+   0,
+   11.5
+  ],
+  [
+   160,
+   377
+  ]
+ ],
+ "haric_notu": "2026-11-11: yalnız Kennedy konuşması (12–160 sn) doğrulandı"
+}

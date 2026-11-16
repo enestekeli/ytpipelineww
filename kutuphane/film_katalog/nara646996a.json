@@ -1,0 +1,825 @@
+{
+ "kimlik": "gov.archives.arc.646996.r1",
+ "yil": 1957,
+ "baslik": "Egypt-Israel Disturbances, Reel 1 (NARA, CIA compilation)",
+ "lisans": "Public domain / CC0 (NARA)",
+ "katalog_url": "https://archive.org/download/gov.archives.arc.646996.r1/gov.archives.arc.646996.r1.mp4",
+ "dosya": "https://archive.org/download/gov.archives.arc.646996.r1/gov.archives.arc.646996.r1.mp4",
+ "yapimci": "CIA haber filmi derlemesi (NARA RG 263, National Security Council / CIA)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haber filmi derlemesi)",
+   null
+  ]
+ ],
+ "telif_de": "NARA: CC0 / kamu malı (federal kayıt). İçerdiği haber filmlerinin özgün yapımcıları belirsiz; Almanya: belirsiz",
+ "telif_notu": "Derleme: özgün kaynak logosu/damgası görünen plan seçilmez.",
+ "sure": 675.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 5.0,
+   "kare": "nara646996a/00000.5.jpg",
+   "parlaklik": 3.6,
+   "hareket": 0.9,
+   "aciklama": "Archive leader 'Reel 1 of 3'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 6.0,
+   "son": 9.5,
+   "kare": "nara646996a/00006.0.jpg",
+   "parlaklik": 69.3,
+   "hareket": 5.3,
+   "aciklama": "Movietone News title 'News Flashes'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 10.5,
+   "son": 61.0,
+   "kare": "nara646996a/00010.5.jpg",
+   "parlaklik": 110.1,
+   "hareket": 26.6,
+   "aciklama": "Movietone title; arrested Algerian FLN leaders under French guard (Oct 1956); Movietone title 'Border Incidents…'; horsemen on border patrol",
+   "etiketler": [
+    "algeria",
+    "fln",
+    "arrest",
+    "france",
+    "border",
+    "patrol"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "titles 10.5-12.3 and 42.3-48.7; clean 12.5-42.0 and 49.0-61.0"
+  },
+  {
+   "bas": 62.0,
+   "son": 65.0,
+   "kare": "nara646996a/00062.0.jpg",
+   "parlaklik": 98.3,
+   "hareket": 22.8,
+   "aciklama": "Israeli soldier aiming rifle from brush on border",
+   "etiketler": [
+    "israel",
+    "soldier",
+    "rifle",
+    "border"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 66.0,
+   "son": 86.5,
+   "kare": "nara646996a/00066.0.jpg",
+   "parlaklik": 91.0,
+   "hareket": 28.1,
+   "aciklama": "Border incident: dog, mine dug up, Arab villagers questioned by soldiers",
+   "etiketler": [
+    "border",
+    "mine",
+    "israel",
+    "villagers",
+    "incident"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 87.5,
+   "son": 96.5,
+   "kare": "nara646996a/00087.5.jpg",
+   "parlaklik": 102.0,
+   "hareket": 24.7,
+   "aciklama": "Arab elder; soldiers in jeep",
+   "etiketler": [
+    "arab",
+    "soldiers",
+    "jeep",
+    "border"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 97.5,
+   "son": 103.5,
+   "kare": "nara646996a/00097.5.jpg",
+   "parlaklik": 74.7,
+   "hareket": 5.2,
+   "aciklama": "Movietone title 'Tunis Nationalists Protest Arrest of Five Arab Leaders'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 104.5,
+   "son": 174.0,
+   "kare": "nara646996a/00104.5.jpg",
+   "parlaklik": 94.8,
+   "hareket": 32.6,
+   "aciklama": "Tunis: dignitaries and troops, Arab leader in open car, city with minaret, street crowds seen from above, press conference",
+   "etiketler": [
+    "tunis",
+    "north africa",
+    "protest",
+    "arab",
+    "crowd",
+    "1956"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 175.5,
+   "son": 181.5,
+   "kare": "nara646996a/00175.5.jpg",
+   "parlaklik": 67.2,
+   "hareket": 4.4,
+   "aciklama": "Movietone title 'Veto of U.S. Peace Proposal Inspires U.N. Session'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 182.5,
+   "son": 188.5,
+   "kare": "nara646996a/00182.5.jpg",
+   "parlaklik": 79.3,
+   "hareket": 6.5,
+   "aciklama": "UN Security Council chamber, wide view",
+   "etiketler": [
+    "united nations",
+    "security council",
+    "chamber"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 189.5,
+   "son": 193.5,
+   "kare": "nara646996a/00189.5.jpg",
+   "parlaklik": 60.7,
+   "hareket": 9.0,
+   "aciklama": "Egyptian delegate at UN Security Council (EGYPT nameplate)",
+   "etiketler": [
+    "united nations",
+    "security council",
+    "egypt",
+    "delegate"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 194.5,
+   "son": 209.5,
+   "kare": "nara646996a/00194.5.jpg",
+   "parlaklik": 71.9,
+   "hareket": 5.2,
+   "aciklama": "Israeli delegate at UN Security Council (ISRAEL nameplate), possibly Abba Eban",
+   "etiketler": [
+    "united nations",
+    "security council",
+    "israel",
+    "delegate"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 210.5,
+   "son": 256.5,
+   "kare": "nara646996a/00210.5.jpg",
+   "parlaklik": 59.5,
+   "hareket": 6.4,
+   "aciklama": "US delegate at UN Security Council (UNITED STATES nameplate)",
+   "etiketler": [
+    "united nations",
+    "security council",
+    "united states",
+    "delegate"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 257.5,
+   "son": 267.5,
+   "kare": "nara646996a/00257.5.jpg",
+   "parlaklik": 69.9,
+   "hareket": 5.3,
+   "aciklama": "Security Council in session",
+   "etiketler": [
+    "united nations",
+    "security council",
+    "session"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 268.5,
+   "son": 279.5,
+   "kare": "nara646996a/00268.5.jpg",
+   "parlaklik": 76.4,
+   "hareket": 23.6,
+   "aciklama": "Security Council vote, hands raised",
+   "etiketler": [
+    "united nations",
+    "security council",
+    "vote",
+    "veto"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 280.5,
+   "son": 285.5,
+   "kare": "nara646996a/00280.5.jpg",
+   "parlaklik": 73.8,
+   "hareket": 5.3,
+   "aciklama": "Security Council session, wide view",
+   "etiketler": [
+    "united nations",
+    "security council",
+    "session"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 286.5,
+   "son": 296.0,
+   "kare": "nara646996a/00286.5.jpg",
+   "parlaklik": 71.1,
+   "hareket": 18.9,
+   "aciklama": "Movietone title 'British and French Join Israeli Force Attacking Egypt'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 297.0,
+   "son": 300.0,
+   "kare": "nara646996a/00297.0.jpg",
+   "parlaklik": 109.5,
+   "hareket": 8.6,
+   "aciklama": "Israeli troops in parade formation",
+   "etiketler": [
+    "israel",
+    "idf",
+    "troops",
+    "parade"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 301.0,
+   "son": 321.5,
+   "kare": "nara646996a/00301.0.jpg",
+   "parlaklik": 102.3,
+   "hareket": 25.6,
+   "aciklama": "Moshe Dayan (eye patch) reviewing troops; tanks and half-tracks on beach",
+   "etiketler": [
+    "dayan",
+    "israel",
+    "idf",
+    "tanks",
+    "troops",
+    "sinai"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 322.5,
+   "son": 328.5,
+   "kare": "nara646996a/00322.5.jpg",
+   "parlaklik": 84.6,
+   "hareket": 4.1,
+   "aciklama": "Movietone title 'There Will Be No U.S. Involvement in Mideast Says Ike'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 329.5,
+   "son": 334.0,
+   "kare": "nara646996a/00329.5.jpg",
+   "parlaklik": 76.8,
+   "hareket": 6.4,
+   "aciklama": "Eisenhower at desk in Oval Office delivering TV address, 31 Oct 1956",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "white house",
+    "television",
+    "president"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 335.0,
+   "son": 338.5,
+   "kare": "nara646996a/00335.0.jpg",
+   "parlaklik": 95.1,
+   "hareket": 4.1,
+   "aciklama": "Eisenhower TV address, close-up",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "television",
+    "president"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 339.5,
+   "son": 365.0,
+   "kare": "nara646996a/00339.5.jpg",
+   "parlaklik": 81.9,
+   "hareket": 4.9,
+   "aciklama": "Eisenhower TV address, wide shot",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "oval office",
+    "president"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 366.0,
+   "son": 367.0,
+   "kare": "nara646996a/00366.0.jpg",
+   "parlaklik": 98.3,
+   "hareket": 9.5,
+   "aciklama": "Newsreel cameramen filming Eisenhower's address",
+   "etiketler": [
+    "cameramen",
+    "newsreel",
+    "white house",
+    "press"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 368.0,
+   "son": 398.0,
+   "kare": "nara646996a/00368.0.jpg",
+   "parlaklik": 102.9,
+   "hareket": 6.5,
+   "aciklama": "Eisenhower TV address, close-up",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "television",
+    "president"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 399.0,
+   "son": 400.0,
+   "kare": "nara646996a/00399.0.jpg",
+   "parlaklik": 103.6,
+   "hareket": 17.9,
+   "aciklama": "Newsreel cameramen filming Eisenhower's address",
+   "etiketler": [
+    "cameramen",
+    "newsreel",
+    "white house",
+    "press"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 401.0,
+   "son": 410.0,
+   "kare": "nara646996a/00401.0.jpg",
+   "parlaklik": 102.4,
+   "hareket": 5.3,
+   "aciklama": "Eisenhower TV address, close-up",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "television",
+    "president"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 411.0,
+   "son": 430.0,
+   "kare": "nara646996a/00411.0.jpg",
+   "parlaklik": 102.7,
+   "hareket": 5.7,
+   "aciklama": "Eisenhower TV address, close-up",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "television",
+    "president"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 431.0,
+   "son": 441.5,
+   "kare": "nara646996a/00431.0.jpg",
+   "parlaklik": 97.3,
+   "hareket": 5.5,
+   "aciklama": "Eisenhower TV address, medium shot",
+   "etiketler": [
+    "eisenhower",
+    "address",
+    "oval office",
+    "president"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 442.5,
+   "son": 448.5,
+   "kare": "nara646996a/00442.5.jpg",
+   "parlaklik": 70.0,
+   "hareket": 6.8,
+   "aciklama": "Movietone title 'Egyptian Crisis Causing Concern the World Over'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 450.0,
+   "son": 473.0,
+   "kare": "nara646996a/00450.0.jpg",
+   "parlaklik": 106.0,
+   "hareket": 22.1,
+   "aciklama": "Sinai battlefield: Israeli troops, captured Egyptian guns, wrecked tank, wounded Egyptian soldier",
+   "etiketler": [
+    "sinai",
+    "israel",
+    "egypt",
+    "battlefield",
+    "captured",
+    "tank"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 474.0,
+   "son": 477.5,
+   "kare": "nara646996a/00474.0.jpg",
+   "parlaklik": 108.7,
+   "hareket": 20.4,
+   "aciklama": "Dead soldier at barbed wire, Sinai",
+   "etiketler": [
+    "sinai",
+    "casualty",
+    "barbed wire",
+    "war"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 478.5,
+   "son": 480.5,
+   "kare": "nara646996a/00478.5.jpg",
+   "parlaklik": 60.6,
+   "hareket": 15.4,
+   "aciklama": "Column of soldiers seen through window",
+   "etiketler": [
+    "soldiers",
+    "column",
+    "sinai"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 481.5,
+   "son": 534.0,
+   "kare": "nara646996a/00481.5.jpg",
+   "parlaklik": 111.6,
+   "hareket": 31.0,
+   "aciklama": "Egyptian prisoners marched under Israeli guard, Israeli soldiers, crowd at street kiosk in Israel",
+   "etiketler": [
+    "egypt",
+    "prisoners",
+    "israel",
+    "soldiers",
+    "sinai",
+    "pow"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 535.0,
+   "son": 597.0,
+   "kare": "nara646996a/00535.0.jpg",
+   "parlaklik": 106.8,
+   "hareket": 26.3,
+   "aciklama": "Israeli home front (newspapers, women packing), ships at sea, Egyptian POWs; mass rally in Trafalgar Square, London (Nov 1956)",
+   "etiketler": [
+    "israel",
+    "pow",
+    "london",
+    "trafalgar square",
+    "protest",
+    "rally"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 598.0,
+   "son": 604.0,
+   "kare": "nara646996a/00598.0.jpg",
+   "parlaklik": 77.0,
+   "hareket": 11.2,
+   "aciklama": "Movietone title 'British and French Cease-Fire at Suez After Taking Said'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 605.0,
+   "son": 608.0,
+   "kare": "nara646996a/00605.0.jpg",
+   "parlaklik": 100.2,
+   "hareket": 3.9,
+   "aciklama": "Warship guns and fleet at sea",
+   "etiketler": [
+    "warship",
+    "guns",
+    "fleet",
+    "navy",
+    "suez"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 609.0,
+   "son": 636.5,
+   "kare": "nara646996a/00609.0.jpg",
+   "parlaklik": 103.4,
+   "hareket": 25.4,
+   "aciklama": "Landing craft beside troopship, vehicles loading; night: paratroopers preparing",
+   "etiketler": [
+    "landing craft",
+    "troopship",
+    "invasion",
+    "paratroopers",
+    "suez"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 637.5,
+   "son": 639.0,
+   "kare": "nara646996a/00637.5.jpg",
+   "parlaklik": 109.6,
+   "hareket": 6.8,
+   "aciklama": "Transport aircraft in flight",
+   "etiketler": [
+    "aircraft",
+    "transport",
+    "airborne"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 640.0,
+   "son": 642.0,
+   "kare": "nara646996a/00640.0.jpg",
+   "parlaklik": 71.0,
+   "hareket": 9.1,
+   "aciklama": "Paratroopers seated inside transport aircraft",
+   "etiketler": [
+    "paratroopers",
+    "aircraft",
+    "airborne"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 643.0,
+   "son": 669.5,
+   "kare": "nara646996a/00643.0.jpg",
+   "parlaklik": 37.9,
+   "hareket": 24.4,
+   "aciklama": "Paratroopers jumping from aircraft door; aerial view of Port Said coast and Gamil airfield",
+   "etiketler": [
+    "paratroopers",
+    "parachute",
+    "airborne",
+    "port said",
+    "gamil",
+    "aerial"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 670.5,
+   "son": 675.0,
+   "kare": "nara646996a/00670.5.jpg",
+   "parlaklik": 2.6,
+   "hareket": 0.3,
+   "aciklama": "'End of Reel 1' text",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  }
+ ],
+ "haric_aralik": [
+  [
+   0,
+   676.5
+  ]
+ ],
+ "haric_aralik_once": [
+  [
+   0.5,
+   5.0
+  ],
+  [
+   6.0,
+   9.5
+  ],
+  [
+   10.5,
+   12.4
+  ],
+  [
+   42.2,
+   48.8
+  ],
+  [
+   97.5,
+   103.5
+  ],
+  [
+   175.5,
+   181.5
+  ],
+  [
+   286.5,
+   296.0
+  ],
+  [
+   322.5,
+   328.5
+  ],
+  [
+   442.5,
+   448.5
+  ],
+  [
+   598.0,
+   604.0
+  ],
+  [
+   670.5,
+   675.0
+  ]
+ ],
+ "film_haric": "Fox Movietone News derlemesi — ticari arşiv telifi; kullanıcı kararına kadar kullanılmaz (2026-10-26)"
+}

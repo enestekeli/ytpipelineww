@@ -1,0 +1,133 @@
+{
+ "kimlik": "111-m-606-r2",
+ "yil": 1918,
+ "baslik": "Convoy in World War I (U.S. Army Signal Corps, 1918)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-m-606-r2/111-m-606-r2.mp4",
+ "dosya": "https://archive.org/download/111-m-606-r2/111-m-606-r2.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 283.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 8.5,
+   "kare": "convoy1918/00000.5.jpg",
+   "parlaklik": 1.8,
+   "hareket": 0.1
+  },
+  {
+   "bas": 10.0,
+   "son": 44.0,
+   "kare": "convoy1918/00010.0.jpg",
+   "parlaklik": 91.8,
+   "hareket": 14.6
+  },
+  {
+   "bas": 45.0,
+   "son": 59.0,
+   "kare": "convoy1918/00045.0.jpg",
+   "parlaklik": 102.3,
+   "hareket": 5.6
+  },
+  {
+   "bas": 60.0,
+   "son": 77.5,
+   "kare": "convoy1918/00060.0.jpg",
+   "parlaklik": 104.2,
+   "hareket": 10.0
+  },
+  {
+   "bas": 78.5,
+   "son": 89.0,
+   "kare": "convoy1918/00078.5.jpg",
+   "parlaklik": 105.8,
+   "hareket": 4.5
+  },
+  {
+   "bas": 90.0,
+   "son": 128.5,
+   "kare": "convoy1918/00090.0.jpg",
+   "parlaklik": 101.5,
+   "hareket": 10.9
+  },
+  {
+   "bas": 130.0,
+   "son": 144.0,
+   "kare": "convoy1918/00130.0.jpg",
+   "parlaklik": 107.4,
+   "hareket": 5.1
+  },
+  {
+   "bas": 145.5,
+   "son": 153.0,
+   "kare": "convoy1918/00145.5.jpg",
+   "parlaklik": 118.3,
+   "hareket": 4.1
+  },
+  {
+   "bas": 154.0,
+   "son": 164.0,
+   "kare": "convoy1918/00154.0.jpg",
+   "parlaklik": 106.1,
+   "hareket": 3.9
+  },
+  {
+   "bas": 165.5,
+   "son": 174.5,
+   "kare": "convoy1918/00165.5.jpg",
+   "parlaklik": 110.8,
+   "hareket": 3.8
+  },
+  {
+   "bas": 175.5,
+   "son": 189.5,
+   "kare": "convoy1918/00175.5.jpg",
+   "parlaklik": 87.8,
+   "hareket": 7.6
+  },
+  {
+   "bas": 190.5,
+   "son": 203.0,
+   "kare": "convoy1918/00190.5.jpg",
+   "parlaklik": 69.6,
+   "hareket": 9.4
+  },
+  {
+   "bas": 204.0,
+   "son": 210.5,
+   "kare": "convoy1918/00204.0.jpg",
+   "parlaklik": 107.1,
+   "hareket": 5.0
+  },
+  {
+   "bas": 211.5,
+   "son": 259.0,
+   "kare": "convoy1918/00211.5.jpg",
+   "parlaklik": 75.0,
+   "hareket": 9.7
+  },
+  {
+   "bas": 260.0,
+   "son": 274.5,
+   "kare": "convoy1918/00260.0.jpg",
+   "parlaklik": 104.2,
+   "hareket": 9.4
+  },
+  {
+   "bas": 275.5,
+   "son": 283.0,
+   "kare": "convoy1918/00275.5.jpg",
+   "parlaklik": 2.2,
+   "hareket": 0.0
+  }
+ ]
+}

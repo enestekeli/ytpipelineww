@@ -1,0 +1,84 @@
+{
+ "kimlik": "111-m-128-r2",
+ "yil": 1918,
+ "baslik": "Artillery Demonstrations in France, 1918 (U.S. Army Signal Corps)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-m-128-r2/111-m-128-r2.mp4",
+ "dosya": "https://archive.org/download/111-m-128-r2/111-m-128-r2.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 153.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 9.5,
+   "kare": "artillery1918/00000.5.jpg",
+   "parlaklik": 2.0,
+   "hareket": 0.3
+  },
+  {
+   "bas": 11.0,
+   "son": 35.0,
+   "kare": "artillery1918/00011.0.jpg",
+   "parlaklik": 60.9,
+   "hareket": 6.1
+  },
+  {
+   "bas": 36.5,
+   "son": 41.5,
+   "kare": "artillery1918/00036.5.jpg",
+   "parlaklik": 78.4,
+   "hareket": 5.8
+  },
+  {
+   "bas": 43.0,
+   "son": 54.0,
+   "kare": "artillery1918/00043.0.jpg",
+   "parlaklik": 59.1,
+   "hareket": 6.9
+  },
+  {
+   "bas": 55.5,
+   "son": 62.5,
+   "kare": "artillery1918/00055.5.jpg",
+   "parlaklik": 31.5,
+   "hareket": 4.5
+  },
+  {
+   "bas": 63.5,
+   "son": 95.0,
+   "kare": "artillery1918/00063.5.jpg",
+   "parlaklik": 52.6,
+   "hareket": 6.6
+  },
+  {
+   "bas": 96.5,
+   "son": 103.0,
+   "kare": "artillery1918/00096.5.jpg",
+   "parlaklik": 41.2,
+   "hareket": 6.9
+  },
+  {
+   "bas": 104.5,
+   "son": 144.5,
+   "kare": "artillery1918/00104.5.jpg",
+   "parlaklik": 65.6,
+   "hareket": 6.6
+  },
+  {
+   "bas": 147.0,
+   "son": 153.0,
+   "kare": "artillery1918/00147.0.jpg",
+   "parlaklik": 9.3,
+   "hareket": 1.2
+  }
+ ]
+}

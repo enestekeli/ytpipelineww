@@ -1,0 +1,273 @@
+{
+ "kimlik": "fc-fc-4219",
+ "yil": 1917,
+ "baslik": "[Captured German Submarine Film] U-35, 1917 (Ford Motor Company Collection, NARA)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/fc-fc-4219/fc-fc-4219.mp4",
+ "dosya": "https://archive.org/download/fc-fc-4219/fc-fc-4219.mp4",
+ "yapimci": "Kaiserliche Marine / Bild- und Filmamt (BUFA) çekimi ('Der magische Gürtel', 1917); Ford Motor Co. 1919'da yeniden kurguladı, haklar 1962'de ABD hükümetine devredildi (NARA FC)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "Hans Brennert",
+   1942
+  ]
+ ],
+ "telif_de": "Almanya: 31.12.2012'de bitti (Brennert ö. 1942). ABD: Ford hakları devretti; NARA 'olası kısıtlama' notu: Ford'un başka kaynaktan aldığı görüntüde özgün hak olabilir",
+ "telif_notu": "ŞÜPHELİ — I. Dünya Savaşı Alman donanması propaganda filmi (Nazi dönemi değil). Kullanmadan önce kullanıcı onayı (2026-11-11). Ford ara yazı kartları kullanılmaz.",
+ "sure": 705.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "u35film1917/00000.5.jpg",
+   "parlaklik": 73.5,
+   "hareket": 18.1
+  },
+  {
+   "bas": 3.5,
+   "son": 7.0,
+   "kare": "u35film1917/00003.5.jpg",
+   "parlaklik": 5.6,
+   "hareket": 1.5
+  },
+  {
+   "bas": 8.0,
+   "son": 88.5,
+   "kare": "u35film1917/00008.0.jpg",
+   "parlaklik": 61.5,
+   "hareket": 22.3
+  },
+  {
+   "bas": 89.5,
+   "son": 98.5,
+   "kare": "u35film1917/00089.5.jpg",
+   "parlaklik": 132.8,
+   "hareket": 25.0
+  },
+  {
+   "bas": 99.5,
+   "son": 140.5,
+   "kare": "u35film1917/00099.5.jpg",
+   "parlaklik": 129.4,
+   "hareket": 44.5
+  },
+  {
+   "bas": 142.0,
+   "son": 149.5,
+   "kare": "u35film1917/00142.0.jpg",
+   "parlaklik": 133.1,
+   "hareket": 16.8
+  },
+  {
+   "bas": 150.5,
+   "son": 183.5,
+   "kare": "u35film1917/00150.5.jpg",
+   "parlaklik": 195.0,
+   "hareket": 19.2
+  },
+  {
+   "bas": 184.5,
+   "son": 188.0,
+   "kare": "u35film1917/00184.5.jpg",
+   "parlaklik": 154.6,
+   "hareket": 23.6
+  },
+  {
+   "bas": 189.0,
+   "son": 194.0,
+   "kare": "u35film1917/00189.0.jpg",
+   "parlaklik": 210.9,
+   "hareket": 19.1
+  },
+  {
+   "bas": 195.0,
+   "son": 199.5,
+   "kare": "u35film1917/00195.0.jpg",
+   "parlaklik": 207.8,
+   "hareket": 10.2
+  },
+  {
+   "bas": 200.5,
+   "son": 200.5,
+   "kare": "u35film1917/00200.5.jpg",
+   "parlaklik": 71.1,
+   "hareket": 28.4
+  },
+  {
+   "bas": 201.5,
+   "son": 208.5,
+   "kare": "u35film1917/00201.5.jpg",
+   "parlaklik": 135.2,
+   "hareket": 14.7
+  },
+  {
+   "bas": 210.0,
+   "son": 229.0,
+   "kare": "u35film1917/00210.0.jpg",
+   "parlaklik": 204.1,
+   "hareket": 11.7
+  },
+  {
+   "bas": 230.0,
+   "son": 248.5,
+   "kare": "u35film1917/00230.0.jpg",
+   "parlaklik": 85.3,
+   "hareket": 20.3
+  },
+  {
+   "bas": 249.5,
+   "son": 256.0,
+   "kare": "u35film1917/00249.5.jpg",
+   "parlaklik": 98.4,
+   "hareket": 17.7
+  },
+  {
+   "bas": 257.0,
+   "son": 292.5,
+   "kare": "u35film1917/00257.0.jpg",
+   "parlaklik": 184.0,
+   "hareket": 16.3
+  },
+  {
+   "bas": 293.5,
+   "son": 299.0,
+   "kare": "u35film1917/00293.5.jpg",
+   "parlaklik": 66.7,
+   "hareket": 14.4
+  },
+  {
+   "bas": 300.0,
+   "son": 363.0,
+   "kare": "u35film1917/00300.0.jpg",
+   "parlaklik": 204.1,
+   "hareket": 14.7
+  },
+  {
+   "bas": 364.5,
+   "son": 371.5,
+   "kare": "u35film1917/00364.5.jpg",
+   "parlaklik": 148.9,
+   "hareket": 14.4
+  },
+  {
+   "bas": 372.5,
+   "son": 372.5,
+   "kare": "u35film1917/00372.5.jpg",
+   "parlaklik": 38.4,
+   "hareket": 17.0
+  },
+  {
+   "bas": 373.5,
+   "son": 450.0,
+   "kare": "u35film1917/00373.5.jpg",
+   "parlaklik": 200.0,
+   "hareket": 13.5
+  },
+  {
+   "bas": 451.0,
+   "son": 457.0,
+   "kare": "u35film1917/00451.0.jpg",
+   "parlaklik": 43.1,
+   "hareket": 14.9
+  },
+  {
+   "bas": 458.0,
+   "son": 508.0,
+   "kare": "u35film1917/00458.0.jpg",
+   "parlaklik": 175.8,
+   "hareket": 17.3
+  },
+  {
+   "bas": 509.0,
+   "son": 515.5,
+   "kare": "u35film1917/00509.0.jpg",
+   "parlaklik": 123.9,
+   "hareket": 13.4
+  },
+  {
+   "bas": 516.5,
+   "son": 516.5,
+   "kare": "u35film1917/00516.5.jpg",
+   "parlaklik": 58.3,
+   "hareket": 24.7
+  },
+  {
+   "bas": 517.5,
+   "son": 533.0,
+   "kare": "u35film1917/00517.5.jpg",
+   "parlaklik": 189.6,
+   "hareket": 9.8
+  },
+  {
+   "bas": 534.0,
+   "son": 542.0,
+   "kare": "u35film1917/00534.0.jpg",
+   "parlaklik": 80.4,
+   "hareket": 18.1
+  },
+  {
+   "bas": 543.0,
+   "son": 557.0,
+   "kare": "u35film1917/00543.0.jpg",
+   "parlaklik": 184.5,
+   "hareket": 13.6
+  },
+  {
+   "bas": 558.0,
+   "son": 567.5,
+   "kare": "u35film1917/00558.0.jpg",
+   "parlaklik": 86.5,
+   "hareket": 20.9
+  },
+  {
+   "bas": 568.5,
+   "son": 593.5,
+   "kare": "u35film1917/00568.5.jpg",
+   "parlaklik": 172.0,
+   "hareket": 19.5
+  },
+  {
+   "bas": 594.5,
+   "son": 603.0,
+   "kare": "u35film1917/00594.5.jpg",
+   "parlaklik": 104.2,
+   "hareket": 18.5
+  },
+  {
+   "bas": 604.0,
+   "son": 652.0,
+   "kare": "u35film1917/00604.0.jpg",
+   "parlaklik": 165.8,
+   "hareket": 13.1
+  },
+  {
+   "bas": 653.0,
+   "son": 663.0,
+   "kare": "u35film1917/00653.0.jpg",
+   "parlaklik": 65.5,
+   "hareket": 23.0
+  },
+  {
+   "bas": 664.0,
+   "son": 699.5,
+   "kare": "u35film1917/00664.0.jpg",
+   "parlaklik": 189.4,
+   "hareket": 14.8
+  },
+  {
+   "bas": 701.0,
+   "son": 701.0,
+   "kare": "u35film1917/00701.0.jpg",
+   "parlaklik": 161.4,
+   "hareket": 34.9
+  },
+  {
+   "bas": 702.5,
+   "son": 705.0,
+   "kare": "u35film1917/00702.5.jpg",
+   "parlaklik": 6.2,
+   "hareket": 1.8
+  }
+ ]
+}

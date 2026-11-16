@@ -1,0 +1,494 @@
+{
+ "kimlik": "111-adc-4056",
+ "yil": 1945,
+ "baslik": "American and Russians Meet at Torgau, April 1945 (U.S. Army Signal Corps)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-adc-4056/111-adc-4056.mp4",
+ "dosya": "https://archive.org/download/111-adc-4056/111-adc-4056.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Yalnız 8–98 sn (Torgau); sonrası başka konu (V-1 fabrikası).",
+ "sure": 571.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "elbe1945/00000.5.jpg",
+   "parlaklik": 73.6,
+   "hareket": 18.2
+  },
+  {
+   "bas": 3.0,
+   "son": 6.0,
+   "kare": "elbe1945/00003.0.jpg",
+   "parlaklik": 9.0,
+   "hareket": 5.8
+  },
+  {
+   "bas": 7.5,
+   "son": 12.0,
+   "kare": "elbe1945/00007.5.jpg",
+   "parlaklik": 120.0,
+   "hareket": 4.9
+  },
+  {
+   "bas": 13.0,
+   "son": 25.0,
+   "kare": "elbe1945/00013.0.jpg",
+   "parlaklik": 107.1,
+   "hareket": 10.9
+  },
+  {
+   "bas": 26.0,
+   "son": 69.0,
+   "kare": "elbe1945/00026.0.jpg",
+   "parlaklik": 97.9,
+   "hareket": 15.7
+  },
+  {
+   "bas": 70.0,
+   "son": 74.5,
+   "kare": "elbe1945/00070.0.jpg",
+   "parlaklik": 113.6,
+   "hareket": 6.6
+  },
+  {
+   "bas": 75.5,
+   "son": 80.5,
+   "kare": "elbe1945/00075.5.jpg",
+   "parlaklik": 105.4,
+   "hareket": 8.4
+  },
+  {
+   "bas": 81.5,
+   "son": 99.5,
+   "kare": "elbe1945/00081.5.jpg",
+   "parlaklik": 97.3,
+   "hareket": 14.2
+  },
+  {
+   "bas": 101.0,
+   "son": 106.0,
+   "kare": "elbe1945/00101.0.jpg",
+   "parlaklik": 106.2,
+   "hareket": 6.3
+  },
+  {
+   "bas": 107.5,
+   "son": 113.5,
+   "kare": "elbe1945/00107.5.jpg",
+   "parlaklik": 111.9,
+   "hareket": 4.6
+  },
+  {
+   "bas": 115.0,
+   "son": 125.0,
+   "kare": "elbe1945/00115.0.jpg",
+   "parlaklik": 107.5,
+   "hareket": 12.5
+  },
+  {
+   "bas": 126.0,
+   "son": 126.5,
+   "kare": "elbe1945/00126.0.jpg",
+   "parlaklik": 14.5,
+   "hareket": 1.0
+  },
+  {
+   "bas": 127.5,
+   "son": 164.5,
+   "kare": "elbe1945/00127.5.jpg",
+   "parlaklik": 97.9,
+   "hareket": 18.5
+  },
+  {
+   "bas": 165.5,
+   "son": 175.0,
+   "kare": "elbe1945/00165.5.jpg",
+   "parlaklik": 82.8,
+   "hareket": 7.7
+  },
+  {
+   "bas": 176.0,
+   "son": 181.5,
+   "kare": "elbe1945/00176.0.jpg",
+   "parlaklik": 79.9,
+   "hareket": 4.0
+  },
+  {
+   "bas": 182.5,
+   "son": 188.0,
+   "kare": "elbe1945/00182.5.jpg",
+   "parlaklik": 78.7,
+   "hareket": 3.2
+  },
+  {
+   "bas": 189.0,
+   "son": 194.0,
+   "kare": "elbe1945/00189.0.jpg",
+   "parlaklik": 90.0,
+   "hareket": 7.5
+  },
+  {
+   "bas": 195.0,
+   "son": 207.5,
+   "kare": "elbe1945/00195.0.jpg",
+   "parlaklik": 60.3,
+   "hareket": 4.4
+  },
+  {
+   "bas": 208.5,
+   "son": 222.0,
+   "kare": "elbe1945/00208.5.jpg",
+   "parlaklik": 56.3,
+   "hareket": 14.1
+  },
+  {
+   "bas": 223.5,
+   "son": 231.0,
+   "kare": "elbe1945/00223.5.jpg",
+   "parlaklik": 99.2,
+   "hareket": 6.9
+  },
+  {
+   "bas": 232.5,
+   "son": 238.5,
+   "kare": "elbe1945/00232.5.jpg",
+   "parlaklik": 109.5,
+   "hareket": 5.2
+  },
+  {
+   "bas": 239.5,
+   "son": 246.5,
+   "kare": "elbe1945/00239.5.jpg",
+   "parlaklik": 99.9,
+   "hareket": 9.4
+  },
+  {
+   "bas": 247.5,
+   "son": 255.5,
+   "kare": "elbe1945/00247.5.jpg",
+   "parlaklik": 110.0,
+   "hareket": 6.0
+  },
+  {
+   "bas": 256.5,
+   "son": 260.5,
+   "kare": "elbe1945/00256.5.jpg",
+   "parlaklik": 118.6,
+   "hareket": 5.3
+  },
+  {
+   "bas": 262.0,
+   "son": 268.0,
+   "kare": "elbe1945/00262.0.jpg",
+   "parlaklik": 100.1,
+   "hareket": 6.1
+  },
+  {
+   "bas": 269.0,
+   "son": 274.0,
+   "kare": "elbe1945/00269.0.jpg",
+   "parlaklik": 94.6,
+   "hareket": 4.2
+  },
+  {
+   "bas": 275.0,
+   "son": 281.0,
+   "kare": "elbe1945/00275.0.jpg",
+   "parlaklik": 69.2,
+   "hareket": 5.8
+  },
+  {
+   "bas": 282.5,
+   "son": 287.5,
+   "kare": "elbe1945/00282.5.jpg",
+   "parlaklik": 114.8,
+   "hareket": 9.0
+  },
+  {
+   "bas": 289.0,
+   "son": 291.5,
+   "kare": "elbe1945/00289.0.jpg",
+   "parlaklik": 117.4,
+   "hareket": 7.8
+  },
+  {
+   "bas": 292.5,
+   "son": 295.5,
+   "kare": "elbe1945/00292.5.jpg",
+   "parlaklik": 110.4,
+   "hareket": 3.6
+  },
+  {
+   "bas": 296.5,
+   "son": 302.0,
+   "kare": "elbe1945/00296.5.jpg",
+   "parlaklik": 120.1,
+   "hareket": 5.1
+  },
+  {
+   "bas": 303.0,
+   "son": 310.0,
+   "kare": "elbe1945/00303.0.jpg",
+   "parlaklik": 103.4,
+   "hareket": 6.7
+  },
+  {
+   "bas": 311.5,
+   "son": 317.5,
+   "kare": "elbe1945/00311.5.jpg",
+   "parlaklik": 85.5,
+   "hareket": 4.4
+  },
+  {
+   "bas": 318.5,
+   "son": 323.5,
+   "kare": "elbe1945/00318.5.jpg",
+   "parlaklik": 62.2,
+   "hareket": 3.6
+  },
+  {
+   "bas": 324.5,
+   "son": 331.0,
+   "kare": "elbe1945/00324.5.jpg",
+   "parlaklik": 135.9,
+   "hareket": 6.1
+  },
+  {
+   "bas": 332.0,
+   "son": 337.5,
+   "kare": "elbe1945/00332.0.jpg",
+   "parlaklik": 123.2,
+   "hareket": 5.9
+  },
+  {
+   "bas": 338.5,
+   "son": 347.0,
+   "kare": "elbe1945/00338.5.jpg",
+   "parlaklik": 123.2,
+   "hareket": 9.0
+  },
+  {
+   "bas": 348.0,
+   "son": 354.0,
+   "kare": "elbe1945/00348.0.jpg",
+   "parlaklik": 128.3,
+   "hareket": 9.1
+  },
+  {
+   "bas": 355.5,
+   "son": 368.0,
+   "kare": "elbe1945/00355.5.jpg",
+   "parlaklik": 98.3,
+   "hareket": 10.1
+  },
+  {
+   "bas": 369.5,
+   "son": 374.5,
+   "kare": "elbe1945/00369.5.jpg",
+   "parlaklik": 101.9,
+   "hareket": 7.3
+  },
+  {
+   "bas": 376.0,
+   "son": 380.0,
+   "kare": "elbe1945/00376.0.jpg",
+   "parlaklik": 104.2,
+   "hareket": 7.1
+  },
+  {
+   "bas": 381.5,
+   "son": 387.5,
+   "kare": "elbe1945/00381.5.jpg",
+   "parlaklik": 111.0,
+   "hareket": 9.3
+  },
+  {
+   "bas": 389.0,
+   "son": 393.5,
+   "kare": "elbe1945/00389.0.jpg",
+   "parlaklik": 127.3,
+   "hareket": 16.1
+  },
+  {
+   "bas": 395.0,
+   "son": 398.5,
+   "kare": "elbe1945/00395.0.jpg",
+   "parlaklik": 111.5,
+   "hareket": 8.9
+  },
+  {
+   "bas": 400.0,
+   "son": 420.0,
+   "kare": "elbe1945/00400.0.jpg",
+   "parlaklik": 89.4,
+   "hareket": 8.8
+  },
+  {
+   "bas": 421.0,
+   "son": 428.5,
+   "kare": "elbe1945/00421.0.jpg",
+   "parlaklik": 62.1,
+   "hareket": 4.2
+  },
+  {
+   "bas": 429.5,
+   "son": 433.0,
+   "kare": "elbe1945/00429.5.jpg",
+   "parlaklik": 106.0,
+   "hareket": 4.9
+  },
+  {
+   "bas": 434.5,
+   "son": 438.5,
+   "kare": "elbe1945/00434.5.jpg",
+   "parlaklik": 94.3,
+   "hareket": 3.3
+  },
+  {
+   "bas": 439.5,
+   "son": 444.5,
+   "kare": "elbe1945/00439.5.jpg",
+   "parlaklik": 98.2,
+   "hareket": 5.7
+  },
+  {
+   "bas": 445.5,
+   "son": 449.0,
+   "kare": "elbe1945/00445.5.jpg",
+   "parlaklik": 66.5,
+   "hareket": 6.4
+  },
+  {
+   "bas": 450.0,
+   "son": 453.5,
+   "kare": "elbe1945/00450.0.jpg",
+   "parlaklik": 110.6,
+   "hareket": 4.6
+  },
+  {
+   "bas": 454.5,
+   "son": 463.5,
+   "kare": "elbe1945/00454.5.jpg",
+   "parlaklik": 124.6,
+   "hareket": 8.3
+  },
+  {
+   "bas": 464.5,
+   "son": 469.0,
+   "kare": "elbe1945/00464.5.jpg",
+   "parlaklik": 101.4,
+   "hareket": 6.3
+  },
+  {
+   "bas": 470.0,
+   "son": 473.0,
+   "kare": "elbe1945/00470.0.jpg",
+   "parlaklik": 71.8,
+   "hareket": 5.2
+  },
+  {
+   "bas": 474.0,
+   "son": 479.0,
+   "kare": "elbe1945/00474.0.jpg",
+   "parlaklik": 79.8,
+   "hareket": 6.1
+  },
+  {
+   "bas": 480.0,
+   "son": 484.5,
+   "kare": "elbe1945/00480.0.jpg",
+   "parlaklik": 92.9,
+   "hareket": 8.6
+  },
+  {
+   "bas": 486.0,
+   "son": 500.5,
+   "kare": "elbe1945/00486.0.jpg",
+   "parlaklik": 109.1,
+   "hareket": 19.3
+  },
+  {
+   "bas": 501.5,
+   "son": 522.5,
+   "kare": "elbe1945/00501.5.jpg",
+   "parlaklik": 101.5,
+   "hareket": 16.8
+  },
+  {
+   "bas": 524.0,
+   "son": 532.5,
+   "kare": "elbe1945/00524.0.jpg",
+   "parlaklik": 103.2,
+   "hareket": 17.5
+  },
+  {
+   "bas": 533.5,
+   "son": 538.0,
+   "kare": "elbe1945/00533.5.jpg",
+   "parlaklik": 106.0,
+   "hareket": 14.0
+  },
+  {
+   "bas": 539.0,
+   "son": 546.5,
+   "kare": "elbe1945/00539.0.jpg",
+   "parlaklik": 90.7,
+   "hareket": 8.5
+  },
+  {
+   "bas": 547.5,
+   "son": 549.5,
+   "kare": "elbe1945/00547.5.jpg",
+   "parlaklik": 229.0,
+   "hareket": 1.3
+  },
+  {
+   "bas": 550.5,
+   "son": 552.0,
+   "kare": "elbe1945/00550.5.jpg",
+   "parlaklik": 9.1,
+   "hareket": 13.0
+  },
+  {
+   "bas": 553.0,
+   "son": 554.0,
+   "kare": "elbe1945/00553.0.jpg",
+   "parlaklik": 231.8,
+   "hareket": 8.6
+  },
+  {
+   "bas": 555.5,
+   "son": 568.0,
+   "kare": "elbe1945/00555.5.jpg",
+   "parlaklik": 126.8,
+   "hareket": 1.5
+  },
+  {
+   "bas": 569.0,
+   "son": 571.0,
+   "kare": "elbe1945/00569.0.jpg",
+   "parlaklik": 6.2,
+   "hareket": 1.6
+  }
+ ],
+ "haric_aralik": [
+  [
+   0,
+   7.5
+  ],
+  [
+   116,
+   572
+  ]
+ ],
+ "haric_notu": "2026-11-11: yalnız Torgau buluşması (8–98 sn) açık; sonrası başka konu"
+}

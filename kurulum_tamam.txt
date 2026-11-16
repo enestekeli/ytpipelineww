@@ -1,0 +1,17 @@
+Video Hattı kurulumu — 2026-11-16
+
+Python      : C:\Users\Tekeli\Desktop\Youtube Pipeline-3\.venv\Scripts\python.exe (3.12.10, proje içi sanal ortam)
+              (sistem varsayılanı 3.15 kullanılmıyor)
+Paketler    : requirements.txt kuruldu (faster-whisper 1.2.1, opencv 5.0, numpy 2.5, pillow 13, edge-tts 7.3)
+ffmpeg      : 9.0.2 (gyan.dev full build), C:\Program Files\ffmpeg\bin
+Ekran kartı : AMD Radeon RX 7700 XT → KODLAYICI = x264 (NVENC yok); Real-ESRGAN Vulkan çalışıyor
+Seslendirme : chatterbox (yerel, Masaüstü\tts; EN erkek_tok) — deneme sesi + Whisper hizalama (%96) geçti
+Dışa aktarma: C:\Users\Tekeli\Videos\VideoHatti\EN
+Panel       : Panel.bat / .claude\launch.json → http://127.0.0.1:8765 (deneme: HTTP 200)
+Haritalar   : 12 aylık NASA Blue Marble mozaiği kutuphane\haritalar\ (≈330 MB). NASA eski sunucuyu kapattı;
+              hat/harita_mozaik.py yeni adrese (assets.science.nasa.gov) çevrildi, eski adres yedek
+Görünüm     : C — Lora + petrol mavisi, fildişi atlas, gümüş ton, arduvaz zemin (seçim 2026-11-16)
+
+AÇIK:
+- Masaüstü "Video Hattı" kısayolu oluşturulmadı (isteğe bağlı).
+- Seri adı, bölüm adlandırma biçimi ve abone ol cümlesi henüz belirlenmedi (kurucu kanalınki kopyalanmamalı).

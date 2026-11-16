@@ -1,0 +1,1 @@
+Her video kendi klasöründe burada durur (python hat/vid.py yeni "Konu").

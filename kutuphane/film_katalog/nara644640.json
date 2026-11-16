@@ -1,0 +1,394 @@
+{
+ "kimlik": "gov.archives.arc.644640",
+ "yil": 1956,
+ "baslik": "Egypt and Gamal Abdel Nasser (NARA, CIA newsreel compilation)",
+ "lisans": "Public domain / CC0 (NARA)",
+ "katalog_url": "https://archive.org/download/gov.archives.arc.644640/gov.archives.arc.644640.mp4",
+ "dosya": "https://archive.org/download/gov.archives.arc.644640/gov.archives.arc.644640.mp4",
+ "yapimci": "CIA haber filmi derlemesi (NARA RG 263, National Security Council / CIA)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haber filmi derlemesi)",
+   null
+  ]
+ ],
+ "telif_de": "NARA: CC0 / kamu malı (federal kayıt). İçerdiği haber filmlerinin özgün yapımcıları belirsiz; Almanya: belirsiz",
+ "telif_notu": "Derleme: özgün kaynak logosu/damgası görünen plan seçilmez.",
+ "sure": 238.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 4.5,
+   "kare": "nara644640/00000.5.jpg",
+   "parlaklik": 4.0,
+   "hareket": 0.5,
+   "aciklama": "Archive leader with reel number",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 5.5,
+   "son": 5.5,
+   "kare": "nara644640/00005.5.jpg",
+   "parlaklik": 84.7,
+   "hareket": 2.1,
+   "aciklama": "Blank grey frame",
+   "etiketler": [
+    "blank"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 6.5,
+   "son": 8.0,
+   "kare": "nara644640/00006.5.jpg",
+   "parlaklik": 29.0,
+   "hareket": 14.2,
+   "aciklama": "Film leader countdown",
+   "etiketler": [
+    "leader"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 9.5,
+   "son": 12.0,
+   "kare": "nara644640/00009.5.jpg",
+   "parlaklik": 153.4,
+   "hareket": 54.1,
+   "aciklama": "Film leader countdown",
+   "etiketler": [
+    "leader"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 13.5,
+   "son": 15.5,
+   "kare": "nara644640/00013.5.jpg",
+   "parlaklik": 1.6,
+   "hareket": 2.2,
+   "aciklama": "Black frame",
+   "etiketler": [
+    "black"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 16.5,
+   "son": 22.5,
+   "kare": "nara644640/00016.5.jpg",
+   "parlaklik": 145.6,
+   "hareket": 28.5,
+   "aciklama": "Movietone News title 'Nasser's Seizure of Suez Creates Tension in West'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 23.5,
+   "son": 32.5,
+   "kare": "nara644640/00023.5.jpg",
+   "parlaklik": 53.2,
+   "hareket": 16.7,
+   "aciklama": "Nasser speaking at microphones at night rally with festive lights, Alexandria, 26 July 1956",
+   "etiketler": [
+    "nasser",
+    "speech",
+    "alexandria",
+    "nationalisation",
+    "suez",
+    "microphone"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 33.5,
+   "son": 66.5,
+   "kare": "nara644640/00033.5.jpg",
+   "parlaklik": 80.1,
+   "hareket": 28.5,
+   "aciklama": "Audience, Nasser at rostrum, huge crowd, Egyptian flag raised, naval guard of honour, crowds, ships in harbour",
+   "etiketler": [
+    "nasser",
+    "crowd",
+    "egypt",
+    "flag",
+    "celebration",
+    "ships"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 67.5,
+   "son": 71.0,
+   "kare": "nara644640/00067.5.jpg",
+   "parlaklik": 126.5,
+   "hareket": 20.6,
+   "aciklama": "Cargo ship sailing through the Suez Canal",
+   "etiketler": [
+    "suez canal",
+    "ship",
+    "cargo",
+    "freighter"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 72.0,
+   "son": 75.5,
+   "kare": "nara644640/00072.0.jpg",
+   "parlaklik": 60.8,
+   "hareket": 13.1,
+   "aciklama": "Western politician at press interview, close-up (unidentified)",
+   "etiketler": [
+    "politician",
+    "press conference",
+    "interview",
+    "1956"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 76.5,
+   "son": 103.0,
+   "kare": "nara644640/00076.5.jpg",
+   "parlaklik": 60.4,
+   "hareket": 7.7,
+   "aciklama": "Western politician at press interview (unidentified)",
+   "etiketler": [
+    "politician",
+    "press conference",
+    "interview",
+    "1956"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 104.0,
+   "son": 111.5,
+   "kare": "nara644640/00104.0.jpg",
+   "parlaklik": 54.0,
+   "hareket": 4.2,
+   "aciklama": "Same politician seated between two men at microphones",
+   "etiketler": [
+    "politician",
+    "interview",
+    "microphones"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 112.5,
+   "son": 167.5,
+   "kare": "nara644640/00112.5.jpg",
+   "parlaklik": 93.9,
+   "hareket": 32.2,
+   "aciklama": "Movietone title 'Cairo Hails Nasser…'; Cairo crowds hail Nasser, Nasser on balcony, Dulles close-up, Dulles arriving in London met by officials and police; Movietone title 'British and French Augment Forces…'",
+   "etiketler": [
+    "nasser",
+    "cairo",
+    "crowd",
+    "dulles",
+    "london",
+    "balcony"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "titles 112.5-119.2 and 161.3-167.5; clean 119.5-161.0"
+  },
+  {
+   "bas": 168.5,
+   "son": 170.0,
+   "kare": "nara644640/00168.5.jpg",
+   "parlaklik": 99.1,
+   "hareket": 13.6,
+   "aciklama": "Egyptian officials at conference table",
+   "etiketler": [
+    "egypt",
+    "meeting",
+    "officials",
+    "conference"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 171.0,
+   "son": 172.0,
+   "kare": "nara644640/00171.0.jpg",
+   "parlaklik": 102.2,
+   "hareket": 11.3,
+   "aciklama": "Conference table, wider view, Egyptian officials",
+   "etiketler": [
+    "egypt",
+    "meeting",
+    "officials"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 173.0,
+   "son": 182.0,
+   "kare": "nara644640/00173.0.jpg",
+   "parlaklik": 71.4,
+   "hareket": 13.7,
+   "aciklama": "Egyptian official reading statement at microphone",
+   "etiketler": [
+    "egypt",
+    "official",
+    "statement",
+    "microphone"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 183.0,
+   "son": 227.5,
+   "kare": "nara644640/00183.0.jpg",
+   "parlaklik": 70.7,
+   "hareket": 33.4,
+   "aciklama": "French warships (tricolour) and aircraft carrier in port, French sailors boarding with kit, British troops marching and embarking",
+   "etiketler": [
+    "french navy",
+    "warships",
+    "aircraft carrier",
+    "troops",
+    "embarkation",
+    "military build-up",
+    "suez"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 228.5,
+   "son": 231.5,
+   "kare": "nara644640/00228.5.jpg",
+   "parlaklik": 5.3,
+   "hareket": 1.2,
+   "aciklama": "Black frame",
+   "etiketler": [
+    "black"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 232.5,
+   "son": 232.5,
+   "kare": "nara644640/00232.5.jpg",
+   "parlaklik": 77.3,
+   "hareket": 4.2,
+   "aciklama": "Blank grey frame",
+   "etiketler": [
+    "blank"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 233.5,
+   "son": 237.5,
+   "kare": "nara644640/00233.5.jpg",
+   "parlaklik": 5.4,
+   "hareket": 0.7,
+   "aciklama": "'End of Recording' text",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  }
+ ],
+ "haric_aralik": [
+  [
+   0,
+   239.0
+  ]
+ ],
+ "haric_aralik_once": [
+  [
+   0.5,
+   4.5
+  ],
+  [
+   16.5,
+   22.5
+  ],
+  [
+   112.5,
+   119.3
+  ],
+  [
+   161.2,
+   167.5
+  ],
+  [
+   233.5,
+   237.5
+  ]
+ ],
+ "film_haric": "Fox Movietone News derlemesi — ticari arşiv telifi; kullanıcı kararına kadar kullanılmaz (2026-10-26)"
+}

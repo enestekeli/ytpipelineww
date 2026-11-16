@@ -1,0 +1,133 @@
+{
+ "kimlik": "111-m-515-r3",
+ "yil": 1918,
+ "baslik": "Troop Training and Inspection in France, 1918 (U.S. Army Signal Corps)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-m-515-r3/111-m-515-r3.mp4",
+ "dosya": "https://archive.org/download/111-m-515-r3/111-m-515-r3.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 686.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 24.5,
+   "kare": "training1918/00000.5.jpg",
+   "parlaklik": 1.6,
+   "hareket": 0.1
+  },
+  {
+   "bas": 25.5,
+   "son": 67.5,
+   "kare": "training1918/00025.5.jpg",
+   "parlaklik": 98.6,
+   "hareket": 7.1
+  },
+  {
+   "bas": 68.5,
+   "son": 88.0,
+   "kare": "training1918/00068.5.jpg",
+   "parlaklik": 86.4,
+   "hareket": 7.5
+  },
+  {
+   "bas": 89.0,
+   "son": 191.0,
+   "kare": "training1918/00089.0.jpg",
+   "parlaklik": 103.2,
+   "hareket": 9.1
+  },
+  {
+   "bas": 192.0,
+   "son": 246.0,
+   "kare": "training1918/00192.0.jpg",
+   "parlaklik": 82.6,
+   "hareket": 9.6
+  },
+  {
+   "bas": 247.5,
+   "son": 366.5,
+   "kare": "training1918/00247.5.jpg",
+   "parlaklik": 101.4,
+   "hareket": 7.3
+  },
+  {
+   "bas": 367.5,
+   "son": 367.5,
+   "kare": "training1918/00367.5.jpg",
+   "parlaklik": 129.2,
+   "hareket": 2.7
+  },
+  {
+   "bas": 368.5,
+   "son": 391.0,
+   "kare": "training1918/00368.5.jpg",
+   "parlaklik": 104.3,
+   "hareket": 5.3
+  },
+  {
+   "bas": 392.0,
+   "son": 457.5,
+   "kare": "training1918/00392.0.jpg",
+   "parlaklik": 109.8,
+   "hareket": 3.4
+  },
+  {
+   "bas": 458.5,
+   "son": 485.5,
+   "kare": "training1918/00458.5.jpg",
+   "parlaklik": 86.5,
+   "hareket": 6.2
+  },
+  {
+   "bas": 486.5,
+   "son": 510.5,
+   "kare": "training1918/00486.5.jpg",
+   "parlaklik": 86.5,
+   "hareket": 4.8
+  },
+  {
+   "bas": 511.5,
+   "son": 594.5,
+   "kare": "training1918/00511.5.jpg",
+   "parlaklik": 90.7,
+   "hareket": 7.9
+  },
+  {
+   "bas": 596.5,
+   "son": 618.5,
+   "kare": "training1918/00596.5.jpg",
+   "parlaklik": 73.2,
+   "hareket": 8.5
+  },
+  {
+   "bas": 619.5,
+   "son": 619.5,
+   "kare": "training1918/00619.5.jpg",
+   "parlaklik": 1.9,
+   "hareket": 2.0
+  },
+  {
+   "bas": 620.5,
+   "son": 674.5,
+   "kare": "training1918/00620.5.jpg",
+   "parlaklik": 86.7,
+   "hareket": 9.7
+  },
+  {
+   "bas": 675.5,
+   "son": 685.5,
+   "kare": "training1918/00675.5.jpg",
+   "parlaklik": 6.0,
+   "hareket": 0.5
+  }
+ ]
+}

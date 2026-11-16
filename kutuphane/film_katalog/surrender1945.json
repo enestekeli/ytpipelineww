@@ -1,0 +1,161 @@
+{
+ "kimlik": "111-adc-9888",
+ "yil": 1945,
+ "baslik": "Japanese Surrender on Board USS Missouri, 2 Sept 1945 (U.S. Army Signal Corps)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-adc-9888/111-adc-9888.mp4",
+ "dosya": "https://archive.org/download/111-adc-9888/111-adc-9888.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 430.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "surrender1945/00000.5.jpg",
+   "parlaklik": 73.5,
+   "hareket": 18.2
+  },
+  {
+   "bas": 3.5,
+   "son": 5.5,
+   "kare": "surrender1945/00003.5.jpg",
+   "parlaklik": 9.1,
+   "hareket": 2.5
+  },
+  {
+   "bas": 7.5,
+   "son": 23.5,
+   "kare": "surrender1945/00007.5.jpg",
+   "parlaklik": 162.3,
+   "hareket": 6.2
+  },
+  {
+   "bas": 24.5,
+   "son": 36.5,
+   "kare": "surrender1945/00024.5.jpg",
+   "parlaklik": 109.0,
+   "hareket": 11.5
+  },
+  {
+   "bas": 38.0,
+   "son": 45.5,
+   "kare": "surrender1945/00038.0.jpg",
+   "parlaklik": 131.3,
+   "hareket": 13.2
+  },
+  {
+   "bas": 46.5,
+   "son": 69.5,
+   "kare": "surrender1945/00046.5.jpg",
+   "parlaklik": 103.3,
+   "hareket": 21.0
+  },
+  {
+   "bas": 70.5,
+   "son": 78.0,
+   "kare": "surrender1945/00070.5.jpg",
+   "parlaklik": 152.2,
+   "hareket": 9.6
+  },
+  {
+   "bas": 79.0,
+   "son": 91.0,
+   "kare": "surrender1945/00079.0.jpg",
+   "parlaklik": 100.1,
+   "hareket": 17.6
+  },
+  {
+   "bas": 92.5,
+   "son": 121.0,
+   "kare": "surrender1945/00092.5.jpg",
+   "parlaklik": 104.6,
+   "hareket": 17.0
+  },
+  {
+   "bas": 122.5,
+   "son": 203.0,
+   "kare": "surrender1945/00122.5.jpg",
+   "parlaklik": 97.9,
+   "hareket": 20.0
+  },
+  {
+   "bas": 204.0,
+   "son": 204.0,
+   "kare": "surrender1945/00204.0.jpg",
+   "parlaklik": 40.5,
+   "hareket": 32.9
+  },
+  {
+   "bas": 205.0,
+   "son": 257.5,
+   "kare": "surrender1945/00205.0.jpg",
+   "parlaklik": 95.5,
+   "hareket": 23.1
+  },
+  {
+   "bas": 258.5,
+   "son": 269.5,
+   "kare": "surrender1945/00258.5.jpg",
+   "parlaklik": 114.6,
+   "hareket": 9.9
+  },
+  {
+   "bas": 271.5,
+   "son": 320.0,
+   "kare": "surrender1945/00271.5.jpg",
+   "parlaklik": 98.8,
+   "hareket": 14.0
+  },
+  {
+   "bas": 321.0,
+   "son": 336.0,
+   "kare": "surrender1945/00321.0.jpg",
+   "parlaklik": 81.4,
+   "hareket": 9.7
+  },
+  {
+   "bas": 337.5,
+   "son": 407.5,
+   "kare": "surrender1945/00337.5.jpg",
+   "parlaklik": 101.7,
+   "hareket": 26.3
+  },
+  {
+   "bas": 408.5,
+   "son": 412.5,
+   "kare": "surrender1945/00408.5.jpg",
+   "parlaklik": 249.8,
+   "hareket": 1.4
+  },
+  {
+   "bas": 413.5,
+   "son": 421.0,
+   "kare": "surrender1945/00413.5.jpg",
+   "parlaklik": 115.3,
+   "hareket": 0.6
+  },
+  {
+   "bas": 422.0,
+   "son": 426.5,
+   "kare": "surrender1945/00422.0.jpg",
+   "parlaklik": 104.0,
+   "hareket": 3.3
+  },
+  {
+   "bas": 427.5,
+   "son": 429.5,
+   "kare": "surrender1945/00427.5.jpg",
+   "parlaklik": 6.1,
+   "hareket": 1.6
+  }
+ ]
+}

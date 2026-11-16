@@ -1,0 +1,11 @@
+# Video Hattı — Python paketleri (Python 3.12+). Kurulum: python -m pip install -r requirements.txt
+pillow>=11
+numpy>=2
+requests>=2.31
+opencv-python-headless>=4.10
+keyring>=25
+fonttools>=4.50
+faster-whisper>=1.1
+edge-tts>=7
+# isteğe bağlı: referans kanal transkriptleri indirmek için
+# yt-dlp

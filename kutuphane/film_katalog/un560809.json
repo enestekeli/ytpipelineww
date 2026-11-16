@@ -1,0 +1,415 @@
+{
+ "kimlik": "1956-08-09_Press_Parley",
+ "yil": 1956,
+ "baslik": "Universal Newsreel: Press Parley — Ike Urges Caution on Suez (9.8.1956)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1956-08-09_Press_Parley/1956-08-09_Press_Parley_512kb.mp4",
+ "dosya": "https://archive.org/download/1956-08-09_Press_Parley/1956-08-09_Press_Parley.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 206.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 46.0,
+   "kare": "un560809/00000.5.jpg",
+   "parlaklik": 88.4,
+   "hareket": 20.4,
+   "aciklama": "Title card 'Press Parley - Ike Urges Caution on Seizure of Suez' (0.5-4.2), then reporters and Eisenhower press conference, 8 Aug 1956",
+   "etiketler": [
+    "eisenhower",
+    "press conference",
+    "reporters",
+    "washington",
+    "president",
+    "suez"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "title card 0.5-4.2; clean 4.5-46.0 (Eisenhower press conference)"
+  },
+  {
+   "bas": 47.0,
+   "son": 47.5,
+   "kare": "un560809/00047.0.jpg",
+   "parlaklik": 113.4,
+   "hareket": 24.1,
+   "aciklama": "Reporters taking notes at presidential press conference",
+   "etiketler": [
+    "reporters",
+    "press conference",
+    "journalists",
+    "washington"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 48.5,
+   "son": 63.5,
+   "kare": "un560809/00048.5.jpg",
+   "parlaklik": 90.7,
+   "hareket": 7.6,
+   "aciklama": "Eisenhower answering questions at press conference, wide shot",
+   "etiketler": [
+    "eisenhower",
+    "press conference",
+    "president",
+    "washington",
+    "suez"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 64.5,
+   "son": 67.0,
+   "kare": "un560809/00064.5.jpg",
+   "parlaklik": 78.6,
+   "hareket": 8.3,
+   "aciklama": "Title card 'News in Brief'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 68.0,
+   "son": 69.0,
+   "kare": "un560809/00068.0.jpg",
+   "parlaklik": 60.0,
+   "hareket": 3.1,
+   "aciklama": "Location card 'Japan'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 70.0,
+   "son": 72.0,
+   "kare": "un560809/00070.0.jpg",
+   "parlaklik": 116.6,
+   "hareket": 6.9,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 73.0,
+   "son": 75.0,
+   "kare": "un560809/00073.0.jpg",
+   "parlaklik": 132.8,
+   "hareket": 9.5,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 76.0,
+   "son": 86.5,
+   "kare": "un560809/00076.0.jpg",
+   "parlaklik": 60.7,
+   "hareket": 18.3,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 87.5,
+   "son": 94.0,
+   "kare": "un560809/00087.5.jpg",
+   "parlaklik": 76.4,
+   "hareket": 16.7,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 95.0,
+   "son": 97.0,
+   "kare": "un560809/00095.0.jpg",
+   "parlaklik": 128.0,
+   "hareket": 6.8,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 98.0,
+   "son": 106.5,
+   "kare": "un560809/00098.0.jpg",
+   "parlaklik": 142.9,
+   "hareket": 21.9,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 107.5,
+   "son": 109.0,
+   "kare": "un560809/00107.5.jpg",
+   "parlaklik": 70.5,
+   "hareket": 10.4,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 110.0,
+   "son": 119.0,
+   "kare": "un560809/00110.0.jpg",
+   "parlaklik": 134.9,
+   "hareket": 24.9,
+   "aciklama": "Boy Scout jamboree in Japan",
+   "etiketler": [
+    "jamboree",
+    "scouts",
+    "japan"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 120.0,
+   "son": 150.5,
+   "kare": "un560809/00120.0.jpg",
+   "parlaklik": 73.2,
+   "hareket": 21.4,
+   "aciklama": "Washington teen-age road-e-o, cars on course",
+   "etiketler": [
+    "cars",
+    "driving contest",
+    "washington"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 151.5,
+   "son": 157.5,
+   "kare": "un560809/00151.5.jpg",
+   "parlaklik": 85.9,
+   "hareket": 16.3,
+   "aciklama": "Washington teen-age road-e-o, cars on course",
+   "etiketler": [
+    "cars",
+    "driving contest",
+    "washington"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 158.5,
+   "son": 176.0,
+   "kare": "un560809/00158.5.jpg",
+   "parlaklik": 87.4,
+   "hareket": 27.8,
+   "aciklama": "Oil exploration crew in jungle (location unknown)",
+   "etiketler": [
+    "jungle",
+    "exploration"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 177.0,
+   "son": 187.0,
+   "kare": "un560809/00177.0.jpg",
+   "parlaklik": 81.7,
+   "hareket": 26.3,
+   "aciklama": "Oil exploration crew in jungle (location unknown)",
+   "etiketler": [
+    "jungle",
+    "exploration"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 188.0,
+   "son": 191.5,
+   "kare": "un560809/00188.0.jpg",
+   "parlaklik": 124.8,
+   "hareket": 10.4,
+   "aciklama": "Helicopter at oil drilling site with derrick (location unknown, not Middle East)",
+   "etiketler": [
+    "oil",
+    "drilling",
+    "derrick",
+    "helicopter"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 192.5,
+   "son": 194.5,
+   "kare": "un560809/00192.5.jpg",
+   "parlaklik": 99.1,
+   "hareket": 5.6,
+   "aciklama": "Oil derrick tower, low angle (location unknown)",
+   "etiketler": [
+    "oil",
+    "derrick",
+    "drilling"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 195.5,
+   "son": 198.5,
+   "kare": "un560809/00195.5.jpg",
+   "parlaklik": 106.4,
+   "hareket": 5.2,
+   "aciklama": "Oil refinery towers (location unknown)",
+   "etiketler": [
+    "oil",
+    "refinery",
+    "industry"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 199.5,
+   "son": 202.0,
+   "kare": "un560809/00199.5.jpg",
+   "parlaklik": 130.3,
+   "hareket": 4.5,
+   "aciklama": "Spherical storage tanks at refinery (location unknown)",
+   "etiketler": [
+    "oil",
+    "gas",
+    "storage tanks",
+    "refinery"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 203.0,
+   "son": 206.0,
+   "kare": "un560809/00203.0.jpg",
+   "parlaklik": 75.9,
+   "hareket": 24.8,
+   "aciklama": "Aerial view of oil refinery and tank farm (location unknown)",
+   "etiketler": [
+    "oil",
+    "refinery",
+    "aerial",
+    "tank farm"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  }
+ ],
+ "haric_aralik": [
+  [
+   0.5,
+   4.3
+  ],
+  [
+   64.5,
+   67.0
+  ],
+  [
+   68.0,
+   69.0
+  ]
+ ]
+}

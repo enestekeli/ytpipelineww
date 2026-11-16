@@ -1,0 +1,630 @@
+{
+ "kimlik": "gov.archives.arc.646996.r2",
+ "yil": 1957,
+ "baslik": "Egypt-Israel Disturbances, Reel 2 (NARA, CIA compilation)",
+ "lisans": "Public domain / CC0 (NARA)",
+ "katalog_url": "https://archive.org/download/gov.archives.arc.646996.r2/gov.archives.arc.646996.r2.mp4",
+ "dosya": "https://archive.org/download/gov.archives.arc.646996.r2/gov.archives.arc.646996.r2.mp4",
+ "yapimci": "CIA haber filmi derlemesi (NARA RG 263, National Security Council / CIA)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haber filmi derlemesi)",
+   null
+  ]
+ ],
+ "telif_de": "NARA: CC0 / kamu malı (federal kayıt). İçerdiği haber filmlerinin özgün yapımcıları belirsiz; Almanya: belirsiz",
+ "telif_notu": "Derleme: özgün kaynak logosu/damgası görünen plan seçilmez.",
+ "sure": 591.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 4.5,
+   "kare": "nara646996b/00000.5.jpg",
+   "parlaklik": 3.6,
+   "hareket": 0.4,
+   "aciklama": "Archive leader 'Reel 2 of 3'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 6.0,
+   "son": 11.0,
+   "kare": "nara646996b/00006.0.jpg",
+   "parlaklik": 71.2,
+   "hareket": 5.6,
+   "aciklama": "Movietone title 'British and French Advances in Egypt Before U.N. Patrol'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 12.0,
+   "son": 37.0,
+   "kare": "nara646996b/00012.0.jpg",
+   "parlaklik": 98.6,
+   "hareket": 19.8,
+   "aciklama": "Landing craft approach Port Said beach under black smoke from burning oil tanks, helmeted troops in craft (6 Nov 1956)",
+   "etiketler": [
+    "port said",
+    "landing craft",
+    "seaborne landing",
+    "smoke",
+    "royal marines",
+    "invasion"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 38.0,
+   "son": 57.5,
+   "kare": "nara646996b/00038.0.jpg",
+   "parlaklik": 85.3,
+   "hareket": 25.1,
+   "aciklama": "Smoke over Port Said, seafront villas, Egyptians walking with hands raised, harbour crane, lighthouse",
+   "etiketler": [
+    "port said",
+    "smoke",
+    "seafront",
+    "surrender",
+    "lighthouse"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 58.5,
+   "son": 65.0,
+   "kare": "nara646996b/00058.5.jpg",
+   "parlaklik": 105.0,
+   "hareket": 16.8,
+   "aciklama": "Troops on Port Said seafront, smoke behind buildings",
+   "etiketler": [
+    "port said",
+    "troops",
+    "smoke",
+    "seafront"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 66.5,
+   "son": 73.0,
+   "kare": "nara646996b/00066.5.jpg",
+   "parlaklik": 100.7,
+   "hareket": 13.7,
+   "aciklama": "Sunken ship in Port Said harbour (blockship)",
+   "etiketler": [
+    "port said",
+    "blockship",
+    "sunken ship",
+    "harbour",
+    "suez canal"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 74.0,
+   "son": 83.5,
+   "kare": "nara646996b/00074.0.jpg",
+   "parlaklik": 104.9,
+   "hareket": 16.4,
+   "aciklama": "Troops and civilians on seafront; sandbagged street; bombed buildings, Port Said",
+   "etiketler": [
+    "port said",
+    "troops",
+    "sandbags",
+    "damage",
+    "street"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 84.5,
+   "son": 87.0,
+   "kare": "nara646996b/00084.5.jpg",
+   "parlaklik": 98.9,
+   "hareket": 15.3,
+   "aciklama": "Damaged building, Port Said",
+   "etiketler": [
+    "port said",
+    "damage",
+    "building"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 88.0,
+   "son": 96.5,
+   "kare": "nara646996b/00088.0.jpg",
+   "parlaklik": 100.2,
+   "hareket": 12.3,
+   "aciklama": "Burnt-out district of Port Said, ruins",
+   "etiketler": [
+    "port said",
+    "destruction",
+    "ruins",
+    "bombing"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 97.5,
+   "son": 110.0,
+   "kare": "nara646996b/00097.5.jpg",
+   "parlaklik": 77.1,
+   "hareket": 20.6,
+   "aciklama": "British troops in helmets boarding vehicles",
+   "etiketler": [
+    "british army",
+    "troops",
+    "port said",
+    "patrol"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 111.0,
+   "son": 117.0,
+   "kare": "nara646996b/00111.0.jpg",
+   "parlaklik": 73.0,
+   "hareket": 7.7,
+   "aciklama": "Movietone title 'Sinai Peninsula and Gaza Strip Fall to Israel'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 118.0,
+   "son": 142.0,
+   "kare": "nara646996b/00118.0.jpg",
+   "parlaklik": 106.7,
+   "hareket": 28.6,
+   "aciklama": "Israeli troops in Gaza: jeeps, trucks, Arab civilians, mosque, man on donkey; aerial coastline",
+   "etiketler": [
+    "gaza",
+    "israel",
+    "idf",
+    "occupation",
+    "jeep",
+    "civilians"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 143.0,
+   "son": 145.0,
+   "kare": "nara646996b/00143.0.jpg",
+   "parlaklik": 105.2,
+   "hareket": 11.3,
+   "aciklama": "Aerial view of Sinai coast",
+   "etiketler": [
+    "sinai",
+    "aerial",
+    "coast",
+    "sea"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 146.0,
+   "son": 177.0,
+   "kare": "nara646996b/00146.0.jpg",
+   "parlaklik": 116.3,
+   "hareket": 24.2,
+   "aciklama": "Israeli convoy in desert, cheering soldiers, mass of Egyptian POWs on beach, Israeli officer",
+   "etiketler": [
+    "sinai",
+    "israel",
+    "convoy",
+    "pow",
+    "egypt",
+    "prisoners"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 178.0,
+   "son": 212.0,
+   "kare": "nara646996b/00178.0.jpg",
+   "parlaklik": 62.9,
+   "hareket": 28.8,
+   "aciklama": "Movietone title 'Mideast Round-Up…'; Gaza street, Ben-Gurion leaving building, crowds, captured Egyptian vehicles and tanks",
+   "etiketler": [
+    "ben-gurion",
+    "israel",
+    "gaza",
+    "captured",
+    "tanks",
+    "vehicles"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "title 178.0-184.2; clean 184.5-212.0"
+  },
+  {
+   "bas": 213.0,
+   "son": 217.5,
+   "kare": "nara646996b/00213.0.jpg",
+   "parlaklik": 114.4,
+   "hareket": 18.1,
+   "aciklama": "Captured ammunition crates stacked in desert",
+   "etiketler": [
+    "captured",
+    "ammunition",
+    "weapons",
+    "sinai",
+    "soviet arms"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 218.5,
+   "son": 219.5,
+   "kare": "nara646996b/00218.5.jpg",
+   "parlaklik": 89.9,
+   "hareket": 8.8,
+   "aciklama": "Shells with Cyrillic markings (Soviet-bloc arms)",
+   "etiketler": [
+    "soviet arms",
+    "shells",
+    "captured",
+    "czech arms"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 220.5,
+   "son": 272.5,
+   "kare": "nara646996b/00220.5.jpg",
+   "parlaklik": 97.9,
+   "hareket": 29.0,
+   "aciklama": "Cyrillic-marked shells, row of captured guns, Gaza street crowds, food distribution scramble",
+   "etiketler": [
+    "captured",
+    "guns",
+    "soviet arms",
+    "gaza",
+    "crowd"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 273.5,
+   "son": 332.5,
+   "kare": "nara646996b/00273.5.jpg",
+   "parlaklik": 104.7,
+   "hareket": 21.9,
+   "aciklama": "Port Said harbour with sunken ships and wrecks, UN troops arriving by ship, UN commander (possibly Gen. Burns) and officers",
+   "etiketler": [
+    "port said",
+    "blockship",
+    "wreck",
+    "unef",
+    "un troops",
+    "arrival"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 333.5,
+   "son": 334.0,
+   "kare": "nara646996b/00333.5.jpg",
+   "parlaklik": 87.4,
+   "hareket": 3.0,
+   "aciklama": "UN aircraft tail with UN emblem and serial number",
+   "etiketler": [
+    "united nations",
+    "unef",
+    "aircraft",
+    "emblem"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 335.0,
+   "son": 339.0,
+   "kare": "nara646996b/00335.0.jpg",
+   "parlaklik": 98.5,
+   "hareket": 24.1,
+   "aciklama": "'UN' letters painted on aircraft",
+   "etiketler": [
+    "united nations",
+    "unef",
+    "aircraft"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 340.0,
+   "son": 343.5,
+   "kare": "nara646996b/00340.0.jpg",
+   "parlaklik": 69.6,
+   "hareket": 5.4,
+   "aciklama": "Movietone title 'Cease-Fire at Suez Lets U.N. Observers Inspect Front Line'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 344.5,
+   "son": 362.5,
+   "kare": "nara646996b/00344.5.jpg",
+   "parlaklik": 106.0,
+   "hareket": 17.9,
+   "aciklama": "UN armband, UN soldiers in Port Said, UN jeep, desert",
+   "etiketler": [
+    "unef",
+    "un troops",
+    "armband",
+    "peacekeepers"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 363.5,
+   "son": 369.5,
+   "kare": "nara646996b/00363.5.jpg",
+   "parlaklik": 103.1,
+   "hareket": 13.3,
+   "aciklama": "UN soldiers digging trenches",
+   "etiketler": [
+    "unef",
+    "soldiers",
+    "trench",
+    "peacekeepers"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 370.5,
+   "son": 372.0,
+   "kare": "nara646996b/00370.5.jpg",
+   "parlaklik": 73.3,
+   "hareket": 8.1,
+   "aciklama": "Suez Canal Company building, Port Said",
+   "etiketler": [
+    "suez canal company",
+    "port said",
+    "building",
+    "domes"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 373.0,
+   "son": 375.5,
+   "kare": "nara646996b/00373.0.jpg",
+   "parlaklik": 90.8,
+   "hareket": 4.1,
+   "aciklama": "Dome of Canal building with flag",
+   "etiketler": [
+    "suez canal company",
+    "port said",
+    "flag",
+    "dome"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 376.5,
+   "son": 387.5,
+   "kare": "nara646996b/00376.5.jpg",
+   "parlaklik": 94.7,
+   "hareket": 30.4,
+   "aciklama": "Port Said street: horse cab, cafes, civilians",
+   "etiketler": [
+    "port said",
+    "street",
+    "civilians",
+    "daily life"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 388.5,
+   "son": 440.0,
+   "kare": "nara646996b/00388.5.jpg",
+   "parlaklik": 96.8,
+   "hareket": 24.6,
+   "aciklama": "Port Said street life, wounded man, officials and guard of honour, Arab dignitary in robes; Movietone title 'U.N. Troops Bring Quiet to Suez But Gas Famine Looms'",
+   "etiketler": [
+    "port said",
+    "officials",
+    "guard of honour",
+    "dignitary"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "clean 388.5-433.0; title 433.4-440.0"
+  },
+  {
+   "bas": 441.0,
+   "son": 528.0,
+   "kare": "nara646996b/00441.0.jpg",
+   "parlaklik": 89.0,
+   "hareket": 31.3,
+   "aciklama": "Troops marching through Port Said crowds, Egyptians behind barbed wire; Europe petrol shortage: car queues at petrol pump (from ~500 s)",
+   "etiketler": [
+    "port said",
+    "british troops",
+    "barbed wire",
+    "petrol shortage",
+    "fuel rationing",
+    "queue"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 529.0,
+   "son": 535.0,
+   "kare": "nara646996b/00529.0.jpg",
+   "parlaklik": 68.2,
+   "hareket": 5.0,
+   "aciklama": "Movietone title 'British Departing as U.N. Oversees Suez Re-Opening'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 536.5,
+   "son": 590.5,
+   "kare": "nara646996b/00536.5.jpg",
+   "parlaklik": 95.2,
+   "hareket": 23.0,
+   "aciklama": "Port Said harbour, warships, British troops departing and embarking at night (Dec 1956); 'End of Reel 2' text at end",
+   "etiketler": [
+    "port said",
+    "withdrawal",
+    "british troops",
+    "evacuation",
+    "warships",
+    "embarkation"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956",
+   "not": "clean 536.5-588.5; end text 589.0-590.5"
+  }
+ ],
+ "haric_aralik": [
+  [
+   0,
+   592.0
+  ]
+ ],
+ "haric_aralik_once": [
+  [
+   0.5,
+   4.5
+  ],
+  [
+   6.0,
+   11.0
+  ],
+  [
+   111.0,
+   117.0
+  ],
+  [
+   178.0,
+   184.3
+  ],
+  [
+   340.0,
+   343.5
+  ],
+  [
+   433.3,
+   440.0
+  ],
+  [
+   529.0,
+   535.0
+  ],
+  [
+   588.8,
+   590.5
+  ]
+ ],
+ "film_haric": "Fox Movietone News derlemesi — ticari arşiv telifi; kullanıcı kararına kadar kullanılmaz (2026-10-26)"
+}

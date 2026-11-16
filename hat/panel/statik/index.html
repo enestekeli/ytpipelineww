@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arşiv Masası</title>
+<link rel="stylesheet" href="/statik/stil.css">
+</head>
+<body>
+<div class="gren"></div>
+<aside class="kenar">
+  <div class="logo">
+    <span class="logo-ust">TARİH VİDEO HATTI</span>
+    <span class="logo-ad">Arşiv Masası</span>
+  </div>
+  <button class="dugme birincil tam" id="yeniDugme">+ Yeni proje</button>
+  <nav>
+    <div class="nav-baslik">PROJELER</div>
+    <div id="projeListesi" class="proje-listesi"></div>
+    <a class="nav-oge dar-yalniz" data-sayfa="" href="#/"><span class="nav-ikon">◧</span> Projeler</a>
+    <div class="nav-baslik">ARŞİV</div>
+    <a class="nav-oge" data-sayfa="kutuphane" href="#/kutuphane"><span class="nav-ikon">▤</span> Kütüphane</a>
+    <a class="nav-oge" data-sayfa="ayarlar" href="#/ayarlar"><span class="nav-ikon">⚙</span> Ayarlar</a>
+  </nav>
+  <div class="kenar-alt">127.0.0.1 · yalnızca bu bilgisayar</div>
+</aside>
+<main id="ana"></main>
+
+<dialog id="yeniPencere">
+  <form method="dialog" class="pencere genis">
+    <div class="ust-etiket">YENİ PROJE</div>
+    <div class="secenekler" id="modSec" style="margin:10px 0 16px">
+      <div class="secenek secili" data-mod="konu"><b>Konu ver</b><span>Senaryoyu Claude, stil rehberine göre yazar.</span></div>
+      <div class="secenek" data-mod="metin"><b>Metin ver</b><span>Kendi metniniz aynen kullanılır; yalnızca sahnelere bölünür.</span></div>
+    </div>
+    <div id="konuAlani">
+      <h2>Videonun konusu ne?</h2>
+      <p class="soluk">Örnek: “Osmanlı Neden Birinci Dünya Savaşı'na Girdi?”</p>
+      <input id="yeniKonu" placeholder="Konu" autocomplete="off">
+    </div>
+    <div id="metinAlani" hidden>
+      <h2>Metninizi verin</h2>
+      <p class="soluk">Kelimelere dokunulmaz. Hattın yaptığı: sahnelere bölmek, görsel tipi / arama sorgusu / harita ayı atamak,
+        tarih-rakam-iddia tablosu çıkarmak. Öneriler ancak siz onaylarsanız uygulanır.</p>
+      <input id="yeniBaslik" placeholder="Videonun başlığı" autocomplete="off">
+      <textarea id="yeniMetin" rows="11" placeholder="Metni buraya yapıştırın…"></textarea>
+      <div class="metin-arac">
+        <label class="dugme kucuk dosya-dugme">.txt / .docx yükle<input type="file" id="yeniDosya" accept=".txt,.docx" hidden></label>
+        <label class="onay-kutu"><input type="checkbox" id="yeniSinir"><span>Sahne sınırlarını ben belirledim: <b>boş satır = yeni sahne</b></span></label>
+        <span class="soluk" id="metinSayac"></span>
+      </div>
+    </div>
+    <div class="pencere-dugmeler">
+      <button value="iptal" class="dugme">Vazgeç</button>
+      <button value="tamam" class="dugme birincil" id="yeniOlustur">Oluştur</button>
+    </div>
+  </form>
+</dialog>
+<div id="bildirimler"></div>
+<script src="/statik/uygulama.js"></script>
+</body>
+</html>

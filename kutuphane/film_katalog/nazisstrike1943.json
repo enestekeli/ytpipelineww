@@ -1,0 +1,2884 @@
+{
+ "kimlik": "wwf_the_nazis_strike",
+ "yil": 1943,
+ "lisans": "Public domain (U.S. Army)",
+ "baslik": "Why We Fight: The Nazis Strike (Frank Capra, U.S. Army, 1943)",
+ "katalog_url": "https://archive.org/download/wwf_the_nazis_strike/the_nazis_strike_512kb.mp4",
+ "dosya": "https://archive.org/download/wwf_the_nazis_strike/the_nazis_strike.mp4",
+ "sure": 2437.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 1.0,
+   "kare": "nazisstrike1943/00000.5.jpg",
+   "parlaklik": 0.0,
+   "hareket": 17.3,
+   "aciklama": "Schwarzbild",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2.5,
+   "son": 22.0,
+   "kare": "nazisstrike1943/00002.5.jpg",
+   "parlaklik": 106.9,
+   "hareket": 5.7,
+   "aciklama": "Titel: Why We Fight, US-Adler",
+   "etiketler": [
+    "zwischentitel",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Vorspann",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 23.0,
+   "son": 34.0,
+   "kare": "nazisstrike1943/00023.0.jpg",
+   "parlaklik": 83.7,
+   "hareket": 6.3,
+   "aciklama": "Titel: War Department, Signal Corps",
+   "etiketler": [
+    "zwischentitel",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Vorspann",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 35.0,
+   "son": 37.0,
+   "kare": "nazisstrike1943/00035.0.jpg",
+   "parlaklik": 5.1,
+   "hareket": 9.3,
+   "aciklama": "Schwarzbild",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 38.0,
+   "son": 67.5,
+   "kare": "nazisstrike1943/00038.0.jpg",
+   "parlaklik": 40.3,
+   "hareket": 12.1,
+   "aciklama": "Texttafeln und Animation: Bismarck mit Pickelhaube",
+   "etiketler": [
+    "zwischentitel",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Texttafeln, Zeichentrick",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 69.0,
+   "son": 92.0,
+   "kare": "nazisstrike1943/00069.0.jpg",
+   "parlaklik": 58.3,
+   "hareket": 14.0,
+   "aciklama": "Jahreszahl 1933, Zitattafeln Kaiser Wilhelm II. und Hitler",
+   "etiketler": [
+    "zwischentitel",
+    "text",
+    "hitler"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Texttafeln über Filmbild",
+   "propaganda": "evet",
+   "propaganda_neden": "Metin altındaki Hitler yakın planı Nazi propaganda filminden (muhtemelen Triumph des Willens)"
+  },
+  {
+   "bas": 94.0,
+   "son": 120.5,
+   "kare": "nazisstrike1943/00094.0.jpg",
+   "parlaklik": 79.8,
+   "hareket": 13.9,
+   "aciklama": "Reichsparteitag: Adler, riesige Kolonnen in der Luitpoldarena",
+   "etiketler": [
+    "aufmarsch",
+    "menschenmenge",
+    "nazi",
+    "fahne",
+    "totale",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Hakenkreuz-Adler im Bild",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi"
+  },
+  {
+   "bas": 121.5,
+   "son": 133.0,
+   "kare": "nazisstrike1943/00121.5.jpg",
+   "parlaklik": 130.7,
+   "hareket": 21.2,
+   "aciklama": "Hitler, Himmler, Lutze schreiten durch Luitpoldarena; Fanfaren",
+   "etiketler": [
+    "hitler",
+    "aufmarsch",
+    "nazi",
+    "sa",
+    "totale"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi"
+  },
+  {
+   "bas": 134.0,
+   "son": 175.0,
+   "kare": "nazisstrike1943/00134.0.jpg",
+   "parlaklik": 40.1,
+   "hareket": 25.8,
+   "aciklama": "Parteitag-Montage: Kolonnen, Menge, Tote, Tribüne mit SS",
+   "etiketler": [
+    "aufmarsch",
+    "menschenmenge",
+    "nazi",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Montage, teils sehr dunkel",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi + diğer haber filmleri"
+  },
+  {
+   "bas": 176.0,
+   "son": 176.5,
+   "kare": "nazisstrike1943/00176.0.jpg",
+   "parlaklik": 110.7,
+   "hareket": 7.1,
+   "aciklama": "SA-Mann auf Tribüne vor Menschenmenge",
+   "etiketler": [
+    "sa",
+    "nazi",
+    "menschenmenge",
+    "aufmarsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "0,5 s",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi"
+  },
+  {
+   "bas": 177.5,
+   "son": 216.5,
+   "kare": "nazisstrike1943/00177.5.jpg",
+   "parlaklik": 118.3,
+   "hareket": 22.8,
+   "aciklama": "Hitler, SS, Haushofer; Trickfilm Dschingis Khan",
+   "etiketler": [
+    "hitler",
+    "nazi",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Montage mit Zeichentrick",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler/SS planları Nazi parti/haber filminden; ardından ABD animasyonu"
+  },
+  {
+   "bas": 217.5,
+   "son": 221.0,
+   "kare": "nazisstrike1943/00217.5.jpg",
+   "parlaklik": 71.6,
+   "hareket": 8.7,
+   "aciklama": "Trickkarte: Russland mit Reitersymbolen",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 222.0,
+   "son": 227.0,
+   "kare": "nazisstrike1943/00222.0.jpg",
+   "parlaklik": 142.0,
+   "hareket": 6.1,
+   "aciklama": "Animation: Globus mit Haushofer-Porträt",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 228.0,
+   "son": 229.5,
+   "kare": "nazisstrike1943/00228.0.jpg",
+   "parlaklik": 119.2,
+   "hareket": 15.8,
+   "aciklama": "München: Turm des Deutschen Museums, Frauenkirche",
+   "etiketler": [
+    "muenchen",
+    "uhr",
+    "totale"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Stadtansicht München, nur 1,5 s",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 230.5,
+   "son": 232.5,
+   "kare": "nazisstrike1943/00230.5.jpg",
+   "parlaklik": 96.1,
+   "hareket": 10.4,
+   "aciklama": "Deutsches Museum an der Isar, München",
+   "etiketler": [
+    "muenchen",
+    "totale"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "2 s",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 233.5,
+   "son": 234.0,
+   "kare": "nazisstrike1943/00233.5.jpg",
+   "parlaklik": 92.5,
+   "hareket": 18.8,
+   "aciklama": "Männer verlassen Gebäude, Auto mit Münchner Kennzeichen",
+   "etiketler": [
+    "muenchen",
+    "auto",
+    "strasse"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "nur 0,5 s",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 235.0,
+   "son": 238.5,
+   "kare": "nazisstrike1943/00235.0.jpg",
+   "parlaklik": 18.6,
+   "hareket": 3.0,
+   "aciklama": "Dunkler Raum mit Projektion",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "zu dunkel",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 239.5,
+   "son": 253.5,
+   "kare": "nazisstrike1943/00239.5.jpg",
+   "parlaklik": 90.2,
+   "hareket": 35.7,
+   "aciklama": "Haushofer-Zeichnung, Frau an Karteikasten",
+   "etiketler": [
+    "buero",
+    "frauen"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich US-Nachstellung (Institut für Geopolitik)",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 254.5,
+   "son": 259.0,
+   "kare": "nazisstrike1943/00254.5.jpg",
+   "parlaklik": 102.1,
+   "hareket": 10.6,
+   "aciklama": "Mann mit Globus und Karte am Schreibtisch",
+   "etiketler": [
+    "buero",
+    "karte"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich US-Nachstellung",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 260.0,
+   "son": 260.0,
+   "kare": "nazisstrike1943/00260.0.jpg",
+   "parlaklik": 69.1,
+   "hareket": 6.0,
+   "aciklama": "Frau sortiert Fotografien",
+   "etiketler": [
+    "buero",
+    "frauen"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich US-Nachstellung, sehr kurz",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 261.0,
+   "son": 263.0,
+   "kare": "nazisstrike1943/00261.0.jpg",
+   "parlaklik": 100.0,
+   "hareket": 15.4,
+   "aciklama": "Hände mit Foto einer Industrieanlage",
+   "etiketler": [
+    "industrie",
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich US-Nachstellung",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 264.0,
+   "son": 266.0,
+   "kare": "nazisstrike1943/00264.0.jpg",
+   "parlaklik": 77.6,
+   "hareket": 12.1,
+   "aciklama": "Frau sortiert Fotos am Schreibtisch",
+   "etiketler": [
+    "buero",
+    "frauen"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich US-Nachstellung",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 267.0,
+   "son": 275.0,
+   "kare": "nazisstrike1943/00267.0.jpg",
+   "parlaklik": 86.7,
+   "hareket": 26.0,
+   "aciklama": "Uniformierte Offiziere gehen eine Treppe hinunter",
+   "etiketler": [
+    "militaer",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Alman üniformalı subaylar; kaynak muhtemelen Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 276.0,
+   "son": 317.0,
+   "kare": "nazisstrike1943/00276.0.jpg",
+   "parlaklik": 95.1,
+   "hareket": 26.8,
+   "aciklama": "Ölbohrtürme, Globus-Animation, Erntefeld",
+   "etiketler": [
+    "industrie",
+    "karte",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Montage, Ausland",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 318.0,
+   "son": 325.0,
+   "kare": "nazisstrike1943/00318.0.jpg",
+   "parlaklik": 142.8,
+   "hareket": 23.6,
+   "aciklama": "Truppen in Steppe/Wüste",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Ausland",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 326.0,
+   "son": 363.5,
+   "kare": "nazisstrike1943/00326.0.jpg",
+   "parlaklik": 103.5,
+   "hareket": 10.2,
+   "aciklama": "Globus-Animation Westliche Hemisphäre",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 364.5,
+   "son": 371.5,
+   "kare": "nazisstrike1943/00364.5.jpg",
+   "parlaklik": 87.5,
+   "hareket": 5.5,
+   "aciklama": "Globus-Animation Weltinsel",
+   "etiketler": [
+    "karte",
+    "grafik"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 372.5,
+   "son": 382.0,
+   "kare": "nazisstrike1943/00372.5.jpg",
+   "parlaklik": 117.0,
+   "hareket": 11.7,
+   "aciklama": "Globus-Animation Heartland",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 383.5,
+   "son": 385.0,
+   "kare": "nazisstrike1943/00383.5.jpg",
+   "parlaklik": 82.8,
+   "hareket": 5.5,
+   "aciklama": "Trickkarte Eurasien",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 386.5,
+   "son": 399.0,
+   "kare": "nazisstrike1943/00386.5.jpg",
+   "parlaklik": 127.0,
+   "hareket": 8.8,
+   "aciklama": "Trickkarte Europa mit Hakenkreuz",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 400.0,
+   "son": 416.0,
+   "kare": "nazisstrike1943/00400.0.jpg",
+   "parlaklik": 78.5,
+   "hareket": 16.8,
+   "aciklama": "Globus-Animation, Hitler grüßt",
+   "etiketler": [
+    "karte",
+    "hitler"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Animation + Hitler",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler selam planı Nazi propaganda filminden"
+  },
+  {
+   "bas": 417.0,
+   "son": 418.5,
+   "kare": "nazisstrike1943/00417.0.jpg",
+   "parlaklik": 125.9,
+   "hareket": 24.2,
+   "aciklama": "Parteitag: Massenkundgebung mit Hitlergruß",
+   "etiketler": [
+    "aufmarsch",
+    "menschenmenge",
+    "fahne",
+    "nazi",
+    "totale"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi"
+  },
+  {
+   "bas": 419.5,
+   "son": 422.0,
+   "kare": "nazisstrike1943/00419.5.jpg",
+   "parlaklik": 99.7,
+   "hareket": 7.8,
+   "aciklama": "Reichsparteitag: Kolonnen auf dem Parteitagsgelände",
+   "etiketler": [
+    "aufmarsch",
+    "menschenmenge",
+    "nazi",
+    "totale",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi"
+  },
+  {
+   "bas": 423.0,
+   "son": 453.5,
+   "kare": "nazisstrike1943/00423.0.jpg",
+   "parlaklik": 95.4,
+   "hareket": 36.1,
+   "aciklama": "Hitler begrüßt SA-Männer, Hakenkreuz-Banner Deutschland",
+   "etiketler": [
+    "hitler",
+    "sa",
+    "nazi",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "enthält Karte Mandschurei",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi / Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 455.0,
+   "son": 458.5,
+   "kare": "nazisstrike1943/00455.0.jpg",
+   "parlaklik": 102.3,
+   "hareket": 5.5,
+   "aciklama": "Trickkarte Afrika, Libyen",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 459.5,
+   "son": 466.5,
+   "kare": "nazisstrike1943/00459.5.jpg",
+   "parlaklik": 158.4,
+   "hareket": 6.8,
+   "aciklama": "Zeitungsschlagzeile Ölsanktionen",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "US-Zeitung",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 467.5,
+   "son": 498.0,
+   "kare": "nazisstrike1943/00467.5.jpg",
+   "parlaklik": 95.2,
+   "hareket": 26.5,
+   "aciklama": "Hitler lacht im Zugfenster; Männer am Schreibtisch",
+   "etiketler": [
+    "hitler",
+    "buero"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "endet mit Zitattafel",
+   "propaganda": "supheli",
+   "propaganda_neden": "Hitler yakın planı; muhtemelen Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 499.0,
+   "son": 499.5,
+   "kare": "nazisstrike1943/00499.0.jpg",
+   "parlaklik": 153.2,
+   "hareket": 15.1,
+   "aciklama": "Hitler grüßt mit Hakenkreuz-Armbinde",
+   "etiketler": [
+    "hitler",
+    "nazi",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) / parti filmi"
+  },
+  {
+   "bas": 500.5,
+   "son": 502.5,
+   "kare": "nazisstrike1943/00500.5.jpg",
+   "parlaklik": 128.4,
+   "hareket": 8.0,
+   "aciklama": "Deutsches Schiff im Hafen, Uniformierter an Reling",
+   "etiketler": [
+    "hafen",
+    "schiff"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Auslandsdeutsche",
+   "propaganda": "supheli",
+   "propaganda_neden": "Yurt dışı Almanlar / KdF gemisi; muhtemelen Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 503.5,
+   "son": 504.5,
+   "kare": "nazisstrike1943/00503.5.jpg",
+   "parlaklik": 102.1,
+   "hareket": 9.0,
+   "aciklama": "Junge Leute liegen auf Schiffsdeck",
+   "etiketler": [
+    "schiff",
+    "freizeit"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "KdF / Auslandsdeutsche gezisi; muhtemelen Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 505.5,
+   "son": 506.0,
+   "kare": "nazisstrike1943/00505.5.jpg",
+   "parlaklik": 114.2,
+   "hareket": 17.0,
+   "aciklama": "Junge Männer, Nahaufnahme",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "0,5 s",
+   "propaganda": "supheli",
+   "propaganda_neden": "Aynı Nazi haber filmi dizisi (gençlik)"
+  },
+  {
+   "bas": 507.0,
+   "son": 532.0,
+   "kare": "nazisstrike1943/00507.0.jpg",
+   "parlaklik": 90.2,
+   "hareket": 32.1,
+   "aciklama": "Jubelnde Menge in geschmückter Kleinstadt, Hitlergruß",
+   "etiketler": [
+    "menschenmenge",
+    "strasse",
+    "fahne",
+    "nazi",
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Emblem auf Schild, Nachtszene",
+   "propaganda": "evet",
+   "propaganda_neden": "Nazi karşılama töreni; Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 533.0,
+   "son": 541.0,
+   "kare": "nazisstrike1943/00533.0.jpg",
+   "parlaklik": 110.3,
+   "hareket": 3.5,
+   "aciklama": "Redner auf Balkon mit Mikrofonen",
+   "etiketler": [
+    "rede",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Nazi konuşmacı; muhtemelen Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 542.0,
+   "son": 569.0,
+   "kare": "nazisstrike1943/00542.0.jpg",
+   "parlaklik": 117.6,
+   "hareket": 35.9,
+   "aciklama": "Straßentumult, Frau am Boden; Bund-Uniformierte",
+   "etiketler": [
+    "strasse",
+    "gewalt",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA (German American Bund)",
+   "propaganda": "hayir",
+   "propaganda_neden": "ABD haber filmi"
+  },
+  {
+   "bas": 570.0,
+   "son": 576.5,
+   "kare": "nazisstrike1943/00570.0.jpg",
+   "parlaklik": 91.5,
+   "hareket": 20.8,
+   "aciklama": "German American Bund Kundgebung, Madison Square Garden",
+   "etiketler": [
+    "ausland",
+    "aufmarsch",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": "ABD haber filmi (Bund mitingi)"
+  },
+  {
+   "bas": 577.5,
+   "son": 579.5,
+   "kare": "nazisstrike1943/00577.5.jpg",
+   "parlaklik": 114.4,
+   "hareket": 5.9,
+   "aciklama": "Bund-Trommler mit Armbinden",
+   "etiketler": [
+    "ausland",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 580.5,
+   "son": 582.0,
+   "kare": "nazisstrike1943/00580.5.jpg",
+   "parlaklik": 94.9,
+   "hareket": 7.1,
+   "aciklama": "Amerikanische Fahnen",
+   "etiketler": [
+    "ausland",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 583.0,
+   "son": 593.5,
+   "kare": "nazisstrike1943/00583.0.jpg",
+   "parlaklik": 110.3,
+   "hareket": 25.2,
+   "aciklama": "Handgemenge bei Bund-Kundgebung",
+   "etiketler": [
+    "ausland",
+    "gewalt"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 594.5,
+   "son": 623.0,
+   "kare": "nazisstrike1943/00594.5.jpg",
+   "parlaklik": 58.2,
+   "hareket": 39.9,
+   "aciklama": "Stahlwerk: Hochofen, Funkenflug, dunkel",
+   "etiketler": [
+    "industrie",
+    "fabrik",
+    "schornstein",
+    "arbeiter"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Aufrüstungsmontage, sehr dunkel",
+   "propaganda": "supheli",
+   "propaganda_neden": "Silahlanma montajı; muhtemelen 1933 sonrası Ufa-Tonwoche / Kulturfilm"
+  },
+  {
+   "bas": 624.0,
+   "son": 627.0,
+   "kare": "nazisstrike1943/00624.0.jpg",
+   "parlaklik": 49.6,
+   "hareket": 9.2,
+   "aciklama": "Glühender Stahlblock im Walzwerk",
+   "etiketler": [
+    "industrie",
+    "fabrik",
+    "maschine"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Aufrüstungsmontage",
+   "propaganda": "supheli",
+   "propaganda_neden": "Silahlanma montajı; muhtemelen 1933 sonrası Alman haber/kültür filmi"
+  },
+  {
+   "bas": 628.0,
+   "son": 645.5,
+   "kare": "nazisstrike1943/00628.0.jpg",
+   "parlaklik": 43.2,
+   "hareket": 28.3,
+   "aciklama": "Arbeiter am Schmelzofen, Profil eines Arbeiters",
+   "etiketler": [
+    "industrie",
+    "fabrik",
+    "arbeiter",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Aufrüstungsmontage",
+   "propaganda": "supheli",
+   "propaganda_neden": "Kahramanlaştırılmış işçi profili; Nazi Kulturfilm/haber filmi üslubu"
+  },
+  {
+   "bas": 646.5,
+   "son": 731.5,
+   "kare": "nazisstrike1943/00646.5.jpg",
+   "parlaklik": 134.3,
+   "hareket": 31.7,
+   "aciklama": "Hakenkreuz-Animation, RAD-Lager, Himmler, Parade, Segelflug",
+   "etiketler": [
+    "nazi",
+    "militaer",
+    "marsch",
+    "aufmarsch"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Montage mit Animation und Namenseinblendung",
+   "propaganda": "evet",
+   "propaganda_neden": "Triumph des Willens (1935) / Reichsparteitag filmi; Nürnberg mitingi + Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (RAD, Himmler)"
+  },
+  {
+   "bas": 732.5,
+   "son": 736.0,
+   "kare": "nazisstrike1943/00732.5.jpg",
+   "parlaklik": 152.3,
+   "hareket": 13.0,
+   "aciklama": "Segelflugzeug im Flug",
+   "etiketler": [
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "verdeckte Luftwaffenausbildung",
+   "propaganda": "supheli",
+   "propaganda_neden": "Planör / gizli Luftwaffe eğitimi; muhtemelen Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 737.0,
+   "son": 738.0,
+   "kare": "nazisstrike1943/00737.0.jpg",
+   "parlaklik": 59.5,
+   "hareket": 10.4,
+   "aciklama": "Luftwaffenoffiziere blicken nach oben",
+   "etiketler": [
+    "militaer",
+    "soldaten",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Hoheitsadler an Mütze",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 739.0,
+   "son": 759.0,
+   "kare": "nazisstrike1943/00739.0.jpg",
+   "parlaklik": 109.5,
+   "hareket": 28.6,
+   "aciklama": "Bomberstaffel, Fallschirmspringer, Ju 52",
+   "etiketler": [
+    "militaer",
+    "soldaten",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (Luftwaffe gösterisi)"
+  },
+  {
+   "bas": 760.0,
+   "son": 788.0,
+   "kare": "nazisstrike1943/00760.0.jpg",
+   "parlaklik": 110.5,
+   "hareket": 24.6,
+   "aciklama": "Radfahrertruppen, Panzermassen, Kriegsschiff",
+   "etiketler": [
+    "militaer",
+    "soldaten",
+    "schiff"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) / Parteitag 'Tag der Wehrmacht'"
+  },
+  {
+   "bas": 789.0,
+   "son": 803.0,
+   "kare": "nazisstrike1943/00789.0.jpg",
+   "parlaklik": 112.4,
+   "hareket": 20.3,
+   "aciklama": "Trickkarte Rheinland, Generäle über Karte",
+   "etiketler": [
+    "karte",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Animation",
+   "propaganda": "supheli",
+   "propaganda_neden": "Generaller planı Alman haber filminden"
+  },
+  {
+   "bas": 804.0,
+   "son": 862.5,
+   "kare": "nazisstrike1943/00804.0.jpg",
+   "parlaklik": 107.8,
+   "hareket": 34.7,
+   "aciklama": "Westwallbau: Lastwagen, Stacheldraht, Arbeiter",
+   "etiketler": [
+    "arbeiter",
+    "militaer",
+    "auto",
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "enthält Trickkarte",
+   "propaganda": "supheli",
+   "propaganda_neden": "Westwall inşaatı; muhtemelen Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası), 1938"
+  },
+  {
+   "bas": 863.5,
+   "son": 930.5,
+   "kare": "nazisstrike1943/00863.5.jpg",
+   "parlaklik": 111.8,
+   "hareket": 32.5,
+   "aciklama": "Westwall: Höckerlinie, Panzerwerk, Parade, Fahrzeugkolonnen",
+   "etiketler": [
+    "militaer",
+    "aufmarsch",
+    "menschenmenge",
+    "auto"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Bunkerinschrift 'Werkgruppe Scharnhorst'",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (Westwall + geçit töreni)"
+  },
+  {
+   "bas": 931.5,
+   "son": 939.5,
+   "kare": "nazisstrike1943/00931.5.jpg",
+   "parlaklik": 57.0,
+   "hareket": 19.3,
+   "aciklama": "Zitattafel Hitler Oktober 1933",
+   "etiketler": [
+    "zwischentitel",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 940.5,
+   "son": 958.5,
+   "kare": "nazisstrike1943/00940.5.jpg",
+   "parlaklik": 71.9,
+   "hareket": 26.5,
+   "aciklama": "Hitler und Offiziere lachen über Karte",
+   "etiketler": [
+    "hitler",
+    "militaer",
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 959.5,
+   "son": 983.5,
+   "kare": "nazisstrike1943/00959.5.jpg",
+   "parlaklik": 86.0,
+   "hareket": 28.4,
+   "aciklama": "Anschluss: Karte, Hitler mit SS, Hakenkreuzfahnen, Schrift 12. März 1938",
+   "etiketler": [
+    "hitler",
+    "nazi",
+    "fahne",
+    "aufmarsch",
+    "menschenmenge",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Texteinblendung",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (Anschluss)"
+  },
+  {
+   "bas": 984.5,
+   "son": 1002.0,
+   "kare": "nazisstrike1943/00984.5.jpg",
+   "parlaklik": 127.6,
+   "hareket": 13.3,
+   "aciklama": "Hitler im Wagen, Karte Österreich, Zitattafel",
+   "etiketler": [
+    "hitler",
+    "karte",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (Viyana girişi)"
+  },
+  {
+   "bas": 1003.5,
+   "son": 1009.0,
+   "kare": "nazisstrike1943/01003.5.jpg",
+   "parlaklik": 142.7,
+   "hareket": 6.1,
+   "aciklama": "Trickkarte Anschluss-Pfeil",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1010.5,
+   "son": 1014.0,
+   "kare": "nazisstrike1943/01010.5.jpg",
+   "parlaklik": 107.0,
+   "hareket": 5.7,
+   "aciklama": "Trickkarte Deutschland Tschechoslowakei",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1015.5,
+   "son": 1018.5,
+   "kare": "nazisstrike1943/01015.5.jpg",
+   "parlaklik": 83.1,
+   "hareket": 4.0,
+   "aciklama": "Trickkarte mit Pickelhaube-Kopf",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1019.5,
+   "son": 1021.5,
+   "kare": "nazisstrike1943/01019.5.jpg",
+   "parlaklik": 122.5,
+   "hareket": 7.9,
+   "aciklama": "Nadelbäume, Berghang",
+   "etiketler": [
+    "wald",
+    "natur"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Sudetenland-Kontext, 2 s",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1022.5,
+   "son": 1024.0,
+   "kare": "nazisstrike1943/01022.5.jpg",
+   "parlaklik": 116.8,
+   "hareket": 12.8,
+   "aciklama": "Soldaten ziehen Geschütz im Gebirge",
+   "etiketler": [
+    "militaer",
+    "soldaten",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Tschechoslowakei",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1025.0,
+   "son": 1069.0,
+   "kare": "nazisstrike1943/01025.0.jpg",
+   "parlaklik": 120.0,
+   "hareket": 23.0,
+   "aciklama": "Tschechoslowakei: Grenzschild Cheb, Fabrik, Beneš, Geschütz",
+   "etiketler": [
+    "ausland",
+    "fabrik",
+    "politiker",
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Ausland, Montage",
+   "propaganda": "supheli",
+   "propaganda_neden": "İçinde Hitler'li kalabalık planı var (Alman haber filmi)"
+  },
+  {
+   "bas": 1070.0,
+   "son": 1177.0,
+   "kare": "nazisstrike1943/01070.0.jpg",
+   "parlaklik": 89.4,
+   "hareket": 26.1,
+   "aciklama": "Hitler-Rede, Sudeten-Kundgebung, Olympia-Einmarsch, Bund",
+   "etiketler": [
+    "hitler",
+    "rede",
+    "aufmarsch",
+    "fahne",
+    "nazi",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Montage 107 s",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler konuşması (1938), Olympia (1936) geçidi, Sudetendeutsche mitingi; Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1178.0,
+   "son": 1189.5,
+   "kare": "nazisstrike1943/01178.0.jpg",
+   "parlaklik": 73.5,
+   "hareket": 21.2,
+   "aciklama": "Henlein-Rede mit SdP-Banner, Büro",
+   "etiketler": [
+    "rede",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Sudetenland",
+   "propaganda": "supheli",
+   "propaganda_neden": "Sudetendeutsche Partei mitingi; Alman haber filmi"
+  },
+  {
+   "bas": 1190.5,
+   "son": 1194.0,
+   "kare": "nazisstrike1943/01190.5.jpg",
+   "parlaklik": 129.4,
+   "hareket": 12.8,
+   "aciklama": "Verwundeter im Krankenbett",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Sudetenkrise",
+   "propaganda": "supheli",
+   "propaganda_neden": "Çek 'zulmü' propagandası; Alman haber filmi"
+  },
+  {
+   "bas": 1195.0,
+   "son": 1198.0,
+   "kare": "nazisstrike1943/01195.0.jpg",
+   "parlaklik": 86.3,
+   "hareket": 13.6,
+   "aciklama": "Verletzte Frau mit Decke",
+   "etiketler": [
+    "frauen",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Sudetenkrise",
+   "propaganda": "supheli",
+   "propaganda_neden": "Çek 'zulmü' propagandası; Alman haber filmi"
+  },
+  {
+   "bas": 1199.0,
+   "son": 1201.5,
+   "kare": "nazisstrike1943/01199.0.jpg",
+   "parlaklik": 130.0,
+   "hareket": 15.7,
+   "aciklama": "Verletzter im Bett, Nahaufnahme",
+   "etiketler": [
+    "nahaufnahme",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Sudetenkrise",
+   "propaganda": "supheli",
+   "propaganda_neden": "Çek 'zulmü' propagandası; Alman haber filmi"
+  },
+  {
+   "bas": 1202.5,
+   "son": 1207.5,
+   "kare": "nazisstrike1943/01202.5.jpg",
+   "parlaklik": 110.3,
+   "hareket": 7.7,
+   "aciklama": "Reichstag in der Krolloper, Hitler am Pult",
+   "etiketler": [
+    "reichstag",
+    "parlament",
+    "hitler",
+    "rede",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Hakenkreuz-Adler",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1208.5,
+   "son": 1212.5,
+   "kare": "nazisstrike1943/01208.5.jpg",
+   "parlaklik": 81.1,
+   "hareket": 18.9,
+   "aciklama": "Reichstagsabgeordnete in Uniform",
+   "etiketler": [
+    "reichstag",
+    "parlament",
+    "nazi",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1213.5,
+   "son": 1218.0,
+   "kare": "nazisstrike1943/01213.5.jpg",
+   "parlaklik": 110.9,
+   "hareket": 16.0,
+   "aciklama": "Reichstag Krolloper, Hitler-Rede",
+   "etiketler": [
+    "reichstag",
+    "parlament",
+    "hitler",
+    "rede",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1219.0,
+   "son": 1220.0,
+   "kare": "nazisstrike1943/01219.0.jpg",
+   "parlaklik": 88.6,
+   "hareket": 8.3,
+   "aciklama": "Reichstag: Uniformierte Abgeordnete, Loge",
+   "etiketler": [
+    "reichstag",
+    "parlament",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1221.0,
+   "son": 1232.5,
+   "kare": "nazisstrike1943/01221.0.jpg",
+   "parlaklik": 83.8,
+   "hareket": 12.5,
+   "aciklama": "Redner im Parlament (Ausland)",
+   "etiketler": [
+    "parlament",
+    "politiker",
+    "rede",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1233.5,
+   "son": 1245.5,
+   "kare": "nazisstrike1943/01233.5.jpg",
+   "parlaklik": 65.4,
+   "hareket": 25.3,
+   "aciklama": "Parlamentarier am Tisch, Menschen gehen",
+   "etiketler": [
+    "parlament",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1246.5,
+   "son": 1248.0,
+   "kare": "nazisstrike1943/01246.5.jpg",
+   "parlaklik": 164.0,
+   "hareket": 13.4,
+   "aciklama": "Flugzeug, Ehrenformation mit Stahlhelmen",
+   "etiketler": [
+    "militaer",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Chamberlain-Ankunft 1938",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (Münih 1938)"
+  },
+  {
+   "bas": 1249.0,
+   "son": 1283.0,
+   "kare": "nazisstrike1943/01249.0.jpg",
+   "parlaklik": 118.4,
+   "hareket": 28.3,
+   "aciklama": "Münchner Konferenz, Chamberlain, Menge in London",
+   "etiketler": [
+    "politiker",
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Münih konferansı planları Alman haber filminden olabilir"
+  },
+  {
+   "bas": 1284.0,
+   "son": 1330.5,
+   "kare": "nazisstrike1943/01284.0.jpg",
+   "parlaklik": 85.4,
+   "hareket": 20.5,
+   "aciklama": "Chamberlain in der Menge, Peace in our time",
+   "etiketler": [
+    "politiker",
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "London",
+   "propaganda": "hayir",
+   "propaganda_neden": "İngiliz haber filmi"
+  },
+  {
+   "bas": 1331.5,
+   "son": 1335.0,
+   "kare": "nazisstrike1943/01331.5.jpg",
+   "parlaklik": 100.9,
+   "hareket": 14.2,
+   "aciklama": "Plakat: Don't mind Hitler, take your holiday",
+   "etiketler": [
+    "plakat",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1336.0,
+   "son": 1337.5,
+   "kare": "nazisstrike1943/01336.0.jpg",
+   "parlaklik": 132.5,
+   "hareket": 9.5,
+   "aciklama": "Zeitung Daily Express: No war this year",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1338.5,
+   "son": 1388.0,
+   "kare": "nazisstrike1943/01338.5.jpg",
+   "parlaklik": 109.3,
+   "hareket": 13.4,
+   "aciklama": "Karte Tschechoslowakei, Einmarsch Prag 1939, Zitattafel",
+   "etiketler": [
+    "karte",
+    "militaer",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Besetzung",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (Prag 1939)"
+  },
+  {
+   "bas": 1389.0,
+   "son": 1407.0,
+   "kare": "nazisstrike1943/01389.0.jpg",
+   "parlaklik": 122.1,
+   "hareket": 20.8,
+   "aciklama": "Karte Polen, Mann im Dunkeln",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1408.0,
+   "son": 1412.5,
+   "kare": "nazisstrike1943/01408.0.jpg",
+   "parlaklik": 84.7,
+   "hareket": 7.4,
+   "aciklama": "Chamberlain auf Parlamentsgalerie",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1413.5,
+   "son": 1428.0,
+   "kare": "nazisstrike1943/01413.5.jpg",
+   "parlaklik": 62.0,
+   "hareket": 8.8,
+   "aciklama": "Saal mit Publikum und Rednern",
+   "etiketler": [
+    "politiker",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Herkunft unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Kaynağı belirsiz salon toplantısı (Alman ya da İngiliz haber filmi)"
+  },
+  {
+   "bas": 1429.0,
+   "son": 1444.5,
+   "kare": "nazisstrike1943/01429.0.jpg",
+   "parlaklik": 89.4,
+   "hareket": 18.6,
+   "aciklama": "Hitler im Saal, Zitattafel Hanfstaengl",
+   "etiketler": [
+    "hitler",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Hitler planı Alman haber filminden"
+  },
+  {
+   "bas": 1445.5,
+   "son": 1465.0,
+   "kare": "nazisstrike1943/01445.5.jpg",
+   "parlaklik": 26.2,
+   "hareket": 15.5,
+   "aciklama": "Ribbentrop steigt aus Flugzeug, nachts",
+   "etiketler": [
+    "politiker",
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Moskau 1939",
+   "propaganda": "supheli",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası) (Moskova)"
+  },
+  {
+   "bas": 1466.0,
+   "son": 1471.0,
+   "kare": "nazisstrike1943/01466.0.jpg",
+   "parlaklik": 112.0,
+   "hareket": 5.1,
+   "aciklama": "Zeitung: Russo-German Pact Signed",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1472.0,
+   "son": 1496.5,
+   "kare": "nazisstrike1943/01472.0.jpg",
+   "parlaklik": 103.3,
+   "hareket": 29.3,
+   "aciklama": "Zeitungsstand, Stalin, Sowjetsoldaten",
+   "etiketler": [
+    "zeitung",
+    "kiosk",
+    "ausland",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1497.5,
+   "son": 1501.5,
+   "kare": "nazisstrike1943/01497.5.jpg",
+   "parlaklik": 98.6,
+   "hareket": 6.4,
+   "aciklama": "Zitattafel Mein Kampf",
+   "etiketler": [
+    "zwischentitel",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1502.5,
+   "son": 1507.0,
+   "kare": "nazisstrike1943/01502.5.jpg",
+   "parlaklik": 83.9,
+   "hareket": 5.2,
+   "aciklama": "Reichstag Krolloper 1939",
+   "etiketler": [
+    "reichstag",
+    "parlament",
+    "nazi",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1508.0,
+   "son": 1514.5,
+   "kare": "nazisstrike1943/01508.0.jpg",
+   "parlaklik": 123.4,
+   "hareket": 6.2,
+   "aciklama": "Reichstag: Adler, Hitler am Rednerpult",
+   "etiketler": [
+    "reichstag",
+    "hitler",
+    "rede",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1515.5,
+   "son": 1519.0,
+   "kare": "nazisstrike1943/01515.5.jpg",
+   "parlaklik": 103.6,
+   "hareket": 9.5,
+   "aciklama": "Hitler spricht im Reichstag",
+   "etiketler": [
+    "reichstag",
+    "hitler",
+    "rede",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1520.0,
+   "son": 1525.0,
+   "kare": "nazisstrike1943/01520.0.jpg",
+   "parlaklik": 112.3,
+   "hareket": 5.1,
+   "aciklama": "Trickkarte Danzig Korridor",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1526.5,
+   "son": 1530.5,
+   "kare": "nazisstrike1943/01526.5.jpg",
+   "parlaklik": 117.5,
+   "hareket": 5.1,
+   "aciklama": "Trickkarte Polnischer Korridor",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1531.5,
+   "son": 1546.5,
+   "kare": "nazisstrike1943/01531.5.jpg",
+   "parlaklik": 147.1,
+   "hareket": 21.9,
+   "aciklama": "Lastwagen mit Soldaten, unscharf",
+   "etiketler": [
+    "militaer",
+    "soldaten",
+    "auto"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "unscharf",
+   "propaganda": "supheli",
+   "propaganda_neden": "Alman askerleri; Alman haber filmi (Ufa-Tonwoche / Deutsche Wochenschau, 1933 sonrası)"
+  },
+  {
+   "bas": 1547.5,
+   "son": 1551.0,
+   "kare": "nazisstrike1943/01547.5.jpg",
+   "parlaklik": 155.2,
+   "hareket": 7.2,
+   "aciklama": "Zeitung: Poles will fight for Danzig",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1552.0,
+   "son": 1552.0,
+   "kare": "nazisstrike1943/01552.0.jpg",
+   "parlaklik": 110.7,
+   "hareket": 12.3,
+   "aciklama": "Polnischer Soldat am Grenzschild",
+   "etiketler": [
+    "soldaten",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Polen",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1553.0,
+   "son": 1554.0,
+   "kare": "nazisstrike1943/01553.0.jpg",
+   "parlaklik": 111.4,
+   "hareket": 7.0,
+   "aciklama": "Polnischer Soldat, Männerreihe",
+   "etiketler": [
+    "soldaten",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Polen",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1555.0,
+   "son": 1555.0,
+   "kare": "nazisstrike1943/01555.0.jpg",
+   "parlaklik": 130.6,
+   "hareket": 7.6,
+   "aciklama": "Polnische Frauen und Kinder",
+   "etiketler": [
+    "frauen",
+    "kinder",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Polen",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1556.0,
+   "son": 1573.5,
+   "kare": "nazisstrike1943/01556.0.jpg",
+   "parlaklik": 88.8,
+   "hareket": 23.6,
+   "aciklama": "Polen heben Schützengräben aus",
+   "etiketler": [
+    "arbeiter",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Polen",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1574.5,
+   "son": 1627.5,
+   "kare": "nazisstrike1943/01574.5.jpg",
+   "parlaklik": 99.2,
+   "hareket": 5.2,
+   "aciklama": "Trickkarte Polen",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1628.5,
+   "son": 1667.5,
+   "kare": "nazisstrike1943/01628.5.jpg",
+   "parlaklik": 133.0,
+   "hareket": 18.4,
+   "aciklama": "Polnische Kavallerie",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1668.5,
+   "son": 1691.0,
+   "kare": "nazisstrike1943/01668.5.jpg",
+   "parlaklik": 108.3,
+   "hareket": 36.4,
+   "aciklama": "Deutsche Soldaten entfernen Schlagbaum",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1692.0,
+   "son": 1723.5,
+   "kare": "nazisstrike1943/01692.0.jpg",
+   "parlaklik": 131.1,
+   "hareket": 34.0,
+   "aciklama": "Deutsche Kradschützen passieren Dorf",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1724.5,
+   "son": 1750.0,
+   "kare": "nazisstrike1943/01724.5.jpg",
+   "parlaklik": 142.1,
+   "hareket": 32.8,
+   "aciklama": "Bomber im Flug",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1751.0,
+   "son": 1751.5,
+   "kare": "nazisstrike1943/01751.0.jpg",
+   "parlaklik": 84.7,
+   "hareket": 37.5,
+   "aciklama": "Blick aus Bomberkanzel",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1752.5,
+   "son": 1757.5,
+   "kare": "nazisstrike1943/01752.5.jpg",
+   "parlaklik": 159.2,
+   "hareket": 11.8,
+   "aciklama": "Flugzeug im Tiefflug",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1758.5,
+   "son": 1759.0,
+   "kare": "nazisstrike1943/01758.5.jpg",
+   "parlaklik": 79.1,
+   "hareket": 13.5,
+   "aciklama": "Blick aus Bomberkanzel",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1760.0,
+   "son": 1779.0,
+   "kare": "nazisstrike1943/01760.0.jpg",
+   "parlaklik": 140.0,
+   "hareket": 15.5,
+   "aciklama": "Flugzeug durch Kanzel gesehen",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1780.0,
+   "son": 1781.5,
+   "kare": "nazisstrike1943/01780.0.jpg",
+   "parlaklik": 76.3,
+   "hareket": 12.8,
+   "aciklama": "Blick aus Bomberkanzel",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1782.5,
+   "son": 1799.5,
+   "kare": "nazisstrike1943/01782.5.jpg",
+   "parlaklik": 126.8,
+   "hareket": 14.3,
+   "aciklama": "Luftaufnahme Horizont",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1800.5,
+   "son": 1817.5,
+   "kare": "nazisstrike1943/01800.5.jpg",
+   "parlaklik": 101.3,
+   "hareket": 33.2,
+   "aciklama": "Luftbild Bombeneinschläge auf Stadt",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1818.5,
+   "son": 1823.5,
+   "kare": "nazisstrike1943/01818.5.jpg",
+   "parlaklik": 80.7,
+   "hareket": 15.9,
+   "aciklama": "Luftbild Bombeneinschlag",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1824.5,
+   "son": 1841.5,
+   "kare": "nazisstrike1943/01824.5.jpg",
+   "parlaklik": 136.7,
+   "hareket": 23.4,
+   "aciklama": "Soldaten rücken über Feld vor",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1843.0,
+   "son": 1847.5,
+   "kare": "nazisstrike1943/01843.0.jpg",
+   "parlaklik": 117.5,
+   "hareket": 25.2,
+   "aciklama": "Luftbild Bahnhof mit Einschlag",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1848.5,
+   "son": 1848.5,
+   "kare": "nazisstrike1943/01848.5.jpg",
+   "parlaklik": 65.9,
+   "hareket": 15.4,
+   "aciklama": "Soldat im Gebüsch",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1849.5,
+   "son": 1850.0,
+   "kare": "nazisstrike1943/01849.5.jpg",
+   "parlaklik": 157.1,
+   "hareket": 11.8,
+   "aciklama": "Flugzeug stürzt ab",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1851.0,
+   "son": 1862.5,
+   "kare": "nazisstrike1943/01851.0.jpg",
+   "parlaklik": 99.7,
+   "hareket": 37.5,
+   "aciklama": "Luftbild Gelände",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1863.5,
+   "son": 1888.0,
+   "kare": "nazisstrike1943/01863.5.jpg",
+   "parlaklik": 118.6,
+   "hareket": 23.7,
+   "aciklama": "Truppen überqueren zerstörte Brücke",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1889.0,
+   "son": 1901.0,
+   "kare": "nazisstrike1943/01889.0.jpg",
+   "parlaklik": 105.9,
+   "hareket": 4.1,
+   "aciklama": "Trickkarte Polen Armeen",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1902.0,
+   "son": 1923.0,
+   "kare": "nazisstrike1943/01902.0.jpg",
+   "parlaklik": 144.1,
+   "hareket": 8.6,
+   "aciklama": "Trickkarte Panzervorstoß",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1925.0,
+   "son": 1936.5,
+   "kare": "nazisstrike1943/01925.0.jpg",
+   "parlaklik": 147.0,
+   "hareket": 8.1,
+   "aciklama": "Trickkarte Zangenbewegung",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1937.5,
+   "son": 1941.0,
+   "kare": "nazisstrike1943/01937.5.jpg",
+   "parlaklik": 139.8,
+   "hareket": 3.5,
+   "aciklama": "Trickkarte Warschau",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1942.0,
+   "son": 1978.0,
+   "kare": "nazisstrike1943/01942.0.jpg",
+   "parlaklik": 112.9,
+   "hareket": 11.0,
+   "aciklama": "Trickkarte Flugplatz",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1979.0,
+   "son": 1984.0,
+   "kare": "nazisstrike1943/01979.0.jpg",
+   "parlaklik": 127.7,
+   "hareket": 6.8,
+   "aciklama": "Luftaufnahme Landschaft mit Rauch",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "luftaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 1985.0,
+   "son": 2033.0,
+   "kare": "nazisstrike1943/01985.0.jpg",
+   "parlaklik": 106.2,
+   "hareket": 22.2,
+   "aciklama": "Zaun, Kampfgebiet",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "supheli",
+   "propaganda_neden": "Polonya savaşı; Alman haber filmi ya da bağımsız kaynak olabilir"
+  },
+  {
+   "bas": 2034.0,
+   "son": 2051.5,
+   "kare": "nazisstrike1943/02034.0.jpg",
+   "parlaklik": 143.2,
+   "hareket": 27.8,
+   "aciklama": "Geschütz und Gefallene",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 2053.5,
+   "son": 2068.5,
+   "kare": "nazisstrike1943/02053.5.jpg",
+   "parlaklik": 128.6,
+   "hareket": 21.8,
+   "aciklama": "Rauchwolken über Stadt",
+   "etiketler": [
+    "krieg",
+    "ruinen"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "supheli",
+   "propaganda_neden": "Polonya savaşı; Alman haber filmi ya da bağımsız kaynak olabilir"
+  },
+  {
+   "bas": 2069.5,
+   "son": 2072.5,
+   "kare": "nazisstrike1943/02069.5.jpg",
+   "parlaklik": 88.6,
+   "hareket": 7.3,
+   "aciklama": "Dunkle Szene, Kampfgebiet",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "supheli",
+   "propaganda_neden": "Polonya savaşı; Alman haber filmi ya da bağımsız kaynak olabilir"
+  },
+  {
+   "bas": 2074.0,
+   "son": 2105.0,
+   "kare": "nazisstrike1943/02074.0.jpg",
+   "parlaklik": 115.8,
+   "hareket": 26.3,
+   "aciklama": "Warschauer Straße im Rauch",
+   "etiketler": [
+    "krieg",
+    "ruinen"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "supheli",
+   "propaganda_neden": "Polonya savaşı; Alman haber filmi ya da bağımsız kaynak olabilir"
+  },
+  {
+   "bas": 2106.0,
+   "son": 2110.0,
+   "kare": "nazisstrike1943/02106.0.jpg",
+   "parlaklik": 108.4,
+   "hareket": 3.9,
+   "aciklama": "Trickkarte Gdingen Danzig",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2111.5,
+   "son": 2115.5,
+   "kare": "nazisstrike1943/02111.5.jpg",
+   "parlaklik": 138.7,
+   "hareket": 4.2,
+   "aciklama": "Trickkarte Hela",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2116.5,
+   "son": 2128.5,
+   "kare": "nazisstrike1943/02116.5.jpg",
+   "parlaklik": 160.9,
+   "hareket": 11.4,
+   "aciklama": "Laternenmast, Rauch, Trümmer",
+   "etiketler": [
+    "krieg",
+    "ruinen"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "supheli",
+   "propaganda_neden": "Polonya savaşı; Alman haber filmi ya da bağımsız kaynak olabilir"
+  },
+  {
+   "bas": 2129.5,
+   "son": 2194.0,
+   "kare": "nazisstrike1943/02129.5.jpg",
+   "parlaklik": 97.8,
+   "hareket": 26.2,
+   "aciklama": "Deutsche Offiziere mit Gefangenen",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "supheli",
+   "propaganda_neden": "Polonya savaşı; Alman haber filmi ya da bağımsız kaynak olabilir"
+  },
+  {
+   "bas": 2195.0,
+   "son": 2196.5,
+   "kare": "nazisstrike1943/02195.0.jpg",
+   "parlaklik": 133.1,
+   "hareket": 5.9,
+   "aciklama": "Polnischer alter Mann, Nahaufnahme",
+   "etiketler": [
+    "nahaufnahme",
+    "ausland",
+    "krieg"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Warschau 1939",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2197.5,
+   "son": 2200.5,
+   "kare": "nazisstrike1943/02197.5.jpg",
+   "parlaklik": 127.6,
+   "hareket": 7.6,
+   "aciklama": "Zivilisten in Trümmerlandschaft",
+   "etiketler": [
+    "ruinen",
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Warschau 1939",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2201.5,
+   "son": 2213.5,
+   "kare": "nazisstrike1943/02201.5.jpg",
+   "parlaklik": 117.4,
+   "hareket": 20.4,
+   "aciklama": "Weinende Frau in Trümmern",
+   "etiketler": [
+    "frauen",
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Warschau 1939, vermutlich Julien Bryan",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2214.5,
+   "son": 2216.0,
+   "kare": "nazisstrike1943/02214.5.jpg",
+   "parlaklik": 74.0,
+   "hareket": 16.2,
+   "aciklama": "Hitler im Führerzug",
+   "etiketler": [
+    "krieg",
+    "militaer",
+    "hitler"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 2217.0,
+   "son": 2226.0,
+   "kare": "nazisstrike1943/02217.0.jpg",
+   "parlaklik": 104.4,
+   "hareket": 12.2,
+   "aciklama": "Zitattafel Hitler 1935",
+   "etiketler": [
+    "zwischentitel",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2227.0,
+   "son": 2264.0,
+   "kare": "nazisstrike1943/02227.0.jpg",
+   "parlaklik": 60.2,
+   "hareket": 30.8,
+   "aciklama": "Halbkettenfahrzeug mit Soldaten",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Krieg 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Alman savaş haber filmi (Deutsche Wochenschau / 'Feldzug in Polen' / 'Feuertaufe', 1939-40)"
+  },
+  {
+   "bas": 2265.0,
+   "son": 2268.5,
+   "kare": "nazisstrike1943/02265.0.jpg",
+   "parlaklik": 106.2,
+   "hareket": 4.0,
+   "aciklama": "Trickkarte Polen Teilung",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2269.5,
+   "son": 2280.5,
+   "kare": "nazisstrike1943/02269.5.jpg",
+   "parlaklik": 122.1,
+   "hareket": 5.4,
+   "aciklama": "Trickkarte Großdeutschland",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "Animation",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2281.5,
+   "son": 2290.5,
+   "kare": "nazisstrike1943/02281.5.jpg",
+   "parlaklik": 146.3,
+   "hareket": 24.7,
+   "aciklama": "Kasernentor, US-Militärlager",
+   "etiketler": [
+    "ausland",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2291.5,
+   "son": 2294.0,
+   "kare": "nazisstrike1943/02291.5.jpg",
+   "parlaklik": 177.3,
+   "hareket": 4.0,
+   "aciklama": "Flugzeugformation am Himmel",
+   "etiketler": [
+    "ausland",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2295.0,
+   "son": 2296.0,
+   "kare": "nazisstrike1943/02295.0.jpg",
+   "parlaklik": 145.6,
+   "hareket": 4.5,
+   "aciklama": "Kriegsschiff",
+   "etiketler": [
+    "ausland",
+    "schiff"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2297.0,
+   "son": 2317.0,
+   "kare": "nazisstrike1943/02297.0.jpg",
+   "parlaklik": 149.9,
+   "hareket": 24.0,
+   "aciklama": "Kriegsschiff im Dunst",
+   "etiketler": [
+    "ausland",
+    "schiff"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2318.0,
+   "son": 2329.0,
+   "kare": "nazisstrike1943/02318.0.jpg",
+   "parlaklik": 142.2,
+   "hareket": 34.7,
+   "aciklama": "Rekruten an Wegweisern, US-Lager",
+   "etiketler": [
+    "ausland",
+    "militaer",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "USA",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2330.0,
+   "son": 2357.5,
+   "kare": "nazisstrike1943/02330.0.jpg",
+   "parlaklik": 130.6,
+   "hareket": 20.8,
+   "aciklama": "Marschierende Kolonne in Dorfstraße",
+   "etiketler": [
+    "marsch",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Ausland",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2358.5,
+   "son": 2437.0,
+   "kare": "nazisstrike1943/02358.5.jpg",
+   "parlaklik": 111.8,
+   "hareket": 22.8,
+   "aciklama": "Weinendes polnisches Mädchen",
+   "etiketler": [
+    "kinder",
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Warschau 1939, vermutlich Julien Bryan",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  }
+ ],
+ "yapimci": "U.S. War Department / Office of War Information (Frank Capra)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "Frank Capra",
+   1991
+  ],
+  [
+   "yonetmen",
+   "Anatole Litvak",
+   1974
+  ],
+  [
+   "senarist",
+   "Julius J. Epstein",
+   2000
+  ],
+  [
+   "senarist",
+   "Philip G. Epstein",
+   1952
+  ],
+  [
+   "besteci",
+   "Dimitri Tiomkin",
+   1979
+  ],
+  [
+   "besteci",
+   "Roy Webb",
+   1982
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (federal eser). Almanya: belirsiz; korunursa 31.12.2070 (J. Epstein)",
+ "telif_notu": "Propaganda kaynaklı planlar dışarıda."
+}

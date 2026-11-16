@@ -1,0 +1,507 @@
+{
+ "kimlik": "1956-11-12_Near_East_Crisis",
+ "yil": 1956,
+ "baslik": "Universal Newsreel: Near East Crisis — Invasions Complete (12.11.1956)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1956-11-12_Near_East_Crisis/1956-11-12_Near_East_Crisis_512kb.mp4",
+ "dosya": "https://archive.org/download/1956-11-12_Near_East_Crisis/1956-11-12_Near_East_Crisis.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 248.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 3.5,
+   "kare": "un561112/00000.5.jpg",
+   "parlaklik": 49.2,
+   "hareket": 5.1,
+   "aciklama": "Title card 'Near East Crisis - Invasions Complete, UN Will Take Over'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 4.5,
+   "son": 14.5,
+   "kare": "un561112/00004.5.jpg",
+   "parlaklik": 98.4,
+   "hareket": 18.0,
+   "aciklama": "Black smoke rising over Port Said after Anglo-French assault (burning oil tanks)",
+   "etiketler": [
+    "port said",
+    "smoke",
+    "bombing",
+    "oil tanks",
+    "egypt",
+    "1956"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 15.5,
+   "son": 21.5,
+   "kare": "un561112/00015.5.jpg",
+   "parlaklik": 123.4,
+   "hareket": 21.5,
+   "aciklama": "Sunken ship in Port Said harbour seen from window (blockship)",
+   "etiketler": [
+    "port said",
+    "blockship",
+    "sunken ship",
+    "harbour",
+    "suez canal"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 22.5,
+   "son": 35.5,
+   "kare": "un561112/00022.5.jpg",
+   "parlaklik": 119.5,
+   "hareket": 23.1,
+   "aciklama": "Sunken ship, 'Port Said Aerodrome' sign, bullet-holed wall",
+   "etiketler": [
+    "port said",
+    "airfield",
+    "gamil",
+    "damage",
+    "sign"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 36.5,
+   "son": 38.5,
+   "kare": "un561112/00036.5.jpg",
+   "parlaklik": 114.9,
+   "hareket": 14.5,
+   "aciklama": "Bullet-pocked window, Port Said",
+   "etiketler": [
+    "port said",
+    "damage",
+    "bullet holes",
+    "building"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 39.5,
+   "son": 46.5,
+   "kare": "un561112/00039.5.jpg",
+   "parlaklik": 83.2,
+   "hareket": 18.5,
+   "aciklama": "Damaged building and rubble in Port Said street",
+   "etiketler": [
+    "port said",
+    "damage",
+    "rubble",
+    "street",
+    "bombing"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 47.5,
+   "son": 50.5,
+   "kare": "un561112/00047.5.jpg",
+   "parlaklik": 115.1,
+   "hareket": 12.0,
+   "aciklama": "Troops and vehicles on Port Said seafront",
+   "etiketler": [
+    "port said",
+    "troops",
+    "seafront",
+    "occupation"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 51.5,
+   "son": 54.0,
+   "kare": "un561112/00051.5.jpg",
+   "parlaklik": 93.7,
+   "hareket": 15.6,
+   "aciklama": "Soldiers carrying equipment in Port Said",
+   "etiketler": [
+    "port said",
+    "soldiers",
+    "british army"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 55.0,
+   "son": 124.5,
+   "kare": "un561112/00055.0.jpg",
+   "parlaklik": 59.1,
+   "hareket": 17.2,
+   "aciklama": "British troops posing in Port Said, sandbagged streets and rubble; 'World Protest' title; night protest in Germany over Hungary (banner 'Ungarns Freiheit ist ermordet worden'); 'News in Brief' title",
+   "etiketler": [
+    "port said",
+    "british troops",
+    "rubble",
+    "hungary",
+    "protest",
+    "germany"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "clean 55.0-78.5 (Port Said) and 84.0-121.5 (German protest); titles 79.0-83.5, 122.0-124.5"
+  },
+  {
+   "bas": 125.5,
+   "son": 126.5,
+   "kare": "un561112/00125.5.jpg",
+   "parlaklik": 26.5,
+   "hareket": 3.0,
+   "aciklama": "Location card 'New Jersey'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 128.0,
+   "son": 136.0,
+   "kare": "un561112/00128.0.jpg",
+   "parlaklik": 88.2,
+   "hareket": 23.9,
+   "aciklama": "New Jersey local disaster: collapsed tower and wrecked buildings",
+   "etiketler": [
+    "new jersey",
+    "disaster",
+    "ruins"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 137.0,
+   "son": 139.0,
+   "kare": "un561112/00137.0.jpg",
+   "parlaklik": 30.4,
+   "hareket": 3.6,
+   "aciklama": "New Jersey local disaster: collapsed tower and wrecked buildings",
+   "etiketler": [
+    "new jersey",
+    "disaster",
+    "ruins"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 140.0,
+   "son": 144.0,
+   "kare": "un561112/00140.0.jpg",
+   "parlaklik": 108.2,
+   "hareket": 7.9,
+   "aciklama": "New Jersey local disaster: collapsed tower and wrecked buildings",
+   "etiketler": [
+    "new jersey",
+    "disaster",
+    "ruins"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 145.0,
+   "son": 147.0,
+   "kare": "un561112/00145.0.jpg",
+   "parlaklik": 59.2,
+   "hareket": 5.3,
+   "aciklama": "New Jersey local disaster: collapsed tower and wrecked buildings",
+   "etiketler": [
+    "new jersey",
+    "disaster",
+    "ruins"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 148.5,
+   "son": 150.0,
+   "kare": "un561112/00148.5.jpg",
+   "parlaklik": 30.7,
+   "hareket": 2.6,
+   "aciklama": "New Jersey local disaster: collapsed tower and wrecked buildings",
+   "etiketler": [
+    "new jersey",
+    "disaster",
+    "ruins"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 151.0,
+   "son": 168.5,
+   "kare": "un561112/00151.0.jpg",
+   "parlaklik": 43.6,
+   "hareket": 15.4,
+   "aciklama": "New Jersey local disaster: collapsed tower and wrecked buildings",
+   "etiketler": [
+    "new jersey",
+    "disaster",
+    "ruins"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 169.5,
+   "son": 181.0,
+   "kare": "un561112/00169.5.jpg",
+   "parlaklik": 185.8,
+   "hareket": 25.5,
+   "aciklama": "New Jersey local disaster: collapsed tower and wrecked buildings",
+   "etiketler": [
+    "new jersey",
+    "disaster",
+    "ruins"
+   ],
+   "haric": true,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 182.0,
+   "son": 183.0,
+   "kare": "un561112/00182.0.jpg",
+   "parlaklik": 28.6,
+   "hareket": 4.5,
+   "aciklama": "Location card 'Washington, D.C.'",
+   "etiketler": [
+    "title card",
+    "newsreel"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 184.0,
+   "son": 186.5,
+   "kare": "un561112/00184.0.jpg",
+   "parlaklik": 79.6,
+   "hareket": 11.0,
+   "aciklama": "Veterans Day ceremony, Arlington Memorial Amphitheater",
+   "etiketler": [
+    "veterans day",
+    "arlington",
+    "ceremony",
+    "washington"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 187.5,
+   "son": 192.5,
+   "kare": "un561112/00187.5.jpg",
+   "parlaklik": 38.6,
+   "hareket": 9.6,
+   "aciklama": "Speaker at lectern, Veterans Day ceremony",
+   "etiketler": [
+    "veterans day",
+    "speech",
+    "ceremony",
+    "washington"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 193.5,
+   "son": 195.5,
+   "kare": "un561112/00193.5.jpg",
+   "parlaklik": 66.1,
+   "hareket": 10.8,
+   "aciklama": "Crowd at Arlington Memorial Amphitheater",
+   "etiketler": [
+    "arlington",
+    "crowd",
+    "ceremony"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 196.5,
+   "son": 206.0,
+   "kare": "un561112/00196.5.jpg",
+   "parlaklik": 42.6,
+   "hareket": 14.0,
+   "aciklama": "Colour guard; wreath laid at Tomb of the Unknowns",
+   "etiketler": [
+    "arlington",
+    "colour guard",
+    "wreath",
+    "veterans day"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 207.0,
+   "son": 211.0,
+   "kare": "un561112/00207.0.jpg",
+   "parlaklik": 45.3,
+   "hareket": 9.9,
+   "aciklama": "Wreath close-up, Tomb of the Unknowns",
+   "etiketler": [
+    "arlington",
+    "wreath",
+    "memorial"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 212.0,
+   "son": 214.5,
+   "kare": "un561112/00212.0.jpg",
+   "parlaklik": 57.3,
+   "hareket": 9.4,
+   "aciklama": "Honour guard at Tomb of the Unknowns",
+   "etiketler": [
+    "arlington",
+    "honour guard",
+    "memorial"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  },
+  {
+   "bas": 215.5,
+   "son": 244.5,
+   "kare": "un561112/00215.5.jpg",
+   "parlaklik": 63.3,
+   "hareket": 20.8,
+   "aciklama": "'San Francisco' card, then US Navy aircraft carrier arriving, planes on deck, sailors",
+   "etiketler": [
+    "us navy",
+    "aircraft carrier",
+    "sailors",
+    "homecoming"
+   ],
+   "haric": true,
+   "logo": true,
+   "renkli": false,
+   "donem": "1956",
+   "not": "card 215.5-217.5; clean 217.5-244.5"
+  },
+  {
+   "bas": 245.5,
+   "son": 247.5,
+   "kare": "un561112/00245.5.jpg",
+   "parlaklik": 71.3,
+   "hareket": 11.6,
+   "aciklama": "Families waving from pier as ship arrives",
+   "etiketler": [
+    "navy",
+    "families",
+    "pier",
+    "homecoming"
+   ],
+   "haric": false,
+   "logo": false,
+   "renkli": false,
+   "donem": "1956"
+  }
+ ],
+ "haric_aralik": [
+  [
+   0.5,
+   3.5
+  ],
+  [
+   78.8,
+   83.8
+  ],
+  [
+   121.8,
+   124.5
+  ],
+  [
+   125.5,
+   126.5
+  ],
+  [
+   182.0,
+   183.0
+  ],
+  [
+   215.5,
+   217.4
+  ]
+ ]
+}

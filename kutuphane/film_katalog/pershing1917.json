@@ -1,0 +1,91 @@
+{
+ "kimlik": "111-h-1320a",
+ "yil": 1917,
+ "baslik": "General Pershing and Party Go to France, June 1917 (U.S. Army Signal Corps)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-h-1320a/111-h-1320a.mp4",
+ "dosya": "https://archive.org/download/111-h-1320a/111-h-1320a.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 347.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "pershing1917/00000.5.jpg",
+   "parlaklik": 60.0,
+   "hareket": 13.9
+  },
+  {
+   "bas": 3.0,
+   "son": 5.5,
+   "kare": "pershing1917/00003.0.jpg",
+   "parlaklik": 8.2,
+   "hareket": 4.5
+  },
+  {
+   "bas": 6.5,
+   "son": 14.0,
+   "kare": "pershing1917/00006.5.jpg",
+   "parlaklik": 54.3,
+   "hareket": 5.8
+  },
+  {
+   "bas": 15.0,
+   "son": 45.0,
+   "kare": "pershing1917/00015.0.jpg",
+   "parlaklik": 53.9,
+   "hareket": 7.7
+  },
+  {
+   "bas": 46.0,
+   "son": 130.0,
+   "kare": "pershing1917/00046.0.jpg",
+   "parlaklik": 47.4,
+   "hareket": 14.1
+  },
+  {
+   "bas": 131.0,
+   "son": 138.0,
+   "kare": "pershing1917/00131.0.jpg",
+   "parlaklik": 65.9,
+   "hareket": 12.8
+  },
+  {
+   "bas": 139.0,
+   "son": 174.0,
+   "kare": "pershing1917/00139.0.jpg",
+   "parlaklik": 32.3,
+   "hareket": 13.0
+  },
+  {
+   "bas": 175.0,
+   "son": 185.5,
+   "kare": "pershing1917/00175.0.jpg",
+   "parlaklik": 59.3,
+   "hareket": 16.4
+  },
+  {
+   "bas": 186.5,
+   "son": 187.5,
+   "kare": "pershing1917/00186.5.jpg",
+   "parlaklik": 39.3,
+   "hareket": 13.8
+  },
+  {
+   "bas": 188.5,
+   "son": 346.5,
+   "kare": "pershing1917/00188.5.jpg",
+   "parlaklik": 35.9,
+   "hareket": 20.2
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "kimlik": "1942-07-13_Allied_Convoy_Battles_Axis",
+ "yil": 1942,
+ "baslik": "Universal Newsreel: Allied Convoy Battles Axis (13.7.1942)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1942-07-13_Allied_Convoy_Battles_Axis/1942-07-13_Allied_Convoy_Battles_Axis_512kb.mp4",
+ "dosya": "https://archive.org/download/1942-07-13_Allied_Convoy_Battles_Axis/1942-07-13_Allied_Convoy_Battles_Axis.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 208.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "un420713/00000.5.jpg",
+   "parlaklik": 50.4,
+   "hareket": 4.1
+  },
+  {
+   "bas": 3.0,
+   "son": 7.0,
+   "kare": "un420713/00003.0.jpg",
+   "parlaklik": 91.8,
+   "hareket": 6.8
+  },
+  {
+   "bas": 8.5,
+   "son": 10.0,
+   "kare": "un420713/00008.5.jpg",
+   "parlaklik": 94.0,
+   "hareket": 6.0
+  },
+  {
+   "bas": 11.0,
+   "son": 13.5,
+   "kare": "un420713/00011.0.jpg",
+   "parlaklik": 95.0,
+   "hareket": 12.2
+  },
+  {
+   "bas": 14.5,
+   "son": 15.5,
+   "kare": "un420713/00014.5.jpg",
+   "parlaklik": 103.8,
+   "hareket": 15.0
+  },
+  {
+   "bas": 16.5,
+   "son": 47.5,
+   "kare": "un420713/00016.5.jpg",
+   "parlaklik": 86.1,
+   "hareket": 15.8
+  },
+  {
+   "bas": 48.5,
+   "son": 52.5,
+   "kare": "un420713/00048.5.jpg",
+   "parlaklik": 102.7,
+   "hareket": 42.5
+  },
+  {
+   "bas": 53.5,
+   "son": 57.0,
+   "kare": "un420713/00053.5.jpg",
+   "parlaklik": 97.3,
+   "hareket": 19.6
+  },
+  {
+   "bas": 58.0,
+   "son": 75.0,
+   "kare": "un420713/00058.0.jpg",
+   "parlaklik": 86.0,
+   "hareket": 21.3
+  },
+  {
+   "bas": 76.0,
+   "son": 82.5,
+   "kare": "un420713/00076.0.jpg",
+   "parlaklik": 108.0,
+   "hareket": 16.3
+  },
+  {
+   "bas": 83.5,
+   "son": 85.5,
+   "kare": "un420713/00083.5.jpg",
+   "parlaklik": 85.4,
+   "hareket": 13.1
+  },
+  {
+   "bas": 87.0,
+   "son": 98.0,
+   "kare": "un420713/00087.0.jpg",
+   "parlaklik": 118.6,
+   "hareket": 17.4
+  },
+  {
+   "bas": 99.5,
+   "son": 108.0,
+   "kare": "un420713/00099.5.jpg",
+   "parlaklik": 99.8,
+   "hareket": 20.4
+  },
+  {
+   "bas": 109.0,
+   "son": 113.0,
+   "kare": "un420713/00109.0.jpg",
+   "parlaklik": 82.9,
+   "hareket": 10.1
+  },
+  {
+   "bas": 114.5,
+   "son": 126.5,
+   "kare": "un420713/00114.5.jpg",
+   "parlaklik": 79.5,
+   "hareket": 19.3
+  },
+  {
+   "bas": 127.5,
+   "son": 140.5,
+   "kare": "un420713/00127.5.jpg",
+   "parlaklik": 105.9,
+   "hareket": 13.9
+  },
+  {
+   "bas": 141.5,
+   "son": 142.0,
+   "kare": "un420713/00141.5.jpg",
+   "parlaklik": 39.5,
+   "hareket": 4.1
+  },
+  {
+   "bas": 143.0,
+   "son": 144.5,
+   "kare": "un420713/00143.0.jpg",
+   "parlaklik": 87.2,
+   "hareket": 13.1
+  },
+  {
+   "bas": 145.5,
+   "son": 155.0,
+   "kare": "un420713/00145.5.jpg",
+   "parlaklik": 87.3,
+   "hareket": 18.6
+  },
+  {
+   "bas": 156.0,
+   "son": 208.0,
+   "kare": "un420713/00156.0.jpg",
+   "parlaklik": 112.2,
+   "hareket": 27.2
+  }
+ ]
+}

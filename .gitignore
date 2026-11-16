@@ -1,0 +1,26 @@
+# Ortam ve önbellek
+.venv/
+__pycache__/
+*.pyc
+*.part
+*.log
+hat/panel/gecici/
+
+# Kişisel ayar (Wikimedia iletişim adresi burada) — git'e girmez
+ayarlar_kullanici.json
+
+# Büyük ya da yeniden indirilebilir dosyalar
+araclar/
+kutuphane/haritalar/
+kutuphane/gorseller/
+kutuphane/klipler/
+kutuphane/index.json
+kutuphane/muzik/*.mp3
+kutuphane/film_katalog/*/
+
+# Projeler: yalnız metin dosyaları izlenir (ses, kare, render dışarıda)
+projeler/*/*
+!projeler/*/senaryo.json
+!projeler/*/proje.json
+!projeler/*/iddialar.json
+!projeler/*/kaynaklar.md

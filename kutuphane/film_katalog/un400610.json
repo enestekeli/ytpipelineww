@@ -1,0 +1,35 @@
+{
+ "kimlik": "1940-06-10_US_To_Aid_Allies_Says_FDR",
+ "yil": 1940,
+ "baslik": "Universal Newsreel: U.S. To Aid Allies Says FDR (10.6.1940)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1940-06-10_US_To_Aid_Allies_Says_FDR/1940-06-10_US_To_Aid_Allies_Says_FDR_512kb.mp4",
+ "dosya": "https://archive.org/download/1940-06-10_US_To_Aid_Allies_Says_FDR/1940-06-10_US_To_Aid_Allies_Says_FDR.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 83.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 1.5,
+   "kare": "un400610/00000.5.jpg",
+   "parlaklik": 58.8,
+   "hareket": 3.7
+  },
+  {
+   "bas": 2.5,
+   "son": 82.5,
+   "kare": "un400610/00002.5.jpg",
+   "parlaklik": 41.5,
+   "hareket": 1.8
+  }
+ ]
+}

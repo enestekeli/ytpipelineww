@@ -1,0 +1,1344 @@
+{
+ "kimlik": "gov.archives.arc.36070",
+ "yil": 1943,
+ "lisans": "Public domain (U.S. Army; NARA 111-OF-4)",
+ "baslik": "Why We Fight: The Battle of Britain (Frank Capra, U.S. Army, 1943)",
+ "katalog_url": "https://archive.org/download/gov.archives.arc.36070/gov.archives.arc.36070_512kb.mp4",
+ "dosya": "https://archive.org/download/gov.archives.arc.36070/gov.archives.arc.36070.mpeg",
+ "yapimci": "U.S. War Department / Army Signal Corps (Frank Capra birimi)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "Frank Capra",
+   1991
+  ],
+  [
+   "yonetmen",
+   "Anatole Litvak",
+   1974
+  ],
+  [
+   "senarist",
+   "Anthony Veiller",
+   1965
+  ],
+  [
+   "besteci",
+   "Dimitri Tiomkin",
+   1979
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (federal eser). Almanya: belirsiz; korunursa 31.12.2061 (Capra)",
+ "telif_notu": "RAF, Blitz, Londra 1940; Alman kaynaklı (Luftwaffe haber filmi) planlar etiketlemede dışarıda (2026-10-31).",
+ "sure": 1970.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 17.5,
+   "kare": "battlebritain1943/00000.5.jpg",
+   "parlaklik": 1.0,
+   "hareket": 7.1
+  },
+  {
+   "bas": 18.5,
+   "son": 21.0,
+   "kare": "battlebritain1943/00018.5.jpg",
+   "parlaklik": 19.1,
+   "hareket": 9.6
+  },
+  {
+   "bas": 22.5,
+   "son": 25.5,
+   "kare": "battlebritain1943/00022.5.jpg",
+   "parlaklik": 138.9,
+   "hareket": 6.0
+  },
+  {
+   "bas": 26.5,
+   "son": 26.5,
+   "kare": "battlebritain1943/00026.5.jpg",
+   "parlaklik": 110.8,
+   "hareket": 7.7
+  },
+  {
+   "bas": 27.5,
+   "son": 53.5,
+   "kare": "battlebritain1943/00027.5.jpg",
+   "parlaklik": 90.4,
+   "hareket": 5.2
+  },
+  {
+   "bas": 54.5,
+   "son": 64.5,
+   "kare": "battlebritain1943/00054.5.jpg",
+   "parlaklik": 87.2,
+   "hareket": 6.8
+  },
+  {
+   "bas": 66.0,
+   "son": 102.0,
+   "kare": "battlebritain1943/00066.0.jpg",
+   "parlaklik": 139.6,
+   "hareket": 28.9
+  },
+  {
+   "bas": 103.0,
+   "son": 108.0,
+   "kare": "battlebritain1943/00103.0.jpg",
+   "parlaklik": 77.6,
+   "hareket": 16.6
+  },
+  {
+   "bas": 109.0,
+   "son": 110.0,
+   "kare": "battlebritain1943/00109.0.jpg",
+   "parlaklik": 132.0,
+   "hareket": 6.4
+  },
+  {
+   "bas": 111.0,
+   "son": 129.5,
+   "kare": "battlebritain1943/00111.0.jpg",
+   "parlaklik": 113.0,
+   "hareket": 27.7
+  },
+  {
+   "bas": 130.5,
+   "son": 132.5,
+   "kare": "battlebritain1943/00130.5.jpg",
+   "parlaklik": 200.0,
+   "hareket": 4.6
+  },
+  {
+   "bas": 133.5,
+   "son": 150.0,
+   "kare": "battlebritain1943/00133.5.jpg",
+   "parlaklik": 91.1,
+   "hareket": 27.6
+  },
+  {
+   "bas": 151.0,
+   "son": 183.5,
+   "kare": "battlebritain1943/00151.0.jpg",
+   "parlaklik": 81.2,
+   "hareket": 17.7
+  },
+  {
+   "bas": 184.5,
+   "son": 230.5,
+   "kare": "battlebritain1943/00184.5.jpg",
+   "parlaklik": 72.1,
+   "hareket": 19.4
+  },
+  {
+   "bas": 231.5,
+   "son": 237.5,
+   "kare": "battlebritain1943/00231.5.jpg",
+   "parlaklik": 105.8,
+   "hareket": 7.3
+  },
+  {
+   "bas": 238.5,
+   "son": 268.0,
+   "kare": "battlebritain1943/00238.5.jpg",
+   "parlaklik": 157.2,
+   "hareket": 22.3
+  },
+  {
+   "bas": 269.0,
+   "son": 270.5,
+   "kare": "battlebritain1943/00269.0.jpg",
+   "parlaklik": 113.0,
+   "hareket": 6.8
+  },
+  {
+   "bas": 271.5,
+   "son": 298.0,
+   "kare": "battlebritain1943/00271.5.jpg",
+   "parlaklik": 105.2,
+   "hareket": 14.6
+  },
+  {
+   "bas": 299.0,
+   "son": 322.0,
+   "kare": "battlebritain1943/00299.0.jpg",
+   "parlaklik": 142.2,
+   "hareket": 15.1
+  },
+  {
+   "bas": 323.0,
+   "son": 324.0,
+   "kare": "battlebritain1943/00323.0.jpg",
+   "parlaklik": 122.2,
+   "hareket": 6.6
+  },
+  {
+   "bas": 325.0,
+   "son": 400.5,
+   "kare": "battlebritain1943/00325.0.jpg",
+   "parlaklik": 106.9,
+   "hareket": 28.9
+  },
+  {
+   "bas": 401.5,
+   "son": 425.5,
+   "kare": "battlebritain1943/00401.5.jpg",
+   "parlaklik": 91.6,
+   "hareket": 31.0
+  },
+  {
+   "bas": 426.5,
+   "son": 427.0,
+   "kare": "battlebritain1943/00426.5.jpg",
+   "parlaklik": 125.5,
+   "hareket": 9.6
+  },
+  {
+   "bas": 428.0,
+   "son": 439.0,
+   "kare": "battlebritain1943/00428.0.jpg",
+   "parlaklik": 128.6,
+   "hareket": 12.0
+  },
+  {
+   "bas": 440.0,
+   "son": 453.5,
+   "kare": "battlebritain1943/00440.0.jpg",
+   "parlaklik": 89.3,
+   "hareket": 20.6
+  },
+  {
+   "bas": 454.5,
+   "son": 456.5,
+   "kare": "battlebritain1943/00454.5.jpg",
+   "parlaklik": 164.2,
+   "hareket": 5.7
+  },
+  {
+   "bas": 457.5,
+   "son": 470.5,
+   "kare": "battlebritain1943/00457.5.jpg",
+   "parlaklik": 62.5,
+   "hareket": 26.3
+  },
+  {
+   "bas": 471.5,
+   "son": 472.5,
+   "kare": "battlebritain1943/00471.5.jpg",
+   "parlaklik": 113.5,
+   "hareket": 10.0
+  },
+  {
+   "bas": 473.5,
+   "son": 494.0,
+   "kare": "battlebritain1943/00473.5.jpg",
+   "parlaklik": 97.6,
+   "hareket": 31.0
+  },
+  {
+   "bas": 495.0,
+   "son": 577.5,
+   "kare": "battlebritain1943/00495.0.jpg",
+   "parlaklik": 152.7,
+   "hareket": 30.0
+  },
+  {
+   "bas": 578.5,
+   "son": 581.0,
+   "kare": "battlebritain1943/00578.5.jpg",
+   "parlaklik": 26.7,
+   "hareket": 2.5
+  },
+  {
+   "bas": 582.0,
+   "son": 630.0,
+   "kare": "battlebritain1943/00582.0.jpg",
+   "parlaklik": 78.5,
+   "hareket": 39.7
+  },
+  {
+   "bas": 631.0,
+   "son": 634.0,
+   "kare": "battlebritain1943/00631.0.jpg",
+   "parlaklik": 112.8,
+   "hareket": 6.0
+  },
+  {
+   "bas": 635.0,
+   "son": 645.0,
+   "kare": "battlebritain1943/00635.0.jpg",
+   "parlaklik": 102.8,
+   "hareket": 26.1
+  },
+  {
+   "bas": 646.0,
+   "son": 676.0,
+   "kare": "battlebritain1943/00646.0.jpg",
+   "parlaklik": 87.8,
+   "hareket": 23.9
+  },
+  {
+   "bas": 677.0,
+   "son": 677.5,
+   "kare": "battlebritain1943/00677.0.jpg",
+   "parlaklik": 62.6,
+   "hareket": 5.8
+  },
+  {
+   "bas": 678.5,
+   "son": 688.0,
+   "kare": "battlebritain1943/00678.5.jpg",
+   "parlaklik": 114.5,
+   "hareket": 25.3
+  },
+  {
+   "bas": 689.0,
+   "son": 693.0,
+   "kare": "battlebritain1943/00689.0.jpg",
+   "parlaklik": 51.1,
+   "hareket": 14.6
+  },
+  {
+   "bas": 694.0,
+   "son": 696.0,
+   "kare": "battlebritain1943/00694.0.jpg",
+   "parlaklik": 117.7,
+   "hareket": 10.3
+  },
+  {
+   "bas": 697.0,
+   "son": 706.0,
+   "kare": "battlebritain1943/00697.0.jpg",
+   "parlaklik": 57.5,
+   "hareket": 27.7
+  },
+  {
+   "bas": 707.0,
+   "son": 735.0,
+   "kare": "battlebritain1943/00707.0.jpg",
+   "parlaklik": 110.2,
+   "hareket": 32.0
+  },
+  {
+   "bas": 736.0,
+   "son": 737.5,
+   "kare": "battlebritain1943/00736.0.jpg",
+   "parlaklik": 161.6,
+   "hareket": 6.3
+  },
+  {
+   "bas": 738.5,
+   "son": 740.0,
+   "kare": "battlebritain1943/00738.5.jpg",
+   "parlaklik": 158.9,
+   "hareket": 5.5
+  },
+  {
+   "bas": 741.0,
+   "son": 775.5,
+   "kare": "battlebritain1943/00741.0.jpg",
+   "parlaklik": 202.4,
+   "hareket": 30.1
+  },
+  {
+   "bas": 776.5,
+   "son": 781.5,
+   "kare": "battlebritain1943/00776.5.jpg",
+   "parlaklik": 122.1,
+   "hareket": 17.8
+  },
+  {
+   "bas": 782.5,
+   "son": 783.0,
+   "kare": "battlebritain1943/00782.5.jpg",
+   "parlaklik": 108.7,
+   "hareket": 26.0
+  },
+  {
+   "bas": 784.0,
+   "son": 786.5,
+   "kare": "battlebritain1943/00784.0.jpg",
+   "parlaklik": 188.1,
+   "hareket": 21.2
+  },
+  {
+   "bas": 787.5,
+   "son": 797.0,
+   "kare": "battlebritain1943/00787.5.jpg",
+   "parlaklik": 167.2,
+   "hareket": 11.6
+  },
+  {
+   "bas": 798.0,
+   "son": 799.5,
+   "kare": "battlebritain1943/00798.0.jpg",
+   "parlaklik": 227.9,
+   "hareket": 21.2
+  },
+  {
+   "bas": 800.5,
+   "son": 806.5,
+   "kare": "battlebritain1943/00800.5.jpg",
+   "parlaklik": 114.8,
+   "hareket": 8.2
+  },
+  {
+   "bas": 807.5,
+   "son": 811.0,
+   "kare": "battlebritain1943/00807.5.jpg",
+   "parlaklik": 132.8,
+   "hareket": 31.1
+  },
+  {
+   "bas": 812.0,
+   "son": 815.5,
+   "kare": "battlebritain1943/00812.0.jpg",
+   "parlaklik": 133.7,
+   "hareket": 10.3
+  },
+  {
+   "bas": 816.5,
+   "son": 832.5,
+   "kare": "battlebritain1943/00816.5.jpg",
+   "parlaklik": 114.8,
+   "hareket": 26.2
+  },
+  {
+   "bas": 833.5,
+   "son": 833.5,
+   "kare": "battlebritain1943/00833.5.jpg",
+   "parlaklik": 130.8,
+   "hareket": 13.5
+  },
+  {
+   "bas": 834.5,
+   "son": 834.5,
+   "kare": "battlebritain1943/00834.5.jpg",
+   "parlaklik": 150.8,
+   "hareket": 13.9
+  },
+  {
+   "bas": 835.5,
+   "son": 838.0,
+   "kare": "battlebritain1943/00835.5.jpg",
+   "parlaklik": 119.9,
+   "hareket": 16.9
+  },
+  {
+   "bas": 839.0,
+   "son": 839.5,
+   "kare": "battlebritain1943/00839.0.jpg",
+   "parlaklik": 112.7,
+   "hareket": 11.9
+  },
+  {
+   "bas": 840.5,
+   "son": 843.0,
+   "kare": "battlebritain1943/00840.5.jpg",
+   "parlaklik": 142.9,
+   "hareket": 8.5
+  },
+  {
+   "bas": 844.0,
+   "son": 851.5,
+   "kare": "battlebritain1943/00844.0.jpg",
+   "parlaklik": 139.3,
+   "hareket": 11.9
+  },
+  {
+   "bas": 852.5,
+   "son": 908.5,
+   "kare": "battlebritain1943/00852.5.jpg",
+   "parlaklik": 143.7,
+   "hareket": 21.4
+  },
+  {
+   "bas": 909.5,
+   "son": 924.0,
+   "kare": "battlebritain1943/00909.5.jpg",
+   "parlaklik": 144.9,
+   "hareket": 20.4
+  },
+  {
+   "bas": 925.0,
+   "son": 927.0,
+   "kare": "battlebritain1943/00925.0.jpg",
+   "parlaklik": 89.3,
+   "hareket": 30.8
+  },
+  {
+   "bas": 928.0,
+   "son": 969.0,
+   "kare": "battlebritain1943/00928.0.jpg",
+   "parlaklik": 101.4,
+   "hareket": 17.0
+  },
+  {
+   "bas": 970.0,
+   "son": 970.5,
+   "kare": "battlebritain1943/00970.0.jpg",
+   "parlaklik": 151.4,
+   "hareket": 23.2
+  },
+  {
+   "bas": 971.5,
+   "son": 987.5,
+   "kare": "battlebritain1943/00971.5.jpg",
+   "parlaklik": 145.0,
+   "hareket": 32.4
+  },
+  {
+   "bas": 988.5,
+   "son": 1016.5,
+   "kare": "battlebritain1943/00988.5.jpg",
+   "parlaklik": 114.9,
+   "hareket": 35.4
+  },
+  {
+   "bas": 1017.5,
+   "son": 1018.0,
+   "kare": "battlebritain1943/01017.5.jpg",
+   "parlaklik": 83.3,
+   "hareket": 13.0
+  },
+  {
+   "bas": 1019.0,
+   "son": 1019.5,
+   "kare": "battlebritain1943/01019.0.jpg",
+   "parlaklik": 139.1,
+   "hareket": 5.6
+  },
+  {
+   "bas": 1021.0,
+   "son": 1052.5,
+   "kare": "battlebritain1943/01021.0.jpg",
+   "parlaklik": 144.7,
+   "hareket": 24.5
+  },
+  {
+   "bas": 1053.5,
+   "son": 1054.0,
+   "kare": "battlebritain1943/01053.5.jpg",
+   "parlaklik": 137.2,
+   "hareket": 13.9
+  },
+  {
+   "bas": 1055.0,
+   "son": 1056.0,
+   "kare": "battlebritain1943/01055.0.jpg",
+   "parlaklik": 137.8,
+   "hareket": 18.5
+  },
+  {
+   "bas": 1057.0,
+   "son": 1057.5,
+   "kare": "battlebritain1943/01057.0.jpg",
+   "parlaklik": 159.2,
+   "hareket": 9.8
+  },
+  {
+   "bas": 1058.5,
+   "son": 1075.0,
+   "kare": "battlebritain1943/01058.5.jpg",
+   "parlaklik": 85.8,
+   "hareket": 27.5
+  },
+  {
+   "bas": 1076.0,
+   "son": 1076.5,
+   "kare": "battlebritain1943/01076.0.jpg",
+   "parlaklik": 107.2,
+   "hareket": 19.6
+  },
+  {
+   "bas": 1077.5,
+   "son": 1094.5,
+   "kare": "battlebritain1943/01077.5.jpg",
+   "parlaklik": 125.5,
+   "hareket": 26.9
+  },
+  {
+   "bas": 1095.5,
+   "son": 1100.5,
+   "kare": "battlebritain1943/01095.5.jpg",
+   "parlaklik": 112.4,
+   "hareket": 5.1
+  },
+  {
+   "bas": 1101.5,
+   "son": 1103.5,
+   "kare": "battlebritain1943/01101.5.jpg",
+   "parlaklik": 112.0,
+   "hareket": 4.1
+  },
+  {
+   "bas": 1104.5,
+   "son": 1114.0,
+   "kare": "battlebritain1943/01104.5.jpg",
+   "parlaklik": 125.3,
+   "hareket": 19.0
+  },
+  {
+   "bas": 1115.0,
+   "son": 1118.5,
+   "kare": "battlebritain1943/01115.0.jpg",
+   "parlaklik": 9.9,
+   "hareket": 2.7
+  },
+  {
+   "bas": 1119.5,
+   "son": 1139.5,
+   "kare": "battlebritain1943/01119.5.jpg",
+   "parlaklik": 114.8,
+   "hareket": 29.1
+  },
+  {
+   "bas": 1140.5,
+   "son": 1156.0,
+   "kare": "battlebritain1943/01140.5.jpg",
+   "parlaklik": 111.6,
+   "hareket": 31.0
+  },
+  {
+   "bas": 1157.0,
+   "son": 1165.0,
+   "kare": "battlebritain1943/01157.0.jpg",
+   "parlaklik": 88.9,
+   "hareket": 4.5
+  },
+  {
+   "bas": 1166.0,
+   "son": 1188.5,
+   "kare": "battlebritain1943/01166.0.jpg",
+   "parlaklik": 90.7,
+   "hareket": 27.8
+  },
+  {
+   "bas": 1189.5,
+   "son": 1214.5,
+   "kare": "battlebritain1943/01189.5.jpg",
+   "parlaklik": 86.9,
+   "hareket": 20.8
+  },
+  {
+   "bas": 1215.5,
+   "son": 1248.0,
+   "kare": "battlebritain1943/01215.5.jpg",
+   "parlaklik": 123.8,
+   "hareket": 24.1
+  },
+  {
+   "bas": 1249.0,
+   "son": 1249.5,
+   "kare": "battlebritain1943/01249.0.jpg",
+   "parlaklik": 132.9,
+   "hareket": 3.4
+  },
+  {
+   "bas": 1250.5,
+   "son": 1257.5,
+   "kare": "battlebritain1943/01250.5.jpg",
+   "parlaklik": 89.5,
+   "hareket": 17.4
+  },
+  {
+   "bas": 1258.5,
+   "son": 1259.0,
+   "kare": "battlebritain1943/01258.5.jpg",
+   "parlaklik": 145.4,
+   "hareket": 10.0
+  },
+  {
+   "bas": 1260.0,
+   "son": 1260.5,
+   "kare": "battlebritain1943/01260.0.jpg",
+   "parlaklik": 99.1,
+   "hareket": 7.0
+  },
+  {
+   "bas": 1261.5,
+   "son": 1269.5,
+   "kare": "battlebritain1943/01261.5.jpg",
+   "parlaklik": 97.2,
+   "hareket": 26.9
+  },
+  {
+   "bas": 1270.5,
+   "son": 1280.0,
+   "kare": "battlebritain1943/01270.5.jpg",
+   "parlaklik": 141.0,
+   "hareket": 10.3
+  },
+  {
+   "bas": 1281.0,
+   "son": 1282.0,
+   "kare": "battlebritain1943/01281.0.jpg",
+   "parlaklik": 115.7,
+   "hareket": 4.5
+  },
+  {
+   "bas": 1283.0,
+   "son": 1283.5,
+   "kare": "battlebritain1943/01283.0.jpg",
+   "parlaklik": 125.4,
+   "hareket": 4.7
+  },
+  {
+   "bas": 1284.5,
+   "son": 1301.5,
+   "kare": "battlebritain1943/01284.5.jpg",
+   "parlaklik": 97.7,
+   "hareket": 22.9
+  },
+  {
+   "bas": 1302.5,
+   "son": 1302.5,
+   "kare": "battlebritain1943/01302.5.jpg",
+   "parlaklik": 100.8,
+   "hareket": 2.9
+  },
+  {
+   "bas": 1303.5,
+   "son": 1306.5,
+   "kare": "battlebritain1943/01303.5.jpg",
+   "parlaklik": 142.9,
+   "hareket": 8.5
+  },
+  {
+   "bas": 1307.5,
+   "son": 1310.0,
+   "kare": "battlebritain1943/01307.5.jpg",
+   "parlaklik": 148.7,
+   "hareket": 8.6
+  },
+  {
+   "bas": 1311.0,
+   "son": 1324.5,
+   "kare": "battlebritain1943/01311.0.jpg",
+   "parlaklik": 108.7,
+   "hareket": 28.7
+  },
+  {
+   "bas": 1325.5,
+   "son": 1331.0,
+   "kare": "battlebritain1943/01325.5.jpg",
+   "parlaklik": 99.4,
+   "hareket": 17.8
+  },
+  {
+   "bas": 1332.0,
+   "son": 1332.5,
+   "kare": "battlebritain1943/01332.0.jpg",
+   "parlaklik": 70.6,
+   "hareket": 7.3
+  },
+  {
+   "bas": 1333.5,
+   "son": 1335.5,
+   "kare": "battlebritain1943/01333.5.jpg",
+   "parlaklik": 90.1,
+   "hareket": 8.9
+  },
+  {
+   "bas": 1336.5,
+   "son": 1337.0,
+   "kare": "battlebritain1943/01336.5.jpg",
+   "parlaklik": 89.4,
+   "hareket": 15.4
+  },
+  {
+   "bas": 1338.0,
+   "son": 1387.0,
+   "kare": "battlebritain1943/01338.0.jpg",
+   "parlaklik": 99.6,
+   "hareket": 23.5
+  },
+  {
+   "bas": 1388.0,
+   "son": 1411.0,
+   "kare": "battlebritain1943/01388.0.jpg",
+   "parlaklik": 98.4,
+   "hareket": 28.0
+  },
+  {
+   "bas": 1412.0,
+   "son": 1414.5,
+   "kare": "battlebritain1943/01412.0.jpg",
+   "parlaklik": 148.1,
+   "hareket": 13.2
+  },
+  {
+   "bas": 1415.5,
+   "son": 1417.0,
+   "kare": "battlebritain1943/01415.5.jpg",
+   "parlaklik": 104.8,
+   "hareket": 12.6
+  },
+  {
+   "bas": 1418.0,
+   "son": 1426.0,
+   "kare": "battlebritain1943/01418.0.jpg",
+   "parlaklik": 135.0,
+   "hareket": 19.1
+  },
+  {
+   "bas": 1427.0,
+   "son": 1451.0,
+   "kare": "battlebritain1943/01427.0.jpg",
+   "parlaklik": 93.0,
+   "hareket": 18.9
+  },
+  {
+   "bas": 1452.0,
+   "son": 1455.0,
+   "kare": "battlebritain1943/01452.0.jpg",
+   "parlaklik": 79.0,
+   "hareket": 8.9
+  },
+  {
+   "bas": 1456.0,
+   "son": 1459.0,
+   "kare": "battlebritain1943/01456.0.jpg",
+   "parlaklik": 77.4,
+   "hareket": 10.1
+  },
+  {
+   "bas": 1460.0,
+   "son": 1465.5,
+   "kare": "battlebritain1943/01460.0.jpg",
+   "parlaklik": 46.1,
+   "hareket": 18.9
+  },
+  {
+   "bas": 1466.5,
+   "son": 1471.0,
+   "kare": "battlebritain1943/01466.5.jpg",
+   "parlaklik": 59.3,
+   "hareket": 26.7
+  },
+  {
+   "bas": 1472.0,
+   "son": 1481.5,
+   "kare": "battlebritain1943/01472.0.jpg",
+   "parlaklik": 64.6,
+   "hareket": 11.2
+  },
+  {
+   "bas": 1482.5,
+   "son": 1499.0,
+   "kare": "battlebritain1943/01482.5.jpg",
+   "parlaklik": 95.3,
+   "hareket": 16.7
+  },
+  {
+   "bas": 1500.0,
+   "son": 1501.0,
+   "kare": "battlebritain1943/01500.0.jpg",
+   "parlaklik": 99.0,
+   "hareket": 9.0
+  },
+  {
+   "bas": 1502.0,
+   "son": 1503.0,
+   "kare": "battlebritain1943/01502.0.jpg",
+   "parlaklik": 71.4,
+   "hareket": 2.4
+  },
+  {
+   "bas": 1504.0,
+   "son": 1506.5,
+   "kare": "battlebritain1943/01504.0.jpg",
+   "parlaklik": 86.8,
+   "hareket": 9.2
+  },
+  {
+   "bas": 1507.5,
+   "son": 1510.5,
+   "kare": "battlebritain1943/01507.5.jpg",
+   "parlaklik": 94.2,
+   "hareket": 6.6
+  },
+  {
+   "bas": 1511.5,
+   "son": 1511.5,
+   "kare": "battlebritain1943/01511.5.jpg",
+   "parlaklik": 77.3,
+   "hareket": 3.7
+  },
+  {
+   "bas": 1512.5,
+   "son": 1513.0,
+   "kare": "battlebritain1943/01512.5.jpg",
+   "parlaklik": 71.5,
+   "hareket": 11.5
+  },
+  {
+   "bas": 1514.0,
+   "son": 1515.0,
+   "kare": "battlebritain1943/01514.0.jpg",
+   "parlaklik": 71.5,
+   "hareket": 9.6
+  },
+  {
+   "bas": 1516.0,
+   "son": 1538.5,
+   "kare": "battlebritain1943/01516.0.jpg",
+   "parlaklik": 49.5,
+   "hareket": 28.1
+  },
+  {
+   "bas": 1540.0,
+   "son": 1542.0,
+   "kare": "battlebritain1943/01540.0.jpg",
+   "parlaklik": 55.6,
+   "hareket": 11.4
+  },
+  {
+   "bas": 1543.0,
+   "son": 1543.5,
+   "kare": "battlebritain1943/01543.0.jpg",
+   "parlaklik": 89.0,
+   "hareket": 7.1
+  },
+  {
+   "bas": 1544.5,
+   "son": 1558.5,
+   "kare": "battlebritain1943/01544.5.jpg",
+   "parlaklik": 23.6,
+   "hareket": 15.0
+  },
+  {
+   "bas": 1559.5,
+   "son": 1563.0,
+   "kare": "battlebritain1943/01559.5.jpg",
+   "parlaklik": 62.5,
+   "hareket": 4.5
+  },
+  {
+   "bas": 1564.0,
+   "son": 1564.5,
+   "kare": "battlebritain1943/01564.0.jpg",
+   "parlaklik": 145.6,
+   "hareket": 4.5
+  },
+  {
+   "bas": 1565.5,
+   "son": 1582.0,
+   "kare": "battlebritain1943/01565.5.jpg",
+   "parlaklik": 116.8,
+   "hareket": 30.4
+  },
+  {
+   "bas": 1583.0,
+   "son": 1584.0,
+   "kare": "battlebritain1943/01583.0.jpg",
+   "parlaklik": 83.2,
+   "hareket": 2.9
+  },
+  {
+   "bas": 1585.0,
+   "son": 1587.5,
+   "kare": "battlebritain1943/01585.0.jpg",
+   "parlaklik": 69.6,
+   "hareket": 11.3
+  },
+  {
+   "bas": 1588.5,
+   "son": 1595.0,
+   "kare": "battlebritain1943/01588.5.jpg",
+   "parlaklik": 39.4,
+   "hareket": 13.9
+  },
+  {
+   "bas": 1596.0,
+   "son": 1597.0,
+   "kare": "battlebritain1943/01596.0.jpg",
+   "parlaklik": 65.6,
+   "hareket": 4.0
+  },
+  {
+   "bas": 1598.0,
+   "son": 1599.0,
+   "kare": "battlebritain1943/01598.0.jpg",
+   "parlaklik": 47.1,
+   "hareket": 3.4
+  },
+  {
+   "bas": 1600.0,
+   "son": 1601.5,
+   "kare": "battlebritain1943/01600.0.jpg",
+   "parlaklik": 57.1,
+   "hareket": 4.0
+  },
+  {
+   "bas": 1602.5,
+   "son": 1609.0,
+   "kare": "battlebritain1943/01602.5.jpg",
+   "parlaklik": 144.8,
+   "hareket": 24.1
+  },
+  {
+   "bas": 1610.0,
+   "son": 1613.0,
+   "kare": "battlebritain1943/01610.0.jpg",
+   "parlaklik": 113.8,
+   "hareket": 14.8
+  },
+  {
+   "bas": 1614.0,
+   "son": 1614.0,
+   "kare": "battlebritain1943/01614.0.jpg",
+   "parlaklik": 136.4,
+   "hareket": 6.3
+  },
+  {
+   "bas": 1615.0,
+   "son": 1615.5,
+   "kare": "battlebritain1943/01615.0.jpg",
+   "parlaklik": 172.0,
+   "hareket": 6.1
+  },
+  {
+   "bas": 1616.5,
+   "son": 1617.0,
+   "kare": "battlebritain1943/01616.5.jpg",
+   "parlaklik": 95.5,
+   "hareket": 13.6
+  },
+  {
+   "bas": 1618.0,
+   "son": 1618.0,
+   "kare": "battlebritain1943/01618.0.jpg",
+   "parlaklik": 145.9,
+   "hareket": 19.2
+  },
+  {
+   "bas": 1619.0,
+   "son": 1629.0,
+   "kare": "battlebritain1943/01619.0.jpg",
+   "parlaklik": 119.5,
+   "hareket": 34.5
+  },
+  {
+   "bas": 1630.0,
+   "son": 1631.5,
+   "kare": "battlebritain1943/01630.0.jpg",
+   "parlaklik": 97.8,
+   "hareket": 20.7
+  },
+  {
+   "bas": 1632.5,
+   "son": 1637.0,
+   "kare": "battlebritain1943/01632.5.jpg",
+   "parlaklik": 70.6,
+   "hareket": 32.1
+  },
+  {
+   "bas": 1638.0,
+   "son": 1638.5,
+   "kare": "battlebritain1943/01638.0.jpg",
+   "parlaklik": 121.3,
+   "hareket": 4.1
+  },
+  {
+   "bas": 1639.5,
+   "son": 1645.0,
+   "kare": "battlebritain1943/01639.5.jpg",
+   "parlaklik": 31.5,
+   "hareket": 8.3
+  },
+  {
+   "bas": 1646.0,
+   "son": 1646.5,
+   "kare": "battlebritain1943/01646.0.jpg",
+   "parlaklik": 112.8,
+   "hareket": 17.9
+  },
+  {
+   "bas": 1647.5,
+   "son": 1655.0,
+   "kare": "battlebritain1943/01647.5.jpg",
+   "parlaklik": 59.2,
+   "hareket": 37.9
+  },
+  {
+   "bas": 1656.0,
+   "son": 1670.5,
+   "kare": "battlebritain1943/01656.0.jpg",
+   "parlaklik": 95.4,
+   "hareket": 40.0
+  },
+  {
+   "bas": 1671.5,
+   "son": 1731.5,
+   "kare": "battlebritain1943/01671.5.jpg",
+   "parlaklik": 114.6,
+   "hareket": 27.0
+  },
+  {
+   "bas": 1732.5,
+   "son": 1735.0,
+   "kare": "battlebritain1943/01732.5.jpg",
+   "parlaklik": 64.9,
+   "hareket": 5.2
+  },
+  {
+   "bas": 1736.0,
+   "son": 1738.0,
+   "kare": "battlebritain1943/01736.0.jpg",
+   "parlaklik": 63.3,
+   "hareket": 4.3
+  },
+  {
+   "bas": 1739.0,
+   "son": 1751.0,
+   "kare": "battlebritain1943/01739.0.jpg",
+   "parlaklik": 48.7,
+   "hareket": 6.9
+  },
+  {
+   "bas": 1752.0,
+   "son": 1762.0,
+   "kare": "battlebritain1943/01752.0.jpg",
+   "parlaklik": 47.5,
+   "hareket": 7.7
+  },
+  {
+   "bas": 1763.0,
+   "son": 1807.0,
+   "kare": "battlebritain1943/01763.0.jpg",
+   "parlaklik": 106.9,
+   "hareket": 27.5
+  },
+  {
+   "bas": 1808.0,
+   "son": 1846.0,
+   "kare": "battlebritain1943/01808.0.jpg",
+   "parlaklik": 123.0,
+   "hareket": 25.6
+  },
+  {
+   "bas": 1847.0,
+   "son": 1850.0,
+   "kare": "battlebritain1943/01847.0.jpg",
+   "parlaklik": 91.1,
+   "hareket": 9.0
+  },
+  {
+   "bas": 1851.0,
+   "son": 1851.5,
+   "kare": "battlebritain1943/01851.0.jpg",
+   "parlaklik": 77.6,
+   "hareket": 7.7
+  },
+  {
+   "bas": 1852.5,
+   "son": 1867.5,
+   "kare": "battlebritain1943/01852.5.jpg",
+   "parlaklik": 102.1,
+   "hareket": 22.4
+  },
+  {
+   "bas": 1868.5,
+   "son": 1871.0,
+   "kare": "battlebritain1943/01868.5.jpg",
+   "parlaklik": 121.6,
+   "hareket": 12.4
+  },
+  {
+   "bas": 1872.0,
+   "son": 1872.5,
+   "kare": "battlebritain1943/01872.0.jpg",
+   "parlaklik": 97.8,
+   "hareket": 15.9
+  },
+  {
+   "bas": 1873.5,
+   "son": 1874.5,
+   "kare": "battlebritain1943/01873.5.jpg",
+   "parlaklik": 133.6,
+   "hareket": 15.9
+  },
+  {
+   "bas": 1875.5,
+   "son": 1876.0,
+   "kare": "battlebritain1943/01875.5.jpg",
+   "parlaklik": 113.5,
+   "hareket": 11.8
+  },
+  {
+   "bas": 1877.0,
+   "son": 1887.5,
+   "kare": "battlebritain1943/01877.0.jpg",
+   "parlaklik": 146.4,
+   "hareket": 18.9
+  },
+  {
+   "bas": 1888.5,
+   "son": 1888.5,
+   "kare": "battlebritain1943/01888.5.jpg",
+   "parlaklik": 111.3,
+   "hareket": 2.5
+  },
+  {
+   "bas": 1889.5,
+   "son": 1896.5,
+   "kare": "battlebritain1943/01889.5.jpg",
+   "parlaklik": 122.6,
+   "hareket": 16.3
+  },
+  {
+   "bas": 1897.5,
+   "son": 1899.5,
+   "kare": "battlebritain1943/01897.5.jpg",
+   "parlaklik": 121.4,
+   "hareket": 22.0
+  },
+  {
+   "bas": 1901.0,
+   "son": 1910.0,
+   "kare": "battlebritain1943/01901.0.jpg",
+   "parlaklik": 75.1,
+   "hareket": 31.2
+  },
+  {
+   "bas": 1911.0,
+   "son": 1912.0,
+   "kare": "battlebritain1943/01911.0.jpg",
+   "parlaklik": 129.0,
+   "hareket": 12.1
+  },
+  {
+   "bas": 1913.0,
+   "son": 1913.0,
+   "kare": "battlebritain1943/01913.0.jpg",
+   "parlaklik": 75.2,
+   "hareket": 4.4
+  },
+  {
+   "bas": 1914.0,
+   "son": 1921.5,
+   "kare": "battlebritain1943/01914.0.jpg",
+   "parlaklik": 123.4,
+   "hareket": 9.9
+  },
+  {
+   "bas": 1922.5,
+   "son": 1922.5,
+   "kare": "battlebritain1943/01922.5.jpg",
+   "parlaklik": 126.0,
+   "hareket": 7.8
+  },
+  {
+   "bas": 1923.5,
+   "son": 1926.0,
+   "kare": "battlebritain1943/01923.5.jpg",
+   "parlaklik": 166.9,
+   "hareket": 10.5
+  },
+  {
+   "bas": 1927.0,
+   "son": 1932.0,
+   "kare": "battlebritain1943/01927.0.jpg",
+   "parlaklik": 100.8,
+   "hareket": 21.7
+  },
+  {
+   "bas": 1933.0,
+   "son": 1933.0,
+   "kare": "battlebritain1943/01933.0.jpg",
+   "parlaklik": 150.2,
+   "hareket": 7.6
+  },
+  {
+   "bas": 1934.0,
+   "son": 1938.5,
+   "kare": "battlebritain1943/01934.0.jpg",
+   "parlaklik": 168.4,
+   "hareket": 11.6
+  },
+  {
+   "bas": 1939.5,
+   "son": 1949.0,
+   "kare": "battlebritain1943/01939.5.jpg",
+   "parlaklik": 127.3,
+   "hareket": 40.0
+  },
+  {
+   "bas": 1950.0,
+   "son": 1950.5,
+   "kare": "battlebritain1943/01950.0.jpg",
+   "parlaklik": 172.9,
+   "hareket": 8.0
+  },
+  {
+   "bas": 1951.5,
+   "son": 1956.0,
+   "kare": "battlebritain1943/01951.5.jpg",
+   "parlaklik": 142.4,
+   "hareket": 5.4
+  },
+  {
+   "bas": 1957.0,
+   "son": 1960.5,
+   "kare": "battlebritain1943/01957.0.jpg",
+   "parlaklik": 95.0,
+   "hareket": 17.2
+  },
+  {
+   "bas": 1961.5,
+   "son": 1965.5,
+   "kare": "battlebritain1943/01961.5.jpg",
+   "parlaklik": 88.6,
+   "hareket": 8.5
+  },
+  {
+   "bas": 1966.5,
+   "son": 1969.5,
+   "kare": "battlebritain1943/01966.5.jpg",
+   "parlaklik": 161.4,
+   "hareket": 29.9
+  }
+ ],
+ "haric_aralik": [
+  [
+   0.0,
+   852
+  ],
+  [
+   868,
+   1250
+  ],
+  [
+   1258,
+   1616
+  ],
+  [
+   1631,
+   1671
+  ],
+  [
+   1731,
+   1971.0
+  ]
+ ],
+ "acik_aralik": [
+  [
+   852,
+   868
+  ],
+  [
+   1250,
+   1258
+  ],
+  [
+   1616,
+   1631
+  ],
+  [
+   1671,
+   1731
+  ]
+ ],
+ "haric_notu": "2026-10-31: yalnız İngiliz kaynaklı planlar açık (Spitfire 1617–1631, İngiliz askerleri 1250–1258, Londra yıkıntıları 1677–1731; katalog planı #148 1671,5'te başlıyor ama ilk ~5 sn bombardıman uçağı penceresi); Luftwaffe/Alman haber filmi planları kapalı"
+}

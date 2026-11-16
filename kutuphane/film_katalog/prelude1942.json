@@ -1,0 +1,4402 @@
+{
+ "kimlik": "wwf_prelude_to_war",
+ "yil": 1942,
+ "lisans": "Public domain (U.S. Army)",
+ "baslik": "Why We Fight: Prelude to War (Frank Capra, U.S. Army, 1942)",
+ "katalog_url": "https://archive.org/download/wwf_prelude_to_war/prelude_to_war_512kb.mp4",
+ "dosya": "https://archive.org/download/wwf_prelude_to_war/prelude_to_war.mp4",
+ "sure": 3140.0,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 1.0,
+   "kare": "prelude1942/00000.5.jpg",
+   "parlaklik": 0.0,
+   "hareket": 9.8,
+   "aciklama": "Schwarzbild am Filmanfang",
+   "etiketler": [
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2.0,
+   "son": 33.0,
+   "kare": "prelude1942/00002.0.jpg",
+   "parlaklik": 133.5,
+   "hareket": 12.4,
+   "aciklama": "Vorspann: Special Service Division, US Army Signal Corps",
+   "etiketler": [
+    "zwischentitel",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 34.0,
+   "son": 113.0,
+   "kare": "prelude1942/00034.0.jpg",
+   "parlaklik": 119.6,
+   "hareket": 24.2,
+   "aciklama": "Texttafel zum Zweck der Filmreihe",
+   "etiketler": [
+    "zwischentitel",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 114.0,
+   "son": 118.5,
+   "kare": "prelude1942/00114.0.jpg",
+   "parlaklik": 106.4,
+   "hareket": 17.2,
+   "aciklama": "Rauchwolken nach Bombenangriff",
+   "etiketler": [
+    "krieg",
+    "totale"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 119.5,
+   "son": 120.0,
+   "kare": "prelude1942/00119.5.jpg",
+   "parlaklik": 121.1,
+   "hareket": 36.9,
+   "aciklama": "Flugzeugsilhouette gegen hellen Himmel",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Açılış savaş montajı; uçak siluetinin kaynağı Deutsche Wochenschau olabilir"
+  },
+  {
+   "bas": 121.0,
+   "son": 126.5,
+   "kare": "prelude1942/00121.0.jpg",
+   "parlaklik": 110.4,
+   "hareket": 25.7,
+   "aciklama": "Rauch und Explosionen über Landschaft",
+   "etiketler": [
+    "krieg"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 127.5,
+   "son": 132.0,
+   "kare": "prelude1942/00127.5.jpg",
+   "parlaklik": 0.2,
+   "hareket": 1.1,
+   "aciklama": "Fast schwarzes Bild",
+   "etiketler": [
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 133.5,
+   "son": 136.5,
+   "kare": "prelude1942/00133.5.jpg",
+   "parlaklik": 3.8,
+   "hareket": 9.7,
+   "aciklama": "Fast schwarzes Bild",
+   "etiketler": [
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 137.5,
+   "son": 156.5,
+   "kare": "prelude1942/00137.5.jpg",
+   "parlaklik": 38.8,
+   "hareket": 43.4,
+   "aciklama": "Eiffelturm im Dunkeln",
+   "etiketler": [
+    "ausland",
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 157.5,
+   "son": 171.0,
+   "kare": "prelude1942/00157.5.jpg",
+   "parlaklik": 101.1,
+   "hareket": 49.8,
+   "aciklama": "Menschenmenge in Kriegsmontage, Ort unklar",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Nationalität unklar, Kriegsmontage",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 172.5,
+   "son": 195.5,
+   "kare": "prelude1942/00172.5.jpg",
+   "parlaklik": 86.7,
+   "hareket": 44.8,
+   "aciklama": "Grauer Himmel mit Flugzeug",
+   "etiketler": [
+    "krieg"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 196.5,
+   "son": 223.0,
+   "kare": "prelude1942/00196.5.jpg",
+   "parlaklik": 180.7,
+   "hareket": 51.0,
+   "aciklama": "Panzer im Rauch, Kampfszene",
+   "etiketler": [
+    "krieg",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Dumanda tank; ele geçirilmiş Deutsche Wochenschau görüntüsü olabilir"
+  },
+  {
+   "bas": 224.0,
+   "son": 288.0,
+   "kare": "prelude1942/00224.0.jpg",
+   "parlaklik": 56.7,
+   "hareket": 31.0,
+   "aciklama": "Animierte Karte der USA",
+   "etiketler": [
+    "karte",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 289.5,
+   "son": 304.5,
+   "kare": "prelude1942/00289.5.jpg",
+   "parlaklik": 85.9,
+   "hareket": 16.2,
+   "aciklama": "Animierter Globus",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 305.5,
+   "son": 308.0,
+   "kare": "prelude1942/00305.5.jpg",
+   "parlaklik": 82.5,
+   "hareket": 13.6,
+   "aciklama": "Buchseite mit Zitat Mankind is One Community",
+   "etiketler": [
+    "text",
+    "zwischentitel"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 309.0,
+   "son": 314.0,
+   "kare": "prelude1942/00309.0.jpg",
+   "parlaklik": 90.0,
+   "hareket": 14.0,
+   "aciklama": "Buchseite mit Bibelzitat",
+   "etiketler": [
+    "text",
+    "zwischentitel"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 316.0,
+   "son": 318.5,
+   "kare": "prelude1942/00316.0.jpg",
+   "parlaklik": 67.0,
+   "hareket": 19.2,
+   "aciklama": "Buchseite: The truth shall make you free",
+   "etiketler": [
+    "text",
+    "zwischentitel"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 319.5,
+   "son": 323.5,
+   "kare": "prelude1942/00319.5.jpg",
+   "parlaklik": 62.6,
+   "hareket": 16.8,
+   "aciklama": "Bücher im Lichtkegel",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 324.5,
+   "son": 330.0,
+   "kare": "prelude1942/00324.5.jpg",
+   "parlaklik": 179.3,
+   "hareket": 14.3,
+   "aciklama": "Amerikanische Unabhängigkeitserklärung",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 331.0,
+   "son": 346.0,
+   "kare": "prelude1942/00331.0.jpg",
+   "parlaklik": 125.7,
+   "hareket": 11.6,
+   "aciklama": "Unabhängigkeitserklärung in Nahaufnahme",
+   "etiketler": [
+    "text",
+    "ausland",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 347.0,
+   "son": 347.5,
+   "kare": "prelude1942/00347.0.jpg",
+   "parlaklik": 102.5,
+   "hareket": 13.9,
+   "aciklama": "Amerikanisches Denkmal vor Bäumen",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 348.5,
+   "son": 349.0,
+   "kare": "prelude1942/00348.5.jpg",
+   "parlaklik": 163.8,
+   "hareket": 6.0,
+   "aciklama": "Amerikanisches Denkmal vor Bäumen",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 350.0,
+   "son": 351.0,
+   "kare": "prelude1942/00350.0.jpg",
+   "parlaklik": 88.6,
+   "hareket": 7.5,
+   "aciklama": "Amerikanisches Denkmal vor Bäumen",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 352.0,
+   "son": 352.5,
+   "kare": "prelude1942/00352.0.jpg",
+   "parlaklik": 152.0,
+   "hareket": 13.0,
+   "aciklama": "Amerikanisches Denkmal vor Bäumen",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 353.5,
+   "son": 358.5,
+   "kare": "prelude1942/00353.5.jpg",
+   "parlaklik": 95.2,
+   "hareket": 7.4,
+   "aciklama": "Lincoln-Memorial-Statue",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 360.0,
+   "son": 369.0,
+   "kare": "prelude1942/00360.0.jpg",
+   "parlaklik": 81.8,
+   "hareket": 7.4,
+   "aciklama": "Gettysburg-Inschrift am Lincoln Memorial",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 370.5,
+   "son": 370.5,
+   "kare": "prelude1942/00370.5.jpg",
+   "parlaklik": 152.7,
+   "hareket": 35.3,
+   "aciklama": "Minuteman-Statue vor kahlen Bäumen",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 371.5,
+   "son": 399.0,
+   "kare": "prelude1942/00371.5.jpg",
+   "parlaklik": 110.9,
+   "hareket": 41.4,
+   "aciklama": "Denkmalportale in Washington",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 400.0,
+   "son": 405.5,
+   "kare": "prelude1942/00400.0.jpg",
+   "parlaklik": 61.4,
+   "hareket": 39.5,
+   "aciklama": "US-Kapitol",
+   "etiketler": [
+    "ausland",
+    "parlament"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 407.0,
+   "son": 409.5,
+   "kare": "prelude1942/00407.0.jpg",
+   "parlaklik": 0.0,
+   "hareket": 6.1,
+   "aciklama": "Schwarzbild",
+   "etiketler": [
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 410.5,
+   "son": 411.0,
+   "kare": "prelude1942/00410.5.jpg",
+   "parlaklik": 83.9,
+   "hareket": 43.1,
+   "aciklama": "Globus mit Japan",
+   "etiketler": [
+    "karte",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 412.0,
+   "son": 420.0,
+   "kare": "prelude1942/00412.0.jpg",
+   "parlaklik": 160.8,
+   "hareket": 17.0,
+   "aciklama": "Animierte Europakarte",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 421.0,
+   "son": 474.5,
+   "kare": "prelude1942/00421.0.jpg",
+   "parlaklik": 129.1,
+   "hareket": 34.5,
+   "aciklama": "Menschen in Nahaufnahme, sehr hell",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "überbelichtet, Ort unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 475.5,
+   "son": 513.5,
+   "kare": "prelude1942/00475.5.jpg",
+   "parlaklik": 42.5,
+   "hareket": 48.5,
+   "aciklama": "Dunkle Menschenmenge, unscharf",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "dunkel, Ort unklar",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 514.5,
+   "son": 517.5,
+   "kare": "prelude1942/00514.5.jpg",
+   "parlaklik": 79.0,
+   "hareket": 12.3,
+   "aciklama": "Offiziere mit Orden bei Parade",
+   "etiketler": [
+    "militaer",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Nationalität unklar (evtl. deutsch oder italienisch)",
+   "propaganda": "supheli",
+   "propaganda_neden": "Nişanlı subaylar geçitte; NS-Wochenschau olabilir (ülke de belirsiz)"
+  },
+  {
+   "bas": 518.5,
+   "son": 519.5,
+   "kare": "prelude1942/00518.5.jpg",
+   "parlaklik": 63.6,
+   "hareket": 13.3,
+   "aciklama": "Deutsche Soldaten mit Stahlhelm, Nahaufnahme",
+   "etiketler": [
+    "soldaten",
+    "militaer",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Wehrmacht, nach 1935",
+   "propaganda": "supheli",
+   "propaganda_neden": "Çelik miğferli askerler alttan yakın çekim; Tag der Freiheit 1935 / Wochenschau estetiği"
+  },
+  {
+   "bas": 520.5,
+   "son": 526.5,
+   "kare": "prelude1942/00520.5.jpg",
+   "parlaklik": 104.2,
+   "hareket": 11.0,
+   "aciklama": "Offizier schreitet Front von Truppen ab",
+   "etiketler": [
+    "soldaten",
+    "militaer",
+    "aufmarsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Nationalität unklar, vermutlich deutsch",
+   "propaganda": "supheli",
+   "propaganda_neden": "Birlik denetleyen subay; NS-Wochenschau olabilir"
+  },
+  {
+   "bas": 527.5,
+   "son": 547.0,
+   "kare": "prelude1942/00527.5.jpg",
+   "parlaklik": 69.2,
+   "hareket": 21.0,
+   "aciklama": "Hitler grüßt vom Fenster herab",
+   "etiketler": [
+    "hitler",
+    "nazi",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Hitler am Fenster winkend",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler otel penceresinden selam; Triumph des Willens 1934 Nürnberg sahnesine benziyor"
+  },
+  {
+   "bas": 548.0,
+   "son": 570.0,
+   "kare": "prelude1942/00548.0.jpg",
+   "parlaklik": 118.8,
+   "hareket": 27.4,
+   "aciklama": "Massengymnastik mit verbeugten Menschen",
+   "etiketler": [
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Japan",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 571.0,
+   "son": 602.5,
+   "kare": "prelude1942/00571.0.jpg",
+   "parlaklik": 120.9,
+   "hareket": 22.1,
+   "aciklama": "Menschenmenge auf Platz in Rom",
+   "etiketler": [
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Italien",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 603.5,
+   "son": 604.5,
+   "kare": "prelude1942/00603.5.jpg",
+   "parlaklik": 94.7,
+   "hareket": 12.2,
+   "aciklama": "Truppenaufmarsch vor dem Kolosseum",
+   "etiketler": [
+    "ausland",
+    "aufmarsch",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Italien",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 605.5,
+   "son": 607.0,
+   "kare": "prelude1942/00605.5.jpg",
+   "parlaklik": 46.4,
+   "hareket": 8.4,
+   "aciklama": "Italienische Faschisten in Reihe",
+   "etiketler": [
+    "ausland",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Italien",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 608.0,
+   "son": 630.0,
+   "kare": "prelude1942/00608.0.jpg",
+   "parlaklik": 172.1,
+   "hareket": 18.8,
+   "aciklama": "Animierte Karte Japans",
+   "etiketler": [
+    "karte",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 631.0,
+   "son": 653.0,
+   "kare": "prelude1942/00631.0.jpg",
+   "parlaklik": 157.4,
+   "hareket": 32.5,
+   "aciklama": "Menge mit Fahnen, Japan oder Italien",
+   "etiketler": [
+    "menschenmenge",
+    "fahne",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 654.0,
+   "son": 663.5,
+   "kare": "prelude1942/00654.0.jpg",
+   "parlaklik": 38.7,
+   "hareket": 17.3,
+   "aciklama": "Massenkundgebung mit erhobenen Armen, unscharf",
+   "etiketler": [
+    "menschenmenge",
+    "aufmarsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Land unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Kalkık kollu kitle mitingi; Parteitag filmi olabilir (ülke belirsiz)"
+  },
+  {
+   "bas": 664.5,
+   "son": 700.5,
+   "kare": "prelude1942/00664.5.jpg",
+   "parlaklik": 38.7,
+   "hareket": 20.6,
+   "aciklama": "Montage: Hirohito, Hitler, Mussolini",
+   "etiketler": [
+    "hitler",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Hitler, Hirohito ve Mussolini montajı; Hitler planı NS-Wochenschau'dan olabilir"
+  },
+  {
+   "bas": 701.5,
+   "son": 707.5,
+   "kare": "prelude1942/00701.5.jpg",
+   "parlaklik": 50.5,
+   "hareket": 9.9,
+   "aciklama": "Mussolini auf Balkon",
+   "etiketler": [
+    "ausland",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Italien",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 708.5,
+   "son": 712.5,
+   "kare": "prelude1942/00708.5.jpg",
+   "parlaklik": 67.5,
+   "hareket": 21.5,
+   "aciklama": "Jubelnde Menge in Italien",
+   "etiketler": [
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Italien",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 713.5,
+   "son": 718.0,
+   "kare": "prelude1942/00713.5.jpg",
+   "parlaklik": 138.2,
+   "hareket": 17.3,
+   "aciklama": "Japanische Würdenträger auf Tribüne",
+   "etiketler": [
+    "ausland",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 719.0,
+   "son": 730.5,
+   "kare": "prelude1942/00719.0.jpg",
+   "parlaklik": 106.0,
+   "hareket": 20.3,
+   "aciklama": "Menschenmenge in Stadion, Japan",
+   "etiketler": [
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 731.5,
+   "son": 733.0,
+   "kare": "prelude1942/00731.5.jpg",
+   "parlaklik": 95.0,
+   "hareket": 9.9,
+   "aciklama": "Säulenportal mit Giebelinschrift, vermutlich Reichstag",
+   "etiketler": [
+    "reichstag",
+    "parlament",
+    "berlin"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich Reichstag-Portal 'Dem Deutschen Volke', nur 1,5 s",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 734.0,
+   "son": 735.0,
+   "kare": "prelude1942/00734.0.jpg",
+   "parlaklik": 114.3,
+   "hareket": 9.0,
+   "aciklama": "Italienisches Parlamentsgebäude Montecitorio",
+   "etiketler": [
+    "ausland",
+    "parlament"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 736.0,
+   "son": 737.0,
+   "kare": "prelude1942/00736.0.jpg",
+   "parlaklik": 151.3,
+   "hareket": 13.2,
+   "aciklama": "Japanisches Parlamentsgebäude in Tokio",
+   "etiketler": [
+    "ausland",
+    "parlament"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 738.0,
+   "son": 744.0,
+   "kare": "prelude1942/00738.0.jpg",
+   "parlaklik": 72.1,
+   "hareket": 17.1,
+   "aciklama": "Volle Parlamentssitzung von oben",
+   "etiketler": [
+    "parlament",
+    "politiker",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Land unklar, evtl. Reichstagssitzung",
+   "propaganda": "supheli",
+   "propaganda_neden": "Meclis oturumu, 1933 sonrası Reichstag ise NS-Wochenschau"
+  },
+  {
+   "bas": 745.0,
+   "son": 793.5,
+   "kare": "prelude1942/00745.0.jpg",
+   "parlaklik": 93.7,
+   "hareket": 23.0,
+   "aciklama": "Schild des Propagandaministeriums mit Männern",
+   "etiketler": [
+    "text",
+    "buero",
+    "nazi",
+    "berlin"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Reichsministerium für Volksaufklärung und Propaganda",
+   "propaganda": "supheli",
+   "propaganda_neden": "Propaganda Bakanlığı tabelası; Wochenschau ya da ABD çekimi olabilir"
+  },
+  {
+   "bas": 795.0,
+   "son": 795.5,
+   "kare": "prelude1942/00795.0.jpg",
+   "parlaklik": 72.6,
+   "hareket": 15.9,
+   "aciklama": "Junge Männer graben Gräben, Arbeitsdienst",
+   "etiketler": [
+    "arbeiter",
+    "landwirtschaft",
+    "natur"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "RAD çalışma gösterisi; NS-Kulturfilm / Wochenschau"
+  },
+  {
+   "bas": 796.5,
+   "son": 799.0,
+   "kare": "prelude1942/00796.5.jpg",
+   "parlaklik": 140.6,
+   "hareket": 15.5,
+   "aciklama": "Arbeitsdienst-Männer auf Feld unter Baum",
+   "etiketler": [
+    "arbeiter",
+    "natur",
+    "landwirtschaft"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "RAD çalışma gösterisi; NS-Kulturfilm / Wochenschau"
+  },
+  {
+   "bas": 800.0,
+   "son": 803.0,
+   "kare": "prelude1942/00800.0.jpg",
+   "parlaklik": 128.9,
+   "hareket": 14.8,
+   "aciklama": "Arbeitsdienst-Gruppe bei Erdarbeiten",
+   "etiketler": [
+    "arbeiter",
+    "natur",
+    "landwirtschaft"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "RAD çalışma gösterisi; NS-Kulturfilm / Wochenschau"
+  },
+  {
+   "bas": 804.0,
+   "son": 804.5,
+   "kare": "prelude1942/00804.0.jpg",
+   "parlaklik": 108.6,
+   "hareket": 14.3,
+   "aciklama": "Uniformierter Parteiführer mit Hitlergruß",
+   "etiketler": [
+    "nazi",
+    "sa",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler selamı veren parti lideri, miting; Parteitag filmi / NS-Wochenschau"
+  },
+  {
+   "bas": 805.5,
+   "son": 833.5,
+   "kare": "prelude1942/00805.5.jpg",
+   "parlaklik": 113.8,
+   "hareket": 27.3,
+   "aciklama": "SA-Männer mit Hakenkreuzbinden im Gedränge",
+   "etiketler": [
+    "sa",
+    "nazi",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "SA-Männer im Gedränge, Armbinden sichtbar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Kalabalıkta SA adamları; 1933 öncesi haber filmi ya da NS parti filmi olabilir"
+  },
+  {
+   "bas": 834.5,
+   "son": 865.5,
+   "kare": "prelude1942/00834.5.jpg",
+   "parlaklik": 102.7,
+   "hareket": 28.2,
+   "aciklama": "Redner vor NSDAP-Hakenkreuzbannern",
+   "etiketler": [
+    "nazi",
+    "rede",
+    "fahne",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "NSDAP pankartları önünde miting konuşması; NS parti filmi"
+  },
+  {
+   "bas": 866.5,
+   "son": 866.5,
+   "kare": "prelude1942/00866.5.jpg",
+   "parlaklik": 199.1,
+   "hareket": 43.1,
+   "aciklama": "Überbelichtetes weißes Bild",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 867.5,
+   "son": 890.5,
+   "kare": "prelude1942/00867.5.jpg",
+   "parlaklik": 71.2,
+   "hareket": 26.7,
+   "aciklama": "Zeitung: Hitler zerschlägt Revolte",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Röhm-Putsch 1934, amerikanische Zeitung",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 891.5,
+   "son": 912.5,
+   "kare": "prelude1942/00891.5.jpg",
+   "parlaklik": 96.5,
+   "hareket": 23.2,
+   "aciklama": "Zeitung: Viscount Saito ermordet",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 913.5,
+   "son": 918.5,
+   "kare": "prelude1942/00913.5.jpg",
+   "parlaklik": 129.4,
+   "hareket": 21.1,
+   "aciklama": "Graue unscharfe Fläche",
+   "etiketler": [],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 919.5,
+   "son": 936.5,
+   "kare": "prelude1942/00919.5.jpg",
+   "parlaklik": 98.9,
+   "hareket": 25.9,
+   "aciklama": "Gotische Kathedrale von unten",
+   "etiketler": [
+    "totale"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "vermutlich Kölner Dom",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 937.5,
+   "son": 939.0,
+   "kare": "prelude1942/00937.5.jpg",
+   "parlaklik": 54.2,
+   "hareket": 10.0,
+   "aciklama": "Gefaltete Hände mit Rosenkranz",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 940.0,
+   "son": 952.5,
+   "kare": "prelude1942/00940.0.jpg",
+   "parlaklik": 88.8,
+   "hareket": 15.6,
+   "aciklama": "Steininschrift mit Bibelvers",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 953.5,
+   "son": 976.0,
+   "kare": "prelude1942/00953.5.jpg",
+   "parlaklik": 68.4,
+   "hareket": 20.2,
+   "aciklama": "Alfred Rosenberg mit Texteinblendung",
+   "etiketler": [
+    "nazi",
+    "politiker",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Texteinblendung",
+   "propaganda": "evet",
+   "propaganda_neden": "Rosenberg, Nürnberg Kongresi 1934; Triumph des Willens 1934"
+  },
+  {
+   "bas": 977.0,
+   "son": 978.5,
+   "kare": "prelude1942/00977.0.jpg",
+   "parlaklik": 23.5,
+   "hareket": 16.5,
+   "aciklama": "Volle Kirche mit Gemeinde",
+   "etiketler": [
+    "menschenmenge"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 979.5,
+   "son": 1006.5,
+   "kare": "prelude1942/00979.5.jpg",
+   "parlaklik": 104.8,
+   "hareket": 26.1,
+   "aciklama": "Schatten auf Wand, Texteinblendung Bremen 1934",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1007.5,
+   "son": 1019.0,
+   "kare": "prelude1942/01007.5.jpg",
+   "parlaklik": 115.1,
+   "hareket": 19.3,
+   "aciklama": "Hand klebt Zettel an Kirchenschaukasten",
+   "etiketler": [
+    "plakat",
+    "text",
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1020.0,
+   "son": 1024.5,
+   "kare": "prelude1942/01020.0.jpg",
+   "parlaklik": 132.7,
+   "hareket": 16.3,
+   "aciklama": "Zeitung: Pastor Niemöller ins Lager",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1026.0,
+   "son": 1049.5,
+   "kare": "prelude1942/01026.0.jpg",
+   "parlaklik": 57.1,
+   "hareket": 33.1,
+   "aciklama": "Goebbels spricht am Rednerpult",
+   "etiketler": [
+    "politiker",
+    "rede",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Goebbels konuşması; NS-Wochenschau / Parteitag filmi"
+  },
+  {
+   "bas": 1050.5,
+   "son": 1056.5,
+   "kare": "prelude1942/01050.5.jpg",
+   "parlaklik": 42.2,
+   "hareket": 6.7,
+   "aciklama": "Kirchenfenster mit Christusbild",
+   "etiketler": [
+    "nahaufnahme"
+   ],
+   "haric": false,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1057.5,
+   "son": 1059.0,
+   "kare": "prelude1942/01057.5.jpg",
+   "parlaklik": 80.0,
+   "hareket": 13.0,
+   "aciklama": "Mädchen grüßt vor Hakenkreuzfahne im Klassenzimmer",
+   "etiketler": [
+    "kinder",
+    "nazi",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Gamalı haç bayrağıyla sınıf; NS eğitim/propaganda filminden olabilir"
+  },
+  {
+   "bas": 1060.0,
+   "son": 1066.5,
+   "kare": "prelude1942/01060.0.jpg",
+   "parlaklik": 59.6,
+   "hareket": 13.2,
+   "aciklama": "Schulklasse mit eingeblendetem englischem Untertitel",
+   "etiketler": [
+    "kinder",
+    "nazi",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Untertitel-Einblendung",
+   "propaganda": "supheli",
+   "propaganda_neden": "Gamalı haç bayrağıyla sınıf; NS eğitim/propaganda filminden olabilir"
+  },
+  {
+   "bas": 1067.5,
+   "son": 1076.5,
+   "kare": "prelude1942/01067.5.jpg",
+   "parlaklik": 82.2,
+   "hareket": 23.4,
+   "aciklama": "Lehrerin vor Tafel, englischer Untertitel",
+   "etiketler": [
+    "kinder",
+    "text",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Untertitel-Einblendung",
+   "propaganda": "supheli",
+   "propaganda_neden": "Gamalı haç bayrağıyla sınıf; NS eğitim/propaganda filminden olabilir"
+  },
+  {
+   "bas": 1077.5,
+   "son": 1084.0,
+   "kare": "prelude1942/01077.5.jpg",
+   "parlaklik": 74.3,
+   "hareket": 11.2,
+   "aciklama": "Mädchenklasse unter Spruchband Deutschland",
+   "etiketler": [
+    "kinder",
+    "frauen",
+    "nazi",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Adlerwappen an Wand",
+   "propaganda": "supheli",
+   "propaganda_neden": "Gamalı haç bayrağıyla sınıf; NS eğitim/propaganda filminden olabilir"
+  },
+  {
+   "bas": 1085.0,
+   "son": 1093.0,
+   "kare": "prelude1942/01085.0.jpg",
+   "parlaklik": 90.5,
+   "hareket": 22.5,
+   "aciklama": "Hakenkreuzfahne mit englischem Untertitel",
+   "etiketler": [
+    "fahne",
+    "nazi",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Gamalı haç bayrağıyla sınıf; NS eğitim/propaganda filminden olabilir"
+  },
+  {
+   "bas": 1094.0,
+   "son": 1094.5,
+   "kare": "prelude1942/01094.0.jpg",
+   "parlaklik": 80.0,
+   "hareket": 6.6,
+   "aciklama": "Mussolini-Plakat Il Duce",
+   "etiketler": [
+    "plakat",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1095.5,
+   "son": 1097.5,
+   "kare": "prelude1942/01095.5.jpg",
+   "parlaklik": 42.9,
+   "hareket": 9.0,
+   "aciklama": "Italienische Jugend grüßt im Saal",
+   "etiketler": [
+    "kinder",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1098.5,
+   "son": 1157.5,
+   "kare": "prelude1942/01098.5.jpg",
+   "parlaklik": 121.0,
+   "hareket": 31.6,
+   "aciklama": "Marschkolonne mit Trommel im Regen",
+   "etiketler": [
+    "marsch",
+    "regen",
+    "strasse"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Nationalität unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Yağmurda bandolu yürüyüş; Hitler Gençliği gösterisi olabilir (ülke belirsiz)"
+  },
+  {
+   "bas": 1158.5,
+   "son": 1166.5,
+   "kare": "prelude1942/01158.5.jpg",
+   "parlaklik": 106.4,
+   "hareket": 27.3,
+   "aciklama": "Italienische Jugend marschiert",
+   "etiketler": [
+    "marsch",
+    "kinder",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1167.5,
+   "son": 1168.0,
+   "kare": "prelude1942/01167.5.jpg",
+   "parlaklik": 85.8,
+   "hareket": 53.0,
+   "aciklama": "Hakenkreuzfahne im Wind",
+   "etiketler": [
+    "fahne",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Gamalı haç bayrağı, Parteitag estetiği; Triumph des Willens / Wochenschau"
+  },
+  {
+   "bas": 1169.0,
+   "son": 1211.5,
+   "kare": "prelude1942/01169.0.jpg",
+   "parlaklik": 136.5,
+   "hareket": 33.0,
+   "aciklama": "Arbeitsdienst marschiert mit Spaten",
+   "etiketler": [
+    "marsch",
+    "arbeiter",
+    "aufmarsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "RAD küreklerle geçit; Triumph des Willens 1934 Arbeitsdienst sahnesi"
+  },
+  {
+   "bas": 1212.5,
+   "son": 1213.5,
+   "kare": "prelude1942/01212.5.jpg",
+   "parlaklik": 125.7,
+   "hareket": 16.1,
+   "aciklama": "Hakenkreuzfahne im Wind",
+   "etiketler": [
+    "fahne",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Gamalı haç bayrağı, Parteitag estetiği; Triumph des Willens / Wochenschau"
+  },
+  {
+   "bas": 1214.5,
+   "son": 1249.5,
+   "kare": "prelude1942/01214.5.jpg",
+   "parlaklik": 76.3,
+   "hareket": 40.3,
+   "aciklama": "Hakenkreuz-Armbinde in Nahaufnahme",
+   "etiketler": [
+    "nazi",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Gamalı haç kol bandı yakın çekim; Parteitag filmi"
+  },
+  {
+   "bas": 1250.5,
+   "son": 1257.5,
+   "kare": "prelude1942/01250.5.jpg",
+   "parlaklik": 137.4,
+   "hareket": 19.9,
+   "aciklama": "Spielmannszug marschiert über Platz",
+   "etiketler": [
+    "marsch",
+    "aufmarsch",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Bandolu uygun adım geçit; Reichsparteitag filmi / Ufa-Tonwoche"
+  },
+  {
+   "bas": 1258.5,
+   "son": 1258.5,
+   "kare": "prelude1942/01258.5.jpg",
+   "parlaklik": 28.0,
+   "hareket": 7.8,
+   "aciklama": "Kniender Junge, unscharf",
+   "etiketler": [
+    "kinder"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Geçit dizisinin içinde; Parteitag filmi olabilir"
+  },
+  {
+   "bas": 1259.5,
+   "son": 1262.5,
+   "kare": "prelude1942/01259.5.jpg",
+   "parlaklik": 139.8,
+   "hareket": 20.1,
+   "aciklama": "Uniformierte Kolonne mit Trommeln auf Platz",
+   "etiketler": [
+    "marsch",
+    "aufmarsch",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Bandolu uygun adım geçit; Reichsparteitag filmi / Ufa-Tonwoche"
+  },
+  {
+   "bas": 1263.5,
+   "son": 1263.5,
+   "kare": "prelude1942/01263.5.jpg",
+   "parlaklik": 43.5,
+   "hareket": 22.0,
+   "aciklama": "Beine von Marschierenden, unscharf",
+   "etiketler": [
+    "marsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Yürüyenlerin bacakları, geçit dizisi; Parteitag filmi olabilir"
+  },
+  {
+   "bas": 1264.5,
+   "son": 1267.0,
+   "kare": "prelude1942/01264.5.jpg",
+   "parlaklik": 123.2,
+   "hareket": 9.2,
+   "aciklama": "Kolonne marschiert über geschmückten Platz",
+   "etiketler": [
+    "aufmarsch",
+    "marsch",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Süslü meydanda kol geçidi; Triumph des Willens 1934 Nürnberg"
+  },
+  {
+   "bas": 1268.0,
+   "son": 1271.5,
+   "kare": "prelude1942/01268.0.jpg",
+   "parlaklik": 80.3,
+   "hareket": 15.1,
+   "aciklama": "Uniformierte mit Armbinden im Profil",
+   "etiketler": [
+    "nazi",
+    "nahaufnahme",
+    "sa"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Kol bantlı üniformalılar alttan profil; Triumph des Willens estetiği"
+  },
+  {
+   "bas": 1272.5,
+   "son": 1274.5,
+   "kare": "prelude1942/01272.5.jpg",
+   "parlaklik": 110.0,
+   "hareket": 12.0,
+   "aciklama": "Marschkolonne in Uniform",
+   "etiketler": [
+    "aufmarsch",
+    "marsch",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Üniformalı kol geçidi; Reichsparteitag filmi"
+  },
+  {
+   "bas": 1275.5,
+   "son": 1291.5,
+   "kare": "prelude1942/01275.5.jpg",
+   "parlaklik": 1.1,
+   "hareket": 25.8,
+   "aciklama": "Fast schwarzes Bild",
+   "etiketler": [
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1292.5,
+   "son": 1353.0,
+   "kare": "prelude1942/01292.5.jpg",
+   "parlaklik": 60.4,
+   "hareket": 21.1,
+   "aciklama": "Massenaufmarsch mit Fahnen, Reichsparteitag",
+   "etiketler": [
+    "aufmarsch",
+    "nazi",
+    "fahne",
+    "menschenmenge",
+    "totale"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Nürnberger Reichsparteitag",
+   "propaganda": "evet",
+   "propaganda_neden": "Bayraklı kitle, Reichsparteitag; Triumph des Willens 1934"
+  },
+  {
+   "bas": 1354.0,
+   "son": 1358.0,
+   "kare": "prelude1942/01354.0.jpg",
+   "parlaklik": 77.4,
+   "hareket": 11.9,
+   "aciklama": "US-Kapitol",
+   "etiketler": [
+    "ausland",
+    "parlament"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1359.0,
+   "son": 1363.0,
+   "kare": "prelude1942/01359.0.jpg",
+   "parlaklik": 64.5,
+   "hareket": 23.8,
+   "aciklama": "Sitzungssaal, Völkerbund oder Kongress",
+   "etiketler": [
+    "parlament",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1364.0,
+   "son": 1367.0,
+   "kare": "prelude1942/01364.0.jpg",
+   "parlaklik": 151.2,
+   "hareket": 11.7,
+   "aciklama": "Unterschriftenbuch Kellogg-Pakt",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1924-1929",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1368.0,
+   "son": 1369.5,
+   "kare": "prelude1942/01368.0.jpg",
+   "parlaklik": 83.1,
+   "hareket": 11.4,
+   "aciklama": "Konferenzsaal von oben",
+   "etiketler": [
+    "parlament",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1370.5,
+   "son": 1374.0,
+   "kare": "prelude1942/01370.5.jpg",
+   "parlaklik": 115.6,
+   "hareket": 16.2,
+   "aciklama": "Fassade mit Fahnen, Völkerbund",
+   "etiketler": [
+    "fahne",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1375.0,
+   "son": 1377.0,
+   "kare": "prelude1942/01375.0.jpg",
+   "parlaklik": 98.5,
+   "hareket": 10.8,
+   "aciklama": "Hand mit Füller unterschreibt",
+   "etiketler": [
+    "nahaufnahme",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1378.0,
+   "son": 1378.5,
+   "kare": "prelude1942/01378.0.jpg",
+   "parlaklik": 68.0,
+   "hareket": 9.6,
+   "aciklama": "Japanische Offiziere",
+   "etiketler": [
+    "ausland",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1379.5,
+   "son": 1384.0,
+   "kare": "prelude1942/01379.5.jpg",
+   "parlaklik": 95.8,
+   "hareket": 16.2,
+   "aciklama": "Vertragsunterzeichnung in Washington",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1385.0,
+   "son": 1390.0,
+   "kare": "prelude1942/01385.0.jpg",
+   "parlaklik": 37.1,
+   "hareket": 16.4,
+   "aciklama": "Männer bei Unterzeichnung",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1391.0,
+   "son": 1393.5,
+   "kare": "prelude1942/01391.0.jpg",
+   "parlaklik": 148.2,
+   "hareket": 16.3,
+   "aciklama": "Unterschriften im Vertragsbuch",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1394.5,
+   "son": 1399.0,
+   "kare": "prelude1942/01394.5.jpg",
+   "parlaklik": 32.4,
+   "hareket": 6.5,
+   "aciklama": "Amerikanische Politiker im Freien",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1400.0,
+   "son": 1401.0,
+   "kare": "prelude1942/01400.0.jpg",
+   "parlaklik": 157.8,
+   "hareket": 13.9,
+   "aciklama": "Vertragsbuch mit Kordel",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1402.0,
+   "son": 1416.5,
+   "kare": "prelude1942/01402.0.jpg",
+   "parlaklik": 166.5,
+   "hareket": 23.8,
+   "aciklama": "Sinkender Schiffsrumpf, Abrüstung",
+   "etiketler": [
+    "schiff",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1417.5,
+   "son": 1437.0,
+   "kare": "prelude1942/01417.5.jpg",
+   "parlaklik": 120.0,
+   "hareket": 22.2,
+   "aciklama": "Amerikanischer Friedensumzug mit Fahnen",
+   "etiketler": [
+    "demonstration",
+    "ausland",
+    "strasse"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1438.0,
+   "son": 1453.5,
+   "kare": "prelude1942/01438.0.jpg",
+   "parlaklik": 10.6,
+   "hareket": 6.6,
+   "aciklama": "Texttafel Pathe News",
+   "etiketler": [
+    "text",
+    "zwischentitel",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Pathé-Material",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1454.5,
+   "son": 1467.0,
+   "kare": "prelude1942/01454.5.jpg",
+   "parlaklik": 99.7,
+   "hareket": 15.6,
+   "aciklama": "Amerikaner mit Mütze im Interview",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1468.0,
+   "son": 1471.0,
+   "kare": "prelude1942/01468.0.jpg",
+   "parlaklik": 118.1,
+   "hareket": 10.9,
+   "aciklama": "Frau mit Kind im Liegestuhl, USA",
+   "etiketler": [
+    "ausland",
+    "frauen",
+    "kinder"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1472.0,
+   "son": 1476.5,
+   "kare": "prelude1942/01472.0.jpg",
+   "parlaklik": 85.8,
+   "hareket": 12.3,
+   "aciklama": "Amerikaner auf Veranda im Interview",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1477.5,
+   "son": 1479.5,
+   "kare": "prelude1942/01477.5.jpg",
+   "parlaklik": 153.3,
+   "hareket": 9.4,
+   "aciklama": "Metzger vor Preisschildern, USA",
+   "etiketler": [
+    "ausland",
+    "geschaeft"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1480.5,
+   "son": 1483.0,
+   "kare": "prelude1942/01480.5.jpg",
+   "parlaklik": 80.3,
+   "hareket": 11.1,
+   "aciklama": "Amerikanischer Mann, Nahaufnahme",
+   "etiketler": [
+    "ausland",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1484.0,
+   "son": 1484.5,
+   "kare": "prelude1942/01484.0.jpg",
+   "parlaklik": 119.2,
+   "hareket": 8.2,
+   "aciklama": "Mann mit Hut im Interview, USA",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1485.5,
+   "son": 1512.0,
+   "kare": "prelude1942/01485.5.jpg",
+   "parlaklik": 161.7,
+   "hareket": 32.9,
+   "aciklama": "Schild No Foreign Entanglements",
+   "etiketler": [
+    "plakat",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1513.0,
+   "son": 1515.0,
+   "kare": "prelude1942/01513.0.jpg",
+   "parlaklik": 35.5,
+   "hareket": 8.3,
+   "aciklama": "Dunkle Menschenmenge",
+   "etiketler": [
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1516.0,
+   "son": 1518.5,
+   "kare": "prelude1942/01516.0.jpg",
+   "parlaklik": 82.5,
+   "hareket": 11.3,
+   "aciklama": "Roosevelt am Schreibtisch",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1519.5,
+   "son": 1529.0,
+   "kare": "prelude1942/01519.5.jpg",
+   "parlaklik": 82.3,
+   "hareket": 19.7,
+   "aciklama": "Amerikanische Arbeiter",
+   "etiketler": [
+    "arbeiter",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1530.0,
+   "son": 1533.5,
+   "kare": "prelude1942/01530.0.jpg",
+   "parlaklik": 99.2,
+   "hareket": 14.0,
+   "aciklama": "Plakat Sozialversicherung USA",
+   "etiketler": [
+    "plakat",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1534.5,
+   "son": 1537.5,
+   "kare": "prelude1942/01534.5.jpg",
+   "parlaklik": 101.7,
+   "hareket": 21.3,
+   "aciklama": "Arbeiter mit Kabeln, USA",
+   "etiketler": [
+    "arbeiter",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1538.5,
+   "son": 1558.0,
+   "kare": "prelude1942/01538.5.jpg",
+   "parlaklik": 107.3,
+   "hareket": 35.3,
+   "aciklama": "Luftaufnahme Dammbau, USA",
+   "etiketler": [
+    "luftaufnahme",
+    "industrie",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1559.0,
+   "son": 1578.0,
+   "kare": "prelude1942/01559.0.jpg",
+   "parlaklik": 114.5,
+   "hareket": 19.7,
+   "aciklama": "New York Times: Senatoren gegen Völkerbund",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1579.0,
+   "son": 1596.0,
+   "kare": "prelude1942/01579.0.jpg",
+   "parlaklik": 43.4,
+   "hareket": 23.5,
+   "aciklama": "Demonstranten mit Porträtschildern",
+   "etiketler": [
+    "demonstration",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Land unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Portre taşıyan göstericiler; NS ya da Sovyet geçidi olabilir"
+  },
+  {
+   "bas": 1597.0,
+   "son": 1630.0,
+   "kare": "prelude1942/01597.0.jpg",
+   "parlaklik": 45.0,
+   "hareket": 30.6,
+   "aciklama": "Feuer und dunkle Gestalten",
+   "etiketler": [
+    "nacht"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "zu dunkel, Inhalt unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Ateş ve karanlık figürler; kitap yakma 1933 (NS-Wochenschau) olabilir"
+  },
+  {
+   "bas": 1631.0,
+   "son": 1633.5,
+   "kare": "prelude1942/01631.0.jpg",
+   "parlaklik": 128.0,
+   "hareket": 13.7,
+   "aciklama": "St. Patrick's Cathedral New York",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1634.5,
+   "son": 1711.5,
+   "kare": "prelude1942/01634.5.jpg",
+   "parlaklik": 77.9,
+   "hareket": 36.9,
+   "aciklama": "Amerikanische Schulkinder",
+   "etiketler": [
+    "kinder",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1712.5,
+   "son": 1713.0,
+   "kare": "prelude1942/01712.5.jpg",
+   "parlaklik": 11.1,
+   "hareket": 16.0,
+   "aciklama": "Tafel mit Zahlen",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1714.0,
+   "son": 1716.0,
+   "kare": "prelude1942/01714.0.jpg",
+   "parlaklik": 83.4,
+   "hareket": 9.5,
+   "aciklama": "Moderner Bau mit Spielplatz, USA",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1717.0,
+   "son": 1718.5,
+   "kare": "prelude1942/01717.0.jpg",
+   "parlaklik": 110.1,
+   "hareket": 17.7,
+   "aciklama": "Kind spielt im Wasser",
+   "etiketler": [
+    "kinder",
+    "freizeit",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1719.5,
+   "son": 1727.5,
+   "kare": "prelude1942/01719.5.jpg",
+   "parlaklik": 67.5,
+   "hareket": 26.5,
+   "aciklama": "Kinder rennen auf Spielplatz",
+   "etiketler": [
+    "kinder",
+    "freizeit",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1728.5,
+   "son": 1742.0,
+   "kare": "prelude1942/01728.5.jpg",
+   "parlaklik": 64.1,
+   "hareket": 27.1,
+   "aciklama": "Badegäste am Strand, USA",
+   "etiketler": [
+    "freizeit",
+    "ausland",
+    "see"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1743.0,
+   "son": 1769.0,
+   "kare": "prelude1942/01743.0.jpg",
+   "parlaklik": 80.5,
+   "hareket": 23.6,
+   "aciklama": "Menschen liegen am Strand",
+   "etiketler": [
+    "freizeit",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1770.0,
+   "son": 1783.5,
+   "kare": "prelude1942/01770.0.jpg",
+   "parlaklik": 45.2,
+   "hareket": 17.3,
+   "aciklama": "Uniformierte Formation mit Fahnen",
+   "etiketler": [
+    "aufmarsch",
+    "nazi",
+    "fahne",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Bayraklı üniformalı düzen; Reichsparteitag filmi / NS-Wochenschau"
+  },
+  {
+   "bas": 1784.5,
+   "son": 1785.5,
+   "kare": "prelude1942/01784.5.jpg",
+   "parlaklik": 88.4,
+   "hareket": 23.5,
+   "aciklama": "Hitler lacht, Nahaufnahme",
+   "etiketler": [
+    "hitler",
+    "nahaufnahme",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Hitler gülüyor yakın çekim; NS-Wochenschau olabilir"
+  },
+  {
+   "bas": 1786.5,
+   "son": 1812.0,
+   "kare": "prelude1942/01786.5.jpg",
+   "parlaklik": 79.2,
+   "hareket": 29.0,
+   "aciklama": "Pferd mit Kranz vor Spalier",
+   "etiketler": [
+    "strasse",
+    "soldaten",
+    "menschenmenge"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Land unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Çelenkli at ve sıra halinde askerler, tören; NS-Wochenschau olabilir"
+  },
+  {
+   "bas": 1813.0,
+   "son": 1838.0,
+   "kare": "prelude1942/01813.0.jpg",
+   "parlaklik": 50.2,
+   "hareket": 18.5,
+   "aciklama": "Hitler spricht im Profil",
+   "etiketler": [
+    "hitler",
+    "rede",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler konuşması; Parteitag filmi / NS-Wochenschau"
+  },
+  {
+   "bas": 1839.5,
+   "son": 1840.5,
+   "kare": "prelude1942/01839.5.jpg",
+   "parlaklik": 48.1,
+   "hareket": 10.0,
+   "aciklama": "Göring mit Namenseinblendung",
+   "etiketler": [
+    "politiker",
+    "nazi",
+    "text"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "Texteinblendung",
+   "propaganda": "evet",
+   "propaganda_neden": "Göring, Parteitag; Triumph des Willens 1934"
+  },
+  {
+   "bas": 1841.5,
+   "son": 1870.0,
+   "kare": "prelude1942/01841.5.jpg",
+   "parlaklik": 37.8,
+   "hareket": 20.7,
+   "aciklama": "Dietrich mit Namenseinblendung",
+   "etiketler": [
+    "politiker",
+    "nazi",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Texteinblendung",
+   "propaganda": "evet",
+   "propaganda_neden": "Otto Dietrich konuşması, Parteitag 1934; Triumph des Willens 1934"
+  },
+  {
+   "bas": 1871.0,
+   "son": 1881.0,
+   "kare": "prelude1942/01871.0.jpg",
+   "parlaklik": 71.3,
+   "hareket": 44.8,
+   "aciklama": "Wandparole Impero Romano",
+   "etiketler": [
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1882.0,
+   "son": 1886.5,
+   "kare": "prelude1942/01882.0.jpg",
+   "parlaklik": 127.4,
+   "hareket": 40.6,
+   "aciklama": "Spruchband: Heute gehört uns Deutschland",
+   "etiketler": [
+    "plakat",
+    "text",
+    "nazi",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "'Heute gehört uns Deutschland' pankartı; NS filmi ya da ABD çekimi olabilir"
+  },
+  {
+   "bas": 1887.5,
+   "son": 1898.5,
+   "kare": "prelude1942/01887.5.jpg",
+   "parlaklik": 62.9,
+   "hareket": 27.3,
+   "aciklama": "Uniformierter mit Gruß, dunkel",
+   "etiketler": [
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "dunkel, Land unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Selam veren üniformalı, karanlık; NS-Wochenschau olabilir"
+  },
+  {
+   "bas": 1899.5,
+   "son": 1901.0,
+   "kare": "prelude1942/01899.5.jpg",
+   "parlaklik": 27.9,
+   "hareket": 14.7,
+   "aciklama": "Japanische Offiziere bei Unterzeichnung",
+   "etiketler": [
+    "ausland",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1902.0,
+   "son": 1970.5,
+   "kare": "prelude1942/01902.0.jpg",
+   "parlaklik": 43.8,
+   "hareket": 8.2,
+   "aciklama": "Animierte Karte Europa und Afrika",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1972.0,
+   "son": 1976.5,
+   "kare": "prelude1942/01972.0.jpg",
+   "parlaklik": 67.2,
+   "hareket": 5.3,
+   "aciklama": "Texttafel Tanaka-Memorandum",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 1977.5,
+   "son": 2067.0,
+   "kare": "prelude1942/01977.5.jpg",
+   "parlaklik": 42.2,
+   "hareket": 6.6,
+   "aciklama": "Animierte Eurasienkarte",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2068.0,
+   "son": 2077.5,
+   "kare": "prelude1942/02068.0.jpg",
+   "parlaklik": 166.4,
+   "hareket": 8.0,
+   "aciklama": "Admiral Yamamoto mit Einblendung",
+   "etiketler": [
+    "ausland",
+    "militaer",
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2078.5,
+   "son": 2088.0,
+   "kare": "prelude1942/02078.5.jpg",
+   "parlaklik": 177.8,
+   "hareket": 7.2,
+   "aciklama": "Admiral Yamamoto im Profil",
+   "etiketler": [
+    "ausland",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2089.0,
+   "son": 2089.5,
+   "kare": "prelude1942/02089.0.jpg",
+   "parlaklik": 31.6,
+   "hareket": 7.9,
+   "aciklama": "Japanische Matrosen",
+   "etiketler": [
+    "ausland",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2090.5,
+   "son": 2094.5,
+   "kare": "prelude1942/02090.5.jpg",
+   "parlaklik": 176.9,
+   "hareket": 7.3,
+   "aciklama": "Admiral Yamamoto im Profil",
+   "etiketler": [
+    "ausland",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2095.5,
+   "son": 2096.5,
+   "kare": "prelude1942/02095.5.jpg",
+   "parlaklik": 142.0,
+   "hareket": 4.0,
+   "aciklama": "Washington mit Kapitol",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2097.5,
+   "son": 2111.5,
+   "kare": "prelude1942/02097.5.jpg",
+   "parlaklik": 125.0,
+   "hareket": 13.1,
+   "aciklama": "Überblendung Kapitol",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2112.5,
+   "son": 2129.0,
+   "kare": "prelude1942/02112.5.jpg",
+   "parlaklik": 104.8,
+   "hareket": 10.4,
+   "aciklama": "Animierter Globus mit Deutschland",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2130.0,
+   "son": 2192.0,
+   "kare": "prelude1942/02130.0.jpg",
+   "parlaklik": 106.3,
+   "hareket": 26.4,
+   "aciklama": "Uniformierte im Dunkeln",
+   "etiketler": [
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "dunkel, Land unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Karanlıkta üniformalılar; Wochenschau olabilir"
+  },
+  {
+   "bas": 2193.0,
+   "son": 2247.5,
+   "kare": "prelude1942/02193.0.jpg",
+   "parlaklik": 48.0,
+   "hareket": 21.5,
+   "aciklama": "Montage mit Funkturm",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2248.5,
+   "son": 2263.5,
+   "kare": "prelude1942/02248.5.jpg",
+   "parlaklik": 65.2,
+   "hareket": 30.6,
+   "aciklama": "Überblendung Panzerparade",
+   "etiketler": [
+    "militaer",
+    "aufmarsch"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Überblendung",
+   "propaganda": "supheli",
+   "propaganda_neden": "Tank geçidi bindirmesi; NS-Wochenschau / Parteitag Wehrmacht günü"
+  },
+  {
+   "bas": 2264.5,
+   "son": 2266.5,
+   "kare": "prelude1942/02264.5.jpg",
+   "parlaklik": 166.2,
+   "hareket": 7.2,
+   "aciklama": "Flugzeuge über Fahnenreihe",
+   "etiketler": [
+    "militaer",
+    "fahne"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Land unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Bayrak sırası üstünde uçaklar; Parteitag Luftwaffe gösterisi olabilir"
+  },
+  {
+   "bas": 2267.5,
+   "son": 2283.0,
+   "kare": "prelude1942/02267.5.jpg",
+   "parlaklik": 57.8,
+   "hareket": 37.3,
+   "aciklama": "Panzer mit Soldaten",
+   "etiketler": [
+    "militaer",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Land unklar",
+   "propaganda": "supheli",
+   "propaganda_neden": "Askerli tanklar; NS-Wochenschau olabilir (ülke belirsiz)"
+  },
+  {
+   "bas": 2284.0,
+   "son": 2287.0,
+   "kare": "prelude1942/02284.0.jpg",
+   "parlaklik": 126.2,
+   "hareket": 15.8,
+   "aciklama": "Zeitung: Roosevelt Kriegshaushalt",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2288.0,
+   "son": 2291.0,
+   "kare": "prelude1942/02288.0.jpg",
+   "parlaklik": 113.5,
+   "hareket": 10.6,
+   "aciklama": "Zeitung: Victory Cost 120 Billions",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2292.0,
+   "son": 2301.0,
+   "kare": "prelude1942/02292.0.jpg",
+   "parlaklik": 67.5,
+   "hareket": 19.7,
+   "aciklama": "Geschütz wird gezogen, Japan",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2302.0,
+   "son": 2329.5,
+   "kare": "prelude1942/02302.0.jpg",
+   "parlaklik": 96.5,
+   "hareket": 13.6,
+   "aciklama": "Texttafel 18. September 1931",
+   "etiketler": [
+    "text",
+    "zwischentitel"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2330.5,
+   "son": 2336.5,
+   "kare": "prelude1942/02330.5.jpg",
+   "parlaklik": 139.4,
+   "hareket": 6.0,
+   "aciklama": "Animierte Pazifikkarte",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2337.5,
+   "son": 2367.0,
+   "kare": "prelude1942/02337.5.jpg",
+   "parlaklik": 162.1,
+   "hareket": 8.7,
+   "aciklama": "Animierte Karte Mandschurei",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2368.0,
+   "son": 2379.5,
+   "kare": "prelude1942/02368.0.jpg",
+   "parlaklik": 44.2,
+   "hareket": 25.9,
+   "aciklama": "Trümmer, Mukden-Zwischenfall",
+   "etiketler": [
+    "ruinen",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2380.5,
+   "son": 2382.0,
+   "kare": "prelude1942/02380.5.jpg",
+   "parlaklik": 98.1,
+   "hareket": 21.3,
+   "aciklama": "Japanische Flagge",
+   "etiketler": [
+    "fahne",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2383.5,
+   "son": 2389.5,
+   "kare": "prelude1942/02383.5.jpg",
+   "parlaklik": 93.6,
+   "hareket": 29.1,
+   "aciklama": "Japanische Artillerie im Feld",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2390.5,
+   "son": 2400.5,
+   "kare": "prelude1942/02390.5.jpg",
+   "parlaklik": 92.8,
+   "hareket": 33.2,
+   "aciklama": "Japanische Soldaten im Angriff",
+   "etiketler": [
+    "krieg",
+    "ausland",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1930-1933",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2401.5,
+   "son": 2410.0,
+   "kare": "prelude1942/02401.5.jpg",
+   "parlaklik": 85.3,
+   "hareket": 25.9,
+   "aciklama": "Japanische Soldaten mit Helmen",
+   "etiketler": [
+    "krieg",
+    "ausland",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2411.0,
+   "son": 2422.5,
+   "kare": "prelude1942/02411.0.jpg",
+   "parlaklik": 124.8,
+   "hareket": 8.9,
+   "aciklama": "Animierte Karte Mandschurei",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2423.5,
+   "son": 2426.5,
+   "kare": "prelude1942/02423.5.jpg",
+   "parlaklik": 123.9,
+   "hareket": 6.5,
+   "aciklama": "Puyi in Uniform",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2427.5,
+   "son": 2438.5,
+   "kare": "prelude1942/02427.5.jpg",
+   "parlaklik": 49.8,
+   "hareket": 28.1,
+   "aciklama": "Flagge Mandschukuo",
+   "etiketler": [
+    "fahne",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2439.5,
+   "son": 2444.0,
+   "kare": "prelude1942/02439.5.jpg",
+   "parlaklik": 17.2,
+   "hareket": 4.3,
+   "aciklama": "Mann am Rednerpult, USA",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2445.0,
+   "son": 2452.0,
+   "kare": "prelude1942/02445.0.jpg",
+   "parlaklik": 20.1,
+   "hareket": 2.9,
+   "aciklama": "Männer vor Mikrofon, Senderlogo",
+   "etiketler": [
+    "ausland",
+    "politiker"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "Logo",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2453.0,
+   "son": 2475.5,
+   "kare": "prelude1942/02453.0.jpg",
+   "parlaklik": 96.4,
+   "hareket": 18.9,
+   "aciklama": "Henry Stimson vor Karte",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2477.0,
+   "son": 2479.0,
+   "kare": "prelude1942/02477.0.jpg",
+   "parlaklik": 125.1,
+   "hareket": 8.9,
+   "aciklama": "Genfer See mit Völkerbundpalast",
+   "etiketler": [
+    "see",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2480.0,
+   "son": 2480.5,
+   "kare": "prelude1942/02480.0.jpg",
+   "parlaklik": 92.4,
+   "hareket": 8.3,
+   "aciklama": "Völkerbundsitzung",
+   "etiketler": [
+    "parlament",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2481.5,
+   "son": 2526.0,
+   "kare": "prelude1942/02481.5.jpg",
+   "parlaklik": 103.0,
+   "hareket": 14.5,
+   "aciklama": "Völkerbundsitzung, Delegierte",
+   "etiketler": [
+    "parlament",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2527.0,
+   "son": 2547.5,
+   "kare": "prelude1942/02527.0.jpg",
+   "parlaklik": 62.3,
+   "hareket": 23.5,
+   "aciklama": "Delegierte in Versammlung",
+   "etiketler": [
+    "parlament",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2548.5,
+   "son": 2555.0,
+   "kare": "prelude1942/02548.5.jpg",
+   "parlaklik": 56.3,
+   "hareket": 11.4,
+   "aciklama": "Japanische Diplomaten",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2556.0,
+   "son": 2558.0,
+   "kare": "prelude1942/02556.0.jpg",
+   "parlaklik": 149.7,
+   "hareket": 17.7,
+   "aciklama": "Pferdegespanne in China",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2559.0,
+   "son": 2564.5,
+   "kare": "prelude1942/02559.0.jpg",
+   "parlaklik": 34.5,
+   "hareket": 20.1,
+   "aciklama": "Menschenmenge in China",
+   "etiketler": [
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2565.5,
+   "son": 2573.5,
+   "kare": "prelude1942/02565.5.jpg",
+   "parlaklik": 107.1,
+   "hareket": 40.9,
+   "aciklama": "Soldaten im Gefecht",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2574.5,
+   "son": 2578.0,
+   "kare": "prelude1942/02574.5.jpg",
+   "parlaklik": 145.3,
+   "hareket": 5.2,
+   "aciklama": "Animierte Pazifikkarte",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2579.0,
+   "son": 2593.0,
+   "kare": "prelude1942/02579.0.jpg",
+   "parlaklik": 120.6,
+   "hareket": 23.1,
+   "aciklama": "Buch Tanaka Memorial",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2594.0,
+   "son": 2601.0,
+   "kare": "prelude1942/02594.0.jpg",
+   "parlaklik": 46.6,
+   "hareket": 15.5,
+   "aciklama": "Animierte Karte Shanghai",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2602.0,
+   "son": 2605.0,
+   "kare": "prelude1942/02602.0.jpg",
+   "parlaklik": 87.1,
+   "hareket": 23.5,
+   "aciklama": "Japanischer Marineoffizier mit Fernglas",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2606.0,
+   "son": 2617.0,
+   "kare": "prelude1942/02606.0.jpg",
+   "parlaklik": 91.6,
+   "hareket": 29.0,
+   "aciklama": "Explosion, Rauchwolke",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2618.0,
+   "son": 2627.0,
+   "kare": "prelude1942/02618.0.jpg",
+   "parlaklik": 113.8,
+   "hareket": 27.8,
+   "aciklama": "Meer mit Kriegsschiff",
+   "etiketler": [
+    "schiff",
+    "ausland",
+    "krieg"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2628.0,
+   "son": 2628.0,
+   "kare": "prelude1942/02628.0.jpg",
+   "parlaklik": 177.4,
+   "hareket": 14.1,
+   "aciklama": "Himmel mit Flugzeugen",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2629.0,
+   "son": 2631.5,
+   "kare": "prelude1942/02629.0.jpg",
+   "parlaklik": 110.4,
+   "hareket": 22.0,
+   "aciklama": "Brennende Gebäude in Shanghai",
+   "etiketler": [
+    "krieg",
+    "ausland",
+    "ruinen"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2632.5,
+   "son": 2689.0,
+   "kare": "prelude1942/02632.5.jpg",
+   "parlaklik": 98.1,
+   "hareket": 40.5,
+   "aciklama": "Toter auf dem Boden",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2690.0,
+   "son": 2691.5,
+   "kare": "prelude1942/02690.0.jpg",
+   "parlaklik": 159.7,
+   "hareket": 27.8,
+   "aciklama": "Gebäude mit Fenster",
+   "etiketler": [
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2692.5,
+   "son": 2693.0,
+   "kare": "prelude1942/02692.5.jpg",
+   "parlaklik": 20.8,
+   "hareket": 7.4,
+   "aciklama": "Dunkles Bild, Geschütz",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2694.0,
+   "son": 2716.0,
+   "kare": "prelude1942/02694.0.jpg",
+   "parlaklik": 135.5,
+   "hareket": 36.7,
+   "aciklama": "Gebäude mit japanischen Flaggen",
+   "etiketler": [
+    "fahne",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2717.0,
+   "son": 2721.5,
+   "kare": "prelude1942/02717.0.jpg",
+   "parlaklik": 151.3,
+   "hareket": 7.2,
+   "aciklama": "Animierte Karte China-Japan",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2722.5,
+   "son": 2730.0,
+   "kare": "prelude1942/02722.5.jpg",
+   "parlaklik": 65.2,
+   "hareket": 25.5,
+   "aciklama": "Japanische Kavallerie",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2731.0,
+   "son": 2742.5,
+   "kare": "prelude1942/02731.0.jpg",
+   "parlaklik": 86.5,
+   "hareket": 31.0,
+   "aciklama": "Menschen auf Straße in China",
+   "etiketler": [
+    "menschenmenge",
+    "ausland",
+    "strasse"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2743.5,
+   "son": 2754.0,
+   "kare": "prelude1942/02743.5.jpg",
+   "parlaklik": 44.3,
+   "hareket": 18.3,
+   "aciklama": "Animierte Karte",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2755.0,
+   "son": 2757.0,
+   "kare": "prelude1942/02755.0.jpg",
+   "parlaklik": 130.4,
+   "hareket": 17.8,
+   "aciklama": "Mussolini mit Stahlhelm",
+   "etiketler": [
+    "politiker",
+    "ausland",
+    "nahaufnahme"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2758.0,
+   "son": 2760.5,
+   "kare": "prelude1942/02758.0.jpg",
+   "parlaklik": 73.0,
+   "hareket": 8.0,
+   "aciklama": "Truppenaufmarsch am Kolosseum",
+   "etiketler": [
+    "aufmarsch",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2761.5,
+   "son": 2776.5,
+   "kare": "prelude1942/02761.5.jpg",
+   "parlaklik": 95.2,
+   "hareket": 19.3,
+   "aciklama": "Mussolini spricht",
+   "etiketler": [
+    "rede",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2777.5,
+   "son": 2791.0,
+   "kare": "prelude1942/02777.5.jpg",
+   "parlaklik": 52.8,
+   "hareket": 27.2,
+   "aciklama": "Äthiopier in weißer Kleidung",
+   "etiketler": [
+    "menschenmenge",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2792.0,
+   "son": 2820.0,
+   "kare": "prelude1942/02792.0.jpg",
+   "parlaklik": 159.6,
+   "hareket": 22.6,
+   "aciklama": "Italienisches Kriegsschiff",
+   "etiketler": [
+    "schiff",
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2821.0,
+   "son": 2822.5,
+   "kare": "prelude1942/02821.0.jpg",
+   "parlaklik": 98.8,
+   "hareket": 9.1,
+   "aciklama": "Schlagzeile Mussolini into Ethiopia",
+   "etiketler": [
+    "zeitung",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2823.5,
+   "son": 2831.0,
+   "kare": "prelude1942/02823.5.jpg",
+   "parlaklik": 118.9,
+   "hareket": 15.0,
+   "aciklama": "Schiff im Hafen",
+   "etiketler": [
+    "schiff",
+    "hafen",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2832.0,
+   "son": 2844.0,
+   "kare": "prelude1942/02832.0.jpg",
+   "parlaklik": 69.7,
+   "hareket": 10.6,
+   "aciklama": "Haile Selassie am Rednerpult",
+   "etiketler": [
+    "rede",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2845.0,
+   "son": 2851.5,
+   "kare": "prelude1942/02845.0.jpg",
+   "parlaklik": 54.4,
+   "hareket": 12.6,
+   "aciklama": "Völkerbund-Rednerpult",
+   "etiketler": [
+    "parlament",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2852.5,
+   "son": 2856.5,
+   "kare": "prelude1942/02852.5.jpg",
+   "parlaklik": 94.9,
+   "hareket": 12.4,
+   "aciklama": "Haile Selassie spricht im Völkerbund",
+   "etiketler": [
+    "rede",
+    "parlament",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2857.5,
+   "son": 2857.5,
+   "kare": "prelude1942/02857.5.jpg",
+   "parlaklik": 69.5,
+   "hareket": 5.2,
+   "aciklama": "Völkerbundsitzung",
+   "etiketler": [
+    "parlament",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2858.5,
+   "son": 2861.5,
+   "kare": "prelude1942/02858.5.jpg",
+   "parlaklik": 47.8,
+   "hareket": 14.4,
+   "aciklama": "Delegierte am Tisch",
+   "etiketler": [
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2862.5,
+   "son": 2919.0,
+   "kare": "prelude1942/02862.5.jpg",
+   "parlaklik": 103.7,
+   "hareket": 31.0,
+   "aciklama": "Kämpfe in Äthiopien",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2920.0,
+   "son": 2922.0,
+   "kare": "prelude1942/02920.0.jpg",
+   "parlaklik": 110.0,
+   "hareket": 23.6,
+   "aciklama": "Offiziere in Landschaft, Äthiopien",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2923.0,
+   "son": 2924.0,
+   "kare": "prelude1942/02923.0.jpg",
+   "parlaklik": 77.7,
+   "hareket": 10.8,
+   "aciklama": "Offizier mit Fernglas",
+   "etiketler": [
+    "militaer",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2925.0,
+   "son": 2926.0,
+   "kare": "prelude1942/02925.0.jpg",
+   "parlaklik": 99.9,
+   "hareket": 9.7,
+   "aciklama": "Explosionen im Gelände",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2927.0,
+   "son": 2937.5,
+   "kare": "prelude1942/02927.0.jpg",
+   "parlaklik": 107.3,
+   "hareket": 33.7,
+   "aciklama": "Sanitäter mit Trage",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2938.5,
+   "son": 2940.0,
+   "kare": "prelude1942/02938.5.jpg",
+   "parlaklik": 91.8,
+   "hareket": 7.4,
+   "aciklama": "Äthiopische Kämpfer vor Plakat",
+   "etiketler": [
+    "krieg",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2941.0,
+   "son": 2962.5,
+   "kare": "prelude1942/02941.0.jpg",
+   "parlaklik": 51.7,
+   "hareket": 9.4,
+   "aciklama": "Roosevelt vor Mikrofonen",
+   "etiketler": [
+    "politiker",
+    "rede",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2963.5,
+   "son": 2967.5,
+   "kare": "prelude1942/02963.5.jpg",
+   "parlaklik": 63.4,
+   "hareket": 4.9,
+   "aciklama": "Animierte Weltkarte",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2969.0,
+   "son": 2973.5,
+   "kare": "prelude1942/02969.0.jpg",
+   "parlaklik": 102.8,
+   "hareket": 10.5,
+   "aciklama": "Kalenderblatt Juli 1890",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2974.5,
+   "son": 2976.5,
+   "kare": "prelude1942/02974.5.jpg",
+   "parlaklik": 71.0,
+   "hareket": 7.2,
+   "aciklama": "Kalenderblatt 6. Januar",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2977.5,
+   "son": 2989.5,
+   "kare": "prelude1942/02977.5.jpg",
+   "parlaklik": 68.4,
+   "hareket": 7.2,
+   "aciklama": "Animierte Uhr",
+   "etiketler": [
+    "uhr"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2990.5,
+   "son": 2991.5,
+   "kare": "prelude1942/02990.5.jpg",
+   "parlaklik": 103.2,
+   "hareket": 14.3,
+   "aciklama": "Strohhütte, Dorf in China",
+   "etiketler": [
+    "dorf",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2992.5,
+   "son": 2995.0,
+   "kare": "prelude1942/02992.5.jpg",
+   "parlaklik": 86.0,
+   "hareket": 14.3,
+   "aciklama": "Brennende Hütten",
+   "etiketler": [
+    "krieg",
+    "ausland",
+    "dorf"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 2996.0,
+   "son": 3000.5,
+   "kare": "prelude1942/02996.0.jpg",
+   "parlaklik": 115.1,
+   "hareket": 25.0,
+   "aciklama": "Truppen vor brennendem Dorf",
+   "etiketler": [
+    "krieg",
+    "ausland",
+    "soldaten"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3001.5,
+   "son": 3007.0,
+   "kare": "prelude1942/03001.5.jpg",
+   "parlaklik": 69.8,
+   "hareket": 18.7,
+   "aciklama": "Göring und Offiziere am Kartentisch",
+   "etiketler": [
+    "politiker",
+    "nazi",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "Kriegszeit, vermutlich nach 1939",
+   "propaganda": "evet",
+   "propaganda_neden": "Göring ve subaylar harita masasında, savaş dönemi; Deutsche Wochenschau"
+  },
+  {
+   "bas": 3008.0,
+   "son": 3010.5,
+   "kare": "prelude1942/03008.0.jpg",
+   "parlaklik": 71.4,
+   "hareket": 17.6,
+   "aciklama": "Animierte Weltkarte mit Japan",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3012.5,
+   "son": 3017.0,
+   "kare": "prelude1942/03012.5.jpg",
+   "parlaklik": 70.8,
+   "hareket": 6.7,
+   "aciklama": "Animierte Weltkarte",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3018.0,
+   "son": 3024.0,
+   "kare": "prelude1942/03018.0.jpg",
+   "parlaklik": 143.1,
+   "hareket": 13.4,
+   "aciklama": "Hitler mit Hitlergruß von unten",
+   "etiketler": [
+    "hitler",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "evet",
+   "propaganda_neden": "Hitler selamı alttan çekim; NS-Wochenschau / Parteitag filmi"
+  },
+  {
+   "bas": 3025.0,
+   "son": 3028.0,
+   "kare": "prelude1942/03025.0.jpg",
+   "parlaklik": 158.4,
+   "hareket": 11.2,
+   "aciklama": "Weltkarte mit Hakenkreuzen",
+   "etiketler": [
+    "karte",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3029.0,
+   "son": 3031.0,
+   "kare": "prelude1942/03029.0.jpg",
+   "parlaklik": 40.2,
+   "hareket": 4.2,
+   "aciklama": "Montage: Hirohito, Hitler, Mussolini",
+   "etiketler": [
+    "hitler",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Hitler, Hirohito ve Mussolini montajı; Hitler planı NS-Wochenschau'dan olabilir"
+  },
+  {
+   "bas": 3032.0,
+   "son": 3074.5,
+   "kare": "prelude1942/03032.0.jpg",
+   "parlaklik": 99.7,
+   "hareket": 36.8,
+   "aciklama": "Marschkolonne Soldaten, diagonal",
+   "etiketler": [
+    "marsch",
+    "soldaten",
+    "militaer"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "vermutlich Wehrmacht, unscharf",
+   "propaganda": "evet",
+   "propaganda_neden": "Asker kolu uygun adım; NS-Wochenschau / Parteitag filmi"
+  },
+  {
+   "bas": 3075.5,
+   "son": 3077.5,
+   "kare": "prelude1942/03075.5.jpg",
+   "parlaklik": 97.6,
+   "hareket": 13.1,
+   "aciklama": "Tote am Boden",
+   "etiketler": [
+    "krieg"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3078.5,
+   "son": 3082.0,
+   "kare": "prelude1942/03078.5.jpg",
+   "parlaklik": 127.4,
+   "hareket": 9.8,
+   "aciklama": "Weltkarte mit Hakenkreuzen",
+   "etiketler": [
+    "karte",
+    "nazi"
+   ],
+   "haric": true,
+   "sembol": true,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3083.0,
+   "son": 3084.5,
+   "kare": "prelude1942/03083.0.jpg",
+   "parlaklik": 33.4,
+   "hareket": 2.9,
+   "aciklama": "Montage: Hirohito, Hitler, Mussolini",
+   "etiketler": [
+    "hitler",
+    "politiker",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "1933-1945",
+   "not": "",
+   "propaganda": "supheli",
+   "propaganda_neden": "Hitler, Hirohito ve Mussolini montajı; Hitler planı NS-Wochenschau'dan olabilir"
+  },
+  {
+   "bas": 3085.5,
+   "son": 3096.0,
+   "kare": "prelude1942/03085.5.jpg",
+   "parlaklik": 30.1,
+   "hareket": 5.4,
+   "aciklama": "Animierte Globen",
+   "etiketler": [
+    "karte"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3097.0,
+   "son": 3121.0,
+   "kare": "prelude1942/03097.0.jpg",
+   "parlaklik": 77.9,
+   "hareket": 12.9,
+   "aciklama": "Animiertes V-Zeichen",
+   "etiketler": [
+    "text"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  },
+  {
+   "bas": 3122.0,
+   "son": 3139.5,
+   "kare": "prelude1942/03122.0.jpg",
+   "parlaklik": 72.1,
+   "hareket": 12.3,
+   "aciklama": "Abspann War Activities Committee",
+   "etiketler": [
+    "zwischentitel",
+    "text",
+    "ausland"
+   ],
+   "haric": true,
+   "sembol": false,
+   "donem": "unklar",
+   "not": "",
+   "propaganda": "hayir",
+   "propaganda_neden": ""
+  }
+ ],
+ "yapimci": "U.S. War Department (Frank Capra), dağıtım War Activities Committee",
+ "kisiler": [
+  [
+   "yonetmen",
+   "Frank Capra",
+   1991
+  ],
+  [
+   "senarist",
+   "Anthony Veiller",
+   1965
+  ],
+  [
+   "senarist",
+   "Eric Knight",
+   1943
+  ],
+  [
+   "besteci",
+   "Alfred Newman",
+   1970
+  ],
+  [
+   "besteci",
+   "David Raksin",
+   2004
+  ],
+  [
+   "besteci",
+   "Hugo Friedhofer",
+   1981
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (federal eser). Almanya: belirsiz; korunursa 31.12.2074 (Raksin)",
+ "telif_notu": "Almanya planlarının çoğu 1933 sonrası Nazi propaganda görüntüsü (etiketleyici raporu) — propaganda planları dışarıda."
+}

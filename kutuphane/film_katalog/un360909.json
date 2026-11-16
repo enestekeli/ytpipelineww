@@ -1,0 +1,56 @@
+{
+ "kimlik": "1936-09-09_Terrified_Civilians_Flee_Air_Raid",
+ "yil": 1936,
+ "baslik": "Universal Newsreel: Terrified Civilians Flee Air Raid, Spain (9.9.1936)",
+ "lisans": "Public domain (Universal Newsreel, NARA)",
+ "katalog_url": "https://archive.org/download/1936-09-09_Terrified_Civilians_Flee_Air_Raid/1936-09-09_Terrified_Civilians_Flee_Air_Raid_512kb.mp4",
+ "dosya": "https://archive.org/download/1936-09-09_Terrified_Civilians_Flee_Air_Raid/1936-09-09_Terrified_Civilians_Flee_Air_Raid.mp4",
+ "yapimci": "Universal-International News (Universal Newsreel)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (haftalık haber filmi, Universal News editörleri)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (Universal bağışı, NARA; IA: publicdomain). Almanya: künyede §65(2) kişisi yok; belirsiz, düşük risk",
+ "telif_notu": "Haftalık haber filmi; konu dışı bölümler (spor, moda …) kullanılmaz.",
+ "sure": 84.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 6.5,
+   "kare": "un360909/00000.5.jpg",
+   "parlaklik": 51.3,
+   "hareket": 3.2
+  },
+  {
+   "bas": 7.5,
+   "son": 28.5,
+   "kare": "un360909/00007.5.jpg",
+   "parlaklik": 76.2,
+   "hareket": 19.6
+  },
+  {
+   "bas": 29.5,
+   "son": 44.5,
+   "kare": "un360909/00029.5.jpg",
+   "parlaklik": 83.1,
+   "hareket": 21.8
+  },
+  {
+   "bas": 46.0,
+   "son": 79.5,
+   "kare": "un360909/00046.0.jpg",
+   "parlaklik": 70.0,
+   "hareket": 22.9
+  },
+  {
+   "bas": 80.5,
+   "son": 84.0,
+   "kare": "un360909/00080.5.jpg",
+   "parlaklik": 60.9,
+   "hareket": 21.7
+  }
+ ]
+}

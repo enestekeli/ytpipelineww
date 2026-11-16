@@ -1,0 +1,147 @@
+{
+ "kimlik": "111-adc-9701",
+ "yil": 1945,
+ "baslik": "The Yalta Conference, February 1945 (U.S. Army Signal Corps)",
+ "lisans": "Public domain (U.S. Government; NARA)",
+ "katalog_url": "https://archive.org/download/111-adc-9701/111-adc-9701.mp4",
+ "dosya": "https://archive.org/download/111-adc-9701/111-adc-9701.mp4",
+ "yapimci": "U.S. Army Signal Corps (NARA RG 111)",
+ "kisiler": [
+  [
+   "yonetmen",
+   "künyede yok (Signal Corps kameramanları, resmî kayıt)",
+   null
+  ]
+ ],
+ "telif_de": "ABD'de kamu malı (17 USC §105, federal eser; NARA). Almanya: §65(2) kişisi künyede yok; düşük risk",
+ "telif_notu": "Resmî ordu çekimi; ara yazı kartları ve başka kaynaklı (Alman) planlar kullanılmaz.",
+ "sure": 409.5,
+ "planlar": [
+  {
+   "bas": 0.5,
+   "son": 2.0,
+   "kare": "yalta1945/00000.5.jpg",
+   "parlaklik": 73.6,
+   "hareket": 18.2
+  },
+  {
+   "bas": 3.0,
+   "son": 5.5,
+   "kare": "yalta1945/00003.0.jpg",
+   "parlaklik": 8.8,
+   "hareket": 5.0
+  },
+  {
+   "bas": 6.5,
+   "son": 101.5,
+   "kare": "yalta1945/00006.5.jpg",
+   "parlaklik": 76.1,
+   "hareket": 26.0
+  },
+  {
+   "bas": 102.5,
+   "son": 102.5,
+   "kare": "yalta1945/00102.5.jpg",
+   "parlaklik": 142.1,
+   "hareket": 7.4
+  },
+  {
+   "bas": 103.5,
+   "son": 103.5,
+   "kare": "yalta1945/00103.5.jpg",
+   "parlaklik": 231.2,
+   "hareket": 0.4
+  },
+  {
+   "bas": 104.5,
+   "son": 119.0,
+   "kare": "yalta1945/00104.5.jpg",
+   "parlaklik": 72.3,
+   "hareket": 20.8
+  },
+  {
+   "bas": 120.5,
+   "son": 130.0,
+   "kare": "yalta1945/00120.5.jpg",
+   "parlaklik": 92.3,
+   "hareket": 11.3
+  },
+  {
+   "bas": 131.5,
+   "son": 137.0,
+   "kare": "yalta1945/00131.5.jpg",
+   "parlaklik": 92.5,
+   "hareket": 14.2
+  },
+  {
+   "bas": 138.0,
+   "son": 138.0,
+   "kare": "yalta1945/00138.0.jpg",
+   "parlaklik": 188.3,
+   "hareket": 65.1
+  },
+  {
+   "bas": 139.0,
+   "son": 155.0,
+   "kare": "yalta1945/00139.0.jpg",
+   "parlaklik": 59.4,
+   "hareket": 9.3
+  },
+  {
+   "bas": 156.5,
+   "son": 197.5,
+   "kare": "yalta1945/00156.5.jpg",
+   "parlaklik": 60.3,
+   "hareket": 12.4
+  },
+  {
+   "bas": 198.5,
+   "son": 231.5,
+   "kare": "yalta1945/00198.5.jpg",
+   "parlaklik": 67.6,
+   "hareket": 13.4
+  },
+  {
+   "bas": 232.5,
+   "son": 277.0,
+   "kare": "yalta1945/00232.5.jpg",
+   "parlaklik": 73.3,
+   "hareket": 22.6
+  },
+  {
+   "bas": 278.5,
+   "son": 289.5,
+   "kare": "yalta1945/00278.5.jpg",
+   "parlaklik": 81.3,
+   "hareket": 12.5
+  },
+  {
+   "bas": 291.0,
+   "son": 326.5,
+   "kare": "yalta1945/00291.0.jpg",
+   "parlaklik": 68.7,
+   "hareket": 27.6
+  },
+  {
+   "bas": 327.5,
+   "son": 352.0,
+   "kare": "yalta1945/00327.5.jpg",
+   "parlaklik": 80.8,
+   "hareket": 16.2
+  },
+  {
+   "bas": 353.0,
+   "son": 395.5,
+   "kare": "yalta1945/00353.0.jpg",
+   "parlaklik": 82.1,
+   "hareket": 19.5
+  },
+  {
+   "bas": 397.0,
+   "son": 409.0,
+   "kare": "yalta1945/00397.0.jpg",
+   "parlaklik": 69.2,
+   "hareket": 24.5
+  }
+ ]
+}
