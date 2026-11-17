@@ -81,6 +81,8 @@ HIZALAMA_CIHAZ = "cpu"           # "cpu" | "cuda" (cuDNN kuruluysa)
 # Zamanlama (sn)
 PAD_ONCE, PAD_SONRA = 0.25, 0.25
 DOSYA_SURE = 3.6                # açılış dosya etiketi (sessizse); harfler ~2 sn'de oturur
+MUHUR_SURE = 3.4                # kapanış mührü (PAID) — sonraki kayıt yoksa
+MUHUR_SONRAKI_SURE = 5.4        # mühür + harflerin sonraki kayda dönüşü (2,3. sn'de başlar, ~2 sn'de oturur)
 BASLIK_SURE, SON_SURE, GECIS = 2.8, 8.0, 0.4   # SON_SURE 3.0 → 8.0 (2026-11-11, V9 denetimi: künye kartı okunmuyordu, YouTube bitiş ekranına süre)
 # Referans karşılaştırması (2026-10-26, referans_notlari/karsilastirma_*.md): kesme kelimeden önce gelir, zoom
 # plan süresinden bağımsız sabit hızdadır, planlar 1 sn altından 15 sn üstüne kadar değişir.
@@ -134,7 +136,7 @@ KIMLIKLER = {
               harita_zemin_ton=((8, 22, 26), (36, 62, 66)), varsayilan_zemin="harita",
               # 2026-11-17 kullanıcı seçimi (Motion Stil Atlası uyarlaması): açılış dosya etiketi (06 split-flap, Lora Bold),
               # bölüm kartı İsviçre ızgarası (03), harita topografya dili (15: kesikli rota, italik yer adı, koordinat)
-              acilis="dosya", baslik_duzen="izgara", harita_topo=True),
+              acilis="dosya", kapanis="muhur", baslik_duzen="izgara", harita_topo=True),
     "D": dict(ad="Crimson Pro · kiremit · kum atlas · koyu kahve ton", serif="CrimsonPro[wght].ttf",
               italik="CrimsonPro-Italic[wght].ttf", ince=500, kalin=700, vurgu=(174, 78, 46), vurgu_yazi=(246, 238, 226),
               harita=dict(kara=(226, 208, 180), kabartma=(160, 128, 96), deniz_kiyi=(140, 160, 166),

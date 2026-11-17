@@ -207,7 +207,7 @@ def yazi_orani(ogeler, cozum, adim=0.5):
             araliklar.append((b, e))
         elif tip == "harita" and (sh.get("baslik") or sh.get("yil")):
             araliklar.append((b + 0.3, e))
-        elif tip in ("baslik", "dosya"):
+        elif tip in ("baslik", "dosya", "muhur"):
             araliklar.append((b + 0.35, e))
         elif tip in ("tez", "cizelge", "alinti", "belge"):
             araliklar.append((b + min(S.sahne_olaylari(o)), e))

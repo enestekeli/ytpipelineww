@@ -99,6 +99,68 @@ def yaz(d, xy, s, f, renk, ar=0):
         d.text((x, y), c, font=fc, fill=renk); x += fc.getlength(c) + u(ar)
 
 
+class Cizim:
+    """ImageDraw yerine, opak RGBA tuvale çizerken (2026-11-18). ImageDraw RGBA tuvalde yarı saydam rengi karıştırmaz,
+    pikseli değiştirir: RGB tam renk yazılır, saydamlık `convert("RGB")`de kaybolur; yani belirme / sönme hiç görünmezdi.
+    Yarı saydam çizim, çizimin kutusu kadar ayrı bir katmana yapılıp tuvale karıştırılır. Tam opak çizim ImageDraw'a gider.
+    Saydam katmanlara (sonradan tuvale karıştırılan `ust`, `katman` …) ImageDraw ile çizmek doğrudur, oralarda gerekmez."""
+
+    def __init__(self, im):
+        self.im, self.d = im, ImageDraw.Draw(im)
+
+    def __getattr__(self, ad):
+        return getattr(self.d, ad)
+
+    @staticmethod
+    def _saydam(degerler):
+        return any(isinstance(r, tuple) and len(r) == 4 and r[3] < 255 for r in degerler)
+
+    def _katman(self, kutu, ciz):
+        x0, y0 = max(0, math.floor(kutu[0])), max(0, math.floor(kutu[1]))
+        x1, y1 = min(self.im.width, math.ceil(kutu[2])), min(self.im.height, math.ceil(kutu[3]))
+        if x1 <= x0 or y1 <= y0:
+            return
+        k = Image.new("RGBA", (x1 - x0, y1 - y0), (0, 0, 0, 0))
+        ciz(ImageDraw.Draw(k), x0, y0)
+        self.im.alpha_composite(k, (x0, y0))
+
+    def text(self, xy, s, *a, **kw):
+        if self.im.mode != "RGBA" or not self._saydam(list(a) + list(kw.values())):
+            return self.d.text(xy, s, *a, **kw)
+        bkw = {k: v for k, v in kw.items() if k in ("font", "anchor", "spacing", "align", "direction", "features",
+                                                    "language", "stroke_width", "embedded_color")}
+        b = self.d.textbbox(xy, s, *a[:1], **bkw)
+        pay = 2 + int(kw.get("stroke_width", 0))
+        self._katman((b[0] - pay, b[1] - pay, b[2] + pay, b[3] + pay),
+                     lambda kd, ox, oy: kd.text((xy[0] - ox, xy[1] - oy), s, *a, **kw))
+
+    def _sekil(self, ad, xy, a, kw):
+        if self.im.mode != "RGBA" or not self._saydam(list(a) + list(kw.values())):
+            return getattr(self.d, ad)(xy, *a, **kw)
+        duz = []
+        for v in xy:
+            duz.extend(v) if isinstance(v, (tuple, list)) else duz.append(v)
+        xs, ys = duz[0::2], duz[1::2]
+        pay = 2 + (kw.get("width") or next((v for v in a if isinstance(v, (int, float)) and not isinstance(v, bool)), 1))
+        noktalar = lambda ox, oy: [(x - ox, y - oy) for x, y in zip(xs, ys)]
+        self._katman((min(xs) - pay, min(ys) - pay, max(xs) + pay, max(ys) + pay),
+                     lambda kd, ox, oy: getattr(kd, ad)(noktalar(ox, oy), *a, **kw))
+
+    def rectangle(self, xy, *a, **kw): self._sekil("rectangle", xy, a, kw)
+    def rounded_rectangle(self, xy, *a, **kw): self._sekil("rounded_rectangle", xy, a, kw)
+    def ellipse(self, xy, *a, **kw): self._sekil("ellipse", xy, a, kw)
+    def line(self, xy, *a, **kw): self._sekil("line", xy, a, kw)
+    def polygon(self, xy, *a, **kw): self._sekil("polygon", xy, a, kw)
+    def arc(self, xy, *a, **kw): self._sekil("arc", xy, a, kw)
+    def pieslice(self, xy, *a, **kw): self._sekil("pieslice", xy, a, kw)
+    def chord(self, xy, *a, **kw): self._sekil("chord", xy, a, kw)
+
+
+def yaz_saydam(tuval, xy, s, f, renk, ar=0):
+    """Yarı saydam yazı, opak tuvale (bkz. `Cizim`)."""
+    yaz(Cizim(tuval), xy, s, f, renk, ar)
+
+
 def kapla(im, w, h):
     s = max(w / im.width, h / im.height)
     r = im.resize((max(w, round(im.width * s)), max(h, round(im.height * s))), Image.LANCZOS)
@@ -378,7 +440,7 @@ def kunye_plakasi(tuval, kunye, x, y, gecen):
     b, alt = kunye["baslik"], kunye.get("alt", "")
     tw = max(yazi_g(b, bf), yazi_g(alt, af) if alt else 0)
     h = u(54 if alt else 36)
-    d = ImageDraw.Draw(tuval)
+    d = Cizim(tuval)
     d.rectangle((x, y, x + tw + u(26), y + h), fill=(12, 11, 10, int(226 * a)))
     yaz(d, (x + u(13), y + u(6)), b, bf, (243, 239, 231, int(255 * a)))
     if alt:
@@ -454,7 +516,7 @@ def tarih_etiketi(tuval, metin, t, oge=None, oy=0):
     if a <= 0 or not metin:
         return False
     f = font(SERIF, 22, INCE)                            # 2026-11-11: 19 → 22 birim
-    d = ImageDraw.Draw(tuval)
+    d = Cizim(tuval)
     bh = u(37)
     x1 = W - u(58); x0 = x1 - yazi_g(metin, f, 0.6) - u(24)
     d.rectangle((x0, u(46) - oy, x1, u(46) - oy + bh), fill=(12, 11, 10, int(226 * a)))
@@ -785,7 +847,7 @@ def satirlar_ciz(tuval, oge, t, oy, kart):
     if bitis > 0:
         leke = leke.copy(); leke.putalpha(leke.getchannel("A").point(lambda v: int(v * (1 - bitis))))
     tuval.alpha_composite(leke, (int(x - u(70)), int(y_ust - u(55))))
-    d = ImageDraw.Draw(tuval)
+    d = Cizim(tuval)
     for i, (s, a) in enumerate(satirlar):
         yaz(d, (x + u(2), y_ust + i * adim + u(2)), s, f, (0, 0, 0, int(120 * a)))
         yaz(d, (x, y_ust + i * adim), s, f, (246, 242, 234, int(255 * a)))
@@ -827,7 +889,7 @@ def buyuk_yazi_ciz(tuval, oge, t, oy, kart):
         katman = katman.filter(ImageFilter.GaussianBlur(u(6) * (1 - p)))
     tuval.alpha_composite(katman, (int(cx - katman.width / 2), int(cy - katman.height / 2 - (u(16) if alt else 0))))
     if alt:
-        d = ImageDraw.Draw(tuval)
+        d = Cizim(tuval)
         aa = k01((t - t0 - 0.3) / 0.4) * a
         for dx, dy in ((-1.5, 0), (1.5, 0), (0, -1.5), (0, 1.5), (1.2, 1.8), (2.2, 2.6)):
             yaz(d, (cx - aw / 2 + u(dx), cy + f.size * 0.55 + u(dy)), alt, af, (10, 9, 8, int(215 * aa)))
@@ -1572,7 +1634,7 @@ def harita(oge, t):
             cikis.alpha_composite(plaka)
     else:
         cikis.alpha_composite(GOLGE)
-    d = ImageDraw.Draw(cikis)
+    d = Cizim(cikis)
     for dx, dy in ((u(2), u(2)), (u(1), u(1))):              # kar/açık zeminde okunsun diye yumuşak koyu gölge
         yaz(d, (u(60) + dx, u(42) + dy), buyuk(sh.get("yil", "")), font(SANS_KALIN, 23), (0, 0, 0, int(120 * a)), 3)
         yaz(d, (u(60) + dx, u(66) + dy), sh.get("baslik", ""), font(SERIF, 32, KALIN), (0, 0, 0, int(140 * a)))
@@ -1641,7 +1703,7 @@ def grafik(oge, t):
     sh = oge["sahne"]
     if sh.get("tur") == "cizgi":
         return _cizgi_grafik(oge, t)
-    tuval = _grafik_zemin().copy(); d = ImageDraw.Draw(tuval)
+    tuval = _grafik_zemin().copy(); d = Cizim(tuval)
     a = k01(t / 0.5)
     yaz(d, (u(70), u(62)), buyuk(sh.get("ust", "")), font(SANS, 18), (*ACIK_VURGU, int(255 * a)), 3)
     yaz(d, (u(70), u(82)), sh["baslik"], font(SERIF, 38, KALIN), (240, 238, 232, int(255 * a)))
@@ -1736,7 +1798,7 @@ def rakam(oge, t):
     for i, (cx, cy, aci) in enumerate(yerler):
         kb = kart_dusur(tuval, medya(oge, i)["yol"], 400, 270, aci, cx, cy, t - 0.15 - 0.45 * i, krem)
         ch = kb[1] if kb else ch
-    d = ImageDraw.Draw(tuval)
+    d = Cizim(tuval)
     if sh.get("kaynak") and t > 1.0 and yerler:
         cx, cy, _ = yerler[-1]
         kunye_plakasi(tuval, dict(baslik=sh["kaynak"],
@@ -1929,7 +1991,8 @@ def _baslik_izgara(oge, t):
 
 # --- açılış dosya etiketi (Motion Stil Atlası 06 split-flap; kullanıcı seçimi 2026-11-17: zemin "soluk harita", haritasız
 # konuda fildişi dosya kâğıdı; hücre yazısı Lora Bold). Harfler soldan sağa sırayla, saniyede 17 rastgele çevirmeyle oturur.
-DOSYA_ETIKET = {"en": ("FILE", "DATE", "PLACE"), "tr": ("DOSYA", "TARİH", "YER"), "de": ("AKTE", "DATUM", "ORT")}
+# Seri biçimi "defter + kayıt" (2026-11-18, War Footing): her savaş bir defter (alt satır), her video o defterde bir kayıt
+DOSYA_ETIKET = {"en": ("ENTRY", "DATE", "PLACE"), "tr": ("KAYIT", "TARİH", "YER"), "de": ("EINTRAG", "DATUM", "ORT")}
 FLAP_HARF = "ABCDEFGHIJKLMNOPRSTUVWXYZ0123456789"
 FLAP_W, FLAP_H, FLAP_ARA = 48, 68, 5                          # tasarım birimi
 
@@ -1964,20 +2027,32 @@ def _flap_hucre(ch, kagit=False, olcek=1.0):
     return im
 
 
-def dosya_zamanlari(oge):
-    """Her hücrenin oturma anı (sahne içi sn), yerleşim sırasıyla."""
-    sh = oge["sahne"]
+def _dosya_zaman(sh):
     n = len(str(sh.get("dosya", ""))) + len(str(sh.get("tarih", ""))) + len(str(sh.get("yer", "")))
     adim = min(0.055, 1.6 / max(1, n))
     return [0.35 + adim * g for g in range(n)]
 
 
-def dosya(oge, t):
-    sh = oge["sahne"]
+def dosya_zamanlari(oge):
+    """Her hücrenin oturma anı (sahne içi sn), yerleşim sırasıyla."""
+    return _dosya_zaman(oge["sahne"])
+
+
+def _dosya_zemini(oge):
     zt = zemin_turu(oge)
     kagit = not zt.startswith("harita:")                     # haritasız konuda fildişi dosya kâğıdı
-    tuval = zemin("krem" if kagit else zt).convert("RGBA")
-    d = ImageDraw.Draw(tuval)
+    return zemin("krem" if kagit else zt).convert("RGBA"), kagit
+
+
+def dosya(oge, t):
+    tuval, kagit = _dosya_zemini(oge)
+    _dosya_blok(tuval, oge["sahne"], t, kagit)
+    return tuval
+
+
+def _dosya_blok(tuval, sh, t, kagit, alt_alfa=1.0):
+    """Split-flap kayıt bloğu (kayıt no + tarih / yer + defter satırı); t: bloğun kendi saati (sn).
+    Bloğun sol kenarını (çıktı pikseli değil, tasarım birimi) döndürür."""
     et = DOSYA_ETIKET.get(CTX.get("dil", "en"), DOSYA_ETIKET["en"])
     satirlar = [[(et[0], buyuk(str(sh.get("dosya", "")))), (et[1], buyuk(str(sh.get("tarih", ""))))],
                 [(et[2], buyuk(str(sh.get("yer", ""))))]]
@@ -1986,7 +2061,7 @@ def dosya(oge, t):
     olcek = min(1.0, 1120 / max(genis + [1]))
     adim *= olcek
     x0 = (1280 - max(genis) * olcek) / 2
-    ts = dosya_zamanlari(oge)
+    ts = _dosya_zaman(sh)
     renk_et = (KIRMIZI if kagit else ACIK_VURGU)
     a = k01(t / 0.25)
     g, ys = 0, (262, 412)                                   # blok dikeyde ortalı (tasarım birimi)
@@ -1994,7 +2069,7 @@ def dosya(oge, t):
         x = x0
         for ad, metin in satir:
             if metin:
-                yaz(d, (u(x + 2), u(ys[si] - 34)), ad, font(SANS, 20), (*renk_et, int(255 * a)), 2)
+                yaz_saydam(tuval, (u(x + 2), u(ys[si] - 34)), ad, font(SANS, 20), (*renk_et, int(255 * a)), 2)
             for ch in metin:
                 if t < 0.15:
                     goster = " "
@@ -2006,9 +2081,80 @@ def dosya(oge, t):
                 x += adim; g += 1
             x += 2 * adim
     if sh.get("alt"):
-        p = k01((t - (ts[-1] if ts else 0.5) - 0.2) / 0.4)
+        p = k01((t - (ts[-1] if ts else 0.5) - 0.2) / 0.4) * alt_alfa
         f = font(ITALIK, 30, 400)
-        yaz(d, (u(x0), u(530)), sh["alt"], f, ((40, 44, 48) if kagit else (240, 236, 226)) + (int(255 * p),))
+        yaz_saydam(tuval, (u(x0), u(530)), sh["alt"], f, ((40, 44, 48) if kagit else (240, 236, 226)) + (int(255 * p),))
+    return x0
+
+
+# --- kapanış mührü (2026-11-18, War Footing imzası C): açılıştaki kayıt kartı geri gelir, üstüne "PAID" mührü basılır
+# + italik "Paid by: …" satırı (her videoda yeni); `sonraki` verilmişse harfler dönerek bir sonraki kayda çevrilir.
+MUHUR_ETIKET = {"en": ("PAID", "ENTRY {} · CLOSED", "Paid by: {}", "Next entry"),
+                "tr": ("ÖDENDİ", "KAYIT {} · KAPANDI", "Ödeyen: {}", "Sıradaki kayıt"),
+                "de": ("BEZAHLT", "EINTRAG {} · GESCHLOSSEN", "Bezahlt von: {}", "Nächster Eintrag")}
+MUHUR_BAS, MUHUR_GECIS = 0.45, 2.3                        # mührün indiği an / sonraki kayda dönüş anı (sahne içi sn)
+MUHUR_X = 1040                                            # mührün yatay merkezi (tasarım birimi)
+
+
+@lru_cache(8)
+def _damga(ust, alt, renk, olcek=1.0):
+    w, h = ui(430 * olcek), ui(168 * olcek)
+    m = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(m)
+    r = (*renk, 235)
+    d.rounded_rectangle((ui(4 * olcek), ui(4 * olcek), w - ui(4 * olcek), h - ui(4 * olcek)), ui(12 * olcek), outline=r,
+                        width=max(2, ui(6 * olcek)))
+    d.rounded_rectangle((ui(16 * olcek), ui(16 * olcek), w - ui(16 * olcek), h - ui(16 * olcek)), ui(7 * olcek), outline=r,
+                        width=max(1, ui(2 * olcek)))
+    boy = 80 * olcek                                        # uzun dilde ("BEZAHLT") mühre sığana dek küçülür
+    while yazi_g(ust, font(SERIF, boy, 700)) > w - ui(60 * olcek) and boy > 30:
+        boy = round(boy * 0.92, 1)
+    fu = font(SERIF, boy, 700)
+    d.text((w / 2, ui(74 * olcek)), ust, font=fu, fill=r, anchor="mm")
+    fa = font(SANS, 25 * olcek)
+    d.text((w / 2, ui(132 * olcek)), alt, font=fa, fill=r, anchor="mm")
+    rng = np.random.default_rng(3)                          # mürekkep düzensizliği (sabit tohum: kareden kareye aynı)
+    a = np.asarray(m).copy()
+    dolu = a[..., 3] > 0
+    a[..., 3] = np.where(dolu & (rng.random(dolu.shape) < 0.22), (a[..., 3] * rng.uniform(0.25, 0.8, dolu.shape)).astype(np.uint8),
+                         a[..., 3])
+    return Image.fromarray(a).rotate(-9, expand=True, resample=Image.BICUBIC)
+
+
+def muhur(oge, t):
+    sh = oge["sahne"]
+    dil = CTX.get("dil", "en")
+    et = MUHUR_ETIKET.get(dil, MUHUR_ETIKET["en"])
+    tuval, kagit = _dosya_zemini(oge)
+    sonraki = sh.get("sonraki")
+    tg = MUHUR_GECIS if sonraki else None
+    if tg is not None and t >= tg:                          # harfler sonraki kayda döner
+        yeni = dict(sonraki)
+        if not yeni.get("alt"):
+            parca = [x.strip() for x in (sh.get("alt") or "").split(" · ") if x.strip()]
+            # numaralı defterde "Book II"; numarasız defterde ("Book · The Spice Wars") defterin adı
+            defter = (parca[0] if len(parca[0].split()) > 1 or len(parca) == 1 else parca[1]) if parca else ""
+            yeni["alt"] = et[3] + (f" · {defter}" if defter else "")
+        _dosya_blok(tuval, yeni, t - tg + 0.15, kagit)
+        return tuval
+    sonme = 1.0 - (k01((t - (tg - 0.35)) / 0.3) if tg else 0.0)
+    x0 = _dosya_blok(tuval, sh, 99.0, kagit, alt_alfa=sonme)
+    p = k01((t - MUHUR_BAS) / 0.12)
+    if p > 0:
+        renk = KIRMIZI if kagit else ACIK_VURGU
+        dm = _damga(et[0], et[1].format(sh.get("dosya", "")), renk, 0.9).copy()
+        olc = 1.22 - 0.22 * p                               # damga yukarıdan iner, iz bırakır
+        if olc != 1.0:
+            dm = dm.resize((max(1, int(dm.width * olc)), max(1, int(dm.height * olc))), Image.BICUBIC)
+        al = dm.getchannel("A").point(lambda v: int(v * p * sonme))
+        dm.putalpha(al)
+        cx, cy = u(MUHUR_X), u(592)                         # yer satırının sağ altı: hücrelerin üstüne binmez
+        tuval.alpha_composite(dm, (int(cx - dm.width / 2), int(cy - dm.height / 2)))
+    if sh.get("odeyen"):
+        q = k01((t - MUHUR_BAS - 0.45) / 0.4) * sonme
+        s = et[2].format(sh["odeyen"])                       # defter satırının altında, aynı hizada
+        f = _sigdir_font(ITALIK, 32, 400, [s], u(MUHUR_X - 225) - u(x0))   # mühre değmesin
+        yaz_saydam(tuval, (u(x0), u(578)), s, f, ((40, 44, 48) if kagit else (240, 236, 226)) + (int(255 * q),))
     return tuval
 
 
@@ -2054,7 +2200,7 @@ def tez(oge, t):
     s2 = _tez_satirlari(sh["satir2"], boy)[1] if sh.get("satir2") else []
     ad = u(boy * 1.32)                                    # satır aralığı
     y = H / 2 - (len(s1) + len(s2)) * ad / 2 - u(4)
-    d = ImageDraw.Draw(tuval)
+    d = Cizim(tuval)
     a1 = yumusak_cik((t - t1) / 0.45)
     for s in s1:
         if a1 > 0:
@@ -2099,7 +2245,7 @@ def _not_sprite(ust, metin, aci, tohum):
     n = gurultu(w, h, tohum, ((6, 4, 1.0), (40, 22, .4), (160, 90, .2)))
     b = 226 + 20 * (n - 0.5)
     kag = Image.fromarray(np.clip(np.stack([b, b * 0.972, b * 0.9], -1), 0, 255).astype(np.uint8)).convert("RGBA")
-    d = ImageDraw.Draw(kag)
+    d = Cizim(kag)
     d.rectangle((0, 0, w - 1, h - 1), outline=(150, 140, 120, 120), width=ui(1))
     fy, fm = font(DAKTILO, 46), font(DAKTILO, 30)
     satirlar = _satir_bol(buyuk(metin), fm, w - u(40))[:3]
@@ -2240,7 +2386,7 @@ def alinti(oge, t):
     gen = 1280 - x0 - 130
     if fotolu:
         kart_dusur(tuval, medya(oge, 0)["yol"], 340, 450, -2.5, 255, 350, t - 0.2)
-    d = ImageDraw.Draw(tuval)
+    d = Cizim(tuval)
     bas, bit = alinti_zamanlari(oge)
     f, satirlar, boy = _alinti_satirlari("“" + sh["soz"].strip("“”\"") + "”", gen)
     ad = boy * 1.42
@@ -2321,7 +2467,7 @@ def belge(oge, t):
     tuval = zemin(zemin_turu(oge)).convert("RGBA")
     w, h = ui(BELGE_W), ui(BELGE_H)
     kag = _belge_kagit(zlib.crc32(sh["id"].encode()) & 0xFFFF).copy()
-    d = ImageDraw.Draw(kag)
+    d = Cizim(kag)
     d.rectangle((0, 0, w - 1, h - 1), outline=(150, 140, 120, 130), width=ui(1))
     sol, sag = u(54), w - u(54)
     y = u(40)
@@ -2410,7 +2556,7 @@ def cizgi_zamanlari(oge):
 
 def _cizgi_grafik(oge, t):
     sh = oge["sahne"]
-    tuval = _grafik_zemin().copy(); d = ImageDraw.Draw(tuval)
+    tuval = _grafik_zemin().copy(); d = Cizim(tuval)
     a = k01(t / 0.5)
     yaz(d, (u(70), u(62)), buyuk(sh.get("ust", "")), font(SANS, 18), (*ACIK_VURGU, int(255 * a)), 3)
     yaz(d, (u(70), u(82)), sh["baslik"], font(SERIF, 38, KALIN), (240, 238, 232, int(255 * a)))
@@ -2436,7 +2582,7 @@ def _cizgi_grafik(oge, t):
     if len(cizili) > 1:
         alan = Image.new("RGBA", tuval.size, (0, 0, 0, 0))
         ImageDraw.Draw(alan).polygon(cizili + [(cizili[-1][0], u(yb)), (cizili[0][0], u(yb))], fill=(*ACIK_VURGU, 34))
-        tuval.alpha_composite(alan); d = ImageDraw.Draw(tuval)
+        tuval.alpha_composite(alan); d = Cizim(tuval)
         d.line(cizili, fill=(*ACIK_VURGU, 255), width=ui(5), joint="curve")
     for i, ((etiket, v, *_), p) in enumerate(zip(nk, pts)):
         al = int(255 * k01((t - zt[i] + 0.1) / 0.3))
@@ -2455,7 +2601,7 @@ def _cizgi_grafik(oge, t):
 
 def son(oge, t):
     tuval = zemin(zemin_turu(oge), oge["bas"] + t).convert("RGBA")
-    d = ImageDraw.Draw(tuval)
+    d = Cizim(tuval)
     a = int(255 * k01(t / 0.8))
     dil = CTX.get("dil", "tr")
     # bitiş ekranı düzeni (2026-11-11): kart 8 sn sürüyor ve YouTube bitiş ekranı öğeleri bunun üstüne konuyor; yazılar
@@ -2480,4 +2626,4 @@ SON_KART_ETIKET = {"en": ("WATCH NEXT", "SUBSCRIBE"), "de": ("ALS NÄCHSTES", "A
 
 
 SAHNELER = dict(arsiv=arsiv, kartlar=kartlar, harita=harita, grafik=grafik, rakam=rakam, kisi=kisi, alinti=alinti, belge=belge,
-                baslik=baslik, tez=tez, cizelge=cizelge, son=son, dosya=dosya)
+                baslik=baslik, tez=tez, cizelge=cizelge, son=son, dosya=dosya, muhur=muhur)

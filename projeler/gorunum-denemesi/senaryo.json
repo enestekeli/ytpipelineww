@@ -9,7 +9,8 @@
    "tarih": "06.1498",
    "yer": "VENICE",
    "metin": "",
-   "sure": 3.6
+   "sure": 3.6,
+   "alt": "Book · The Spice Wars"
   },
   {
    "id": "s01",
@@ -195,6 +196,17 @@
    "satir1": "THE ROUTE WAS STILL OPEN.",
    "satir2": "THE MONEY HAD ALREADY LEFT.",
    "metin": "The route was still open. The money had already left."
+  },
+  {
+   "id": "s09",
+   "tip": "muhur",
+   "odeyen": "the pepper growers of Malabar",
+   "metin": "",
+   "sonraki": {
+    "dosya": "002",
+    "tarih": "1509",
+    "yer": "Diu"
+   }
   }
  ]
 }

@@ -17,6 +17,7 @@ TIPLER = {
     "tez":     dict(medya=(0, 1), alan=["satir1"]),
     "cizelge": dict(medya=(0, 0), alan=["notlar"]),
     "dosya":   dict(medya=(0, 0), alan=["dosya", "tarih", "yer"]),   # açılış dosya etiketi (2026-11-17)
+    "muhur":   dict(medya=(0, 0), alan=["odeyen"]),                 # kapanış mührü (2026-11-18); kayıt alanları açılıştan
 }
 
 SABLON = {
@@ -470,7 +471,7 @@ def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
     uzun_video = toplam > 600
     son = next((o for o in reversed(ogeler) if o.get("ses_bas") is not None), None)
     cta_sonda = bool(son and re.search(k["cta"], son["sahne"].get("metin", ""), re.I))
-    cta_ortada = [o["sahne"]["id"] for o in ogeler[:-2] if o.get("ses_bas") is not None
+    cta_ortada = [o["sahne"]["id"] for o in ogeler[:-1] if o is not son and o.get("ses_bas") is not None
                   and re.search(k["cta_orta"], o["sahne"].get("metin", ""), re.I)]
     kontroller = [
         (hedef[0] <= wpm <= hedef[1] + 10, f"Anlatım hızı {wpm:.0f} kelime/dk (hedef {hedef[0]}–{hedef[1]}{gecici})"),
@@ -490,7 +491,17 @@ def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
         ilk = next((sh for sh in s["sahneler"]), {})
         kontroller.append((ilk.get("tip") == acilis,
                            f"Açılış: ilk sahne `{acilis}`" if ilk.get("tip") == acilis else
-                           f"Açılış ritüeli yok: ilk sahne `{acilis}` olmalı (kanal_kimligi/KIMLIK.md; dosya no, tarih, yer)"))
+                           f"Açılış ritüeli yok: ilk sahne `{acilis}` olmalı (kanal_kimligi/KIMLIK.md; kayıt no, tarih, yer)"))
+        if acilis == "dosya" and ilk.get("tip") == "dosya":
+            kontroller.append((bool(ilk.get("alt")), "Defter satırı var" if ilk.get("alt") else
+                               "Defter satırı yok: açılışın `alt` alanı \"Book II · The Second World War\" biçiminde olmalı "
+                               "(KIMLIK.md → Seri biçimi)"))
+    kapanis = A.KIMLIKLER.get(A.KIMLIK, {}).get("kapanis")
+    if kapanis:
+        sonlar = [sh.get("tip") for sh in s["sahneler"][-3:]]
+        kontroller.append((kapanis in sonlar, f"Kapanış: `{kapanis}` sahnesi sonda" if kapanis in sonlar else
+                           f"Kapanış ritüeli yok: son üç sahneden biri `{kapanis}` olmalı (son hikâye cümlesinden hemen sonra, "
+                           "CTA'dan önce; KIMLIK.md → Mühür)"))
     if dil == "en":
         co = cift_okunus(s)
         kontroller.append((not co, "Çift okunuşlu kelime yok" if not co else
