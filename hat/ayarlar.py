@@ -136,7 +136,7 @@ KIMLIKLER = {
               harita_zemin_ton=((8, 22, 26), (36, 62, 66)), varsayilan_zemin="harita",
               # 2026-11-17 kullanıcı seçimi (Motion Stil Atlası uyarlaması): açılış dosya etiketi (06 split-flap, Lora Bold),
               # bölüm kartı İsviçre ızgarası (03), harita topografya dili (15: kesikli rota, italik yer adı, koordinat)
-              acilis="dosya", kapanis="muhur", baslik_duzen="izgara", harita_topo=True),
+              acilis="dosya", kapanis="muhur", cta="secim", anlatici="we", baslik_duzen="izgara", harita_topo=True),
     "D": dict(ad="Crimson Pro · kiremit · kum atlas · koyu kahve ton", serif="CrimsonPro[wght].ttf",
               italik="CrimsonPro-Italic[wght].ttf", ince=500, kalin=700, vurgu=(174, 78, 46), vurgu_yazi=(246, 238, 226),
               harita=dict(kara=(226, 208, 180), kabartma=(160, 128, 96), deniz_kiyi=(140, 160, 166),

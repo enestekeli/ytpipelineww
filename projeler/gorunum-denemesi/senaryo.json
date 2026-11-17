@@ -207,6 +207,24 @@
     "tarih": "1509",
     "yer": "Diu"
    }
+  },
+  {
+   "id": "s10",
+   "tip": "secim",
+   "metin": "",
+   "sure": 6.0,
+   "adaylar": [
+    {
+     "baslik": "The fuel that ran out at Normandy",
+     "tarih": "1944",
+     "yer": "Normandy"
+    },
+    {
+     "baslik": "The bread ration of Leningrad",
+     "tarih": "1941",
+     "yer": "Leningrad"
+    }
+   ]
   }
  ]
 }

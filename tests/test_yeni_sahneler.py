@@ -40,6 +40,24 @@ print(o["sahne"]["dosya"], o["sahne"]["alt"], round(o["sure"], 1),
 """
 
 
+SECIM = """
+import numpy as np
+from motor import sahneler as S
+S.CTX.update(dil="en", cozum={}, harita={})
+kel = [dict(w=w, t=t) for w, t in (("Two", 0.0), ("files.", 0.3), ("Normandy", 1.0), ("or", 1.6), ("Leningrad", 2.4),
+                                    ("Write", 3.4), ("1", 3.7), ("or", 3.8), ("2.", 3.9))]
+sh = dict(id="s10", tip="secim", metin="x", adaylar=[dict(baslik="Fuel at Normandy", yer="Normandy", ipucu="Normandy"),
+                                                    dict(baslik="Bread of Leningrad", ipucu="Leningrad")])
+o = dict(sahne=sh, bas=0, sure=5.0, ses_bas=0.0, ses_sure=4.5, kelimeler=kel, pad=0.0)
+ts, oy = S.secim_zamanlari(o)
+k = lambda t: np.asarray(S.SAHNELER["secim"](o, t).convert("RGB")).astype(int)
+sag = (slice(300, 800), slice(1000, 1800))                 # ikinci kartın bölgesi (1080p)
+once, sonra = k(2.0), k(3.2)
+print(round(ts[0], 2), round(ts[1], 2), round(oy, 2), int(np.abs(once[sag] - sonra[sag]).mean() > 5),
+      int(np.abs(k(3.3) - k(4.2)).mean() > 0.05))
+"""
+
+
 class YeniSahneler(unittest.TestCase):
     def test_muhur_paid_ve_sonraki_kayit(self):
         r = python_calistir(MUHUR, env={"HAT_KIMLIK": "C"})
@@ -79,6 +97,38 @@ class YeniSahneler(unittest.TestCase):
         self.assertEqual(bos, 200)                          # alfa 0 çizgi iz bırakmaz
         self.assertEqual(dolu, 0)                           # opak çizim olduğu gibi
         self.assertEqual(alfa, 255)                         # tuval opak kalır
+
+    def test_secim_kartlari_soylenince_gelir(self):
+        r = python_calistir(SECIM, env={"HAT_KIMLIK": "C"})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        t1, t2, oy, ikinci_geldi, vurgu = r.stdout.split()
+        self.assertEqual((t1, t2, oy), ("0.85", "2.25", "3.4"))   # ipucu − 0,15; oy anı "Write"
+        self.assertEqual(ikinci_geldi, "1")
+        self.assertEqual(vurgu, "1")                                  # "write 1 or 2": çerçeve vurgusu
+
+    def test_dogrula_secim(self):
+        from asamalar import senaryo as SEN
+        iki = [{"baslik": "A"}, {"baslik": "B"}]
+        SEN.dogrula({"sahneler": [{"id": "s10", "tip": "secim", "adaylar": iki, "metin": "x"}]})
+        with self.assertRaises(SystemExit):
+            SEN.dogrula({"sahneler": [{"id": "s10", "tip": "secim", "adaylar": iki[:1], "metin": "x"}]})
+
+    def test_zamir_sayimi(self):
+        from asamalar.senaryo import zamir_sayimi
+        ben, sen = zamir_sayimi("World War I ended. Henry I ruled. Book I opens. And I found the file. "
+                                "I've read it. Give me the ledger. My copy. The coal mine. “I will not retreat,” he wrote. "
+                                "You can see the stamp. Your eyes. Then I looked.")
+        self.assertEqual(ben, ["I", "I've", "me", "My", "I"])
+        self.assertEqual(sen, 2)
+
+    def test_anlatici_denetimi(self):
+        kod = ("from asamalar import senaryo as SEN\n"
+               "s = {'sahneler': [{'id': 's01', 'tip': 'tez', 'satir1': 'X', "
+               "'metin': 'I went to the archive. You see. You know. Your file.'}]}\n"
+               "sat, uy = SEN.rehber_denetimi(s, [], 60, 170, 'en')\n"
+               "print(any('birinci tekil' in x for x in uy), any('3.0/dk' in x for x in uy))")
+        r = python_calistir(kod, env={"HAT_KIMLIK": "C"})
+        self.assertEqual(r.stdout.split(), ["True", "True"], r.stderr)
 
     def test_kapanis_denetimi(self):
         r = python_calistir("from asamalar import senaryo as SEN\n"

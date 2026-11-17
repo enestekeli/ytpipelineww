@@ -62,7 +62,7 @@ için duruyor, **aynen kullanılmaz** (denetim "The Real Reason …", "… It Wa
 | Anlatım hızı | 165–184 kelime/dk, sabit [GENEL][OK] | metin 165–185 için yazılır; ölçülen hız seslendirmeden gelir (ElevenLabs ~147–158; hız artırma yok, kullanıcı kararı 2026-11-04) | **115–135 kelime/dk** |
 | Uzun sessizlik (>1,5 sn) | yok — anlatım kesintisiz [GENEL] | yok | yok |
 | Ses | tek anlatıcı, ciddi, düz; final kısmında hafif hızlanma [GENEL] | aynı | aynı |
-| Anlatıcı kişiliği | “biz kanal” sesi, “ben” az [GENEL]; “I” yalnız CTA'da (MotP İsveç, Yamamoto) | “we”; “I” yalnız CTA'da | “biz” |
+| Anlatıcı kişiliği | “biz kanal” sesi, “ben” az [GENEL]; “I” yalnız CTA'da (MotP İsveç, Yamamoto) | **“we” + araştırmacı duruşu; “I” hiç yok, CTA'da da** (kimlik C, KIMLIK.md 2026-11-18; rehber denetimi uyarır) | “biz” |
 
 ## 4. Senaryo iskeleti (süre yüzdesiyle)  [GENEL]
 
@@ -208,7 +208,7 @@ mekân ya da argümanın değiştiği yer (sahne ≠ bölüm; bir bölüm geneld
 | Tez cümlesi | 4–7 kez (ölçülen medyan 5, ~5,5 dk arayla; ilki kancada, sonuncusu son %5'te) | **4–6 kez, her seferinde farklı kelime ve farklı kanıtla** (aynı kalıp hem şablon riski hem izleyicinin atladığı an — §4c) |
 | Tek metafor ailesi | kancada ekilir, hükümde hasat edilir (fitil/kibrit; kalkan/kılıç) | her videoda bir aile seç |
 | Jargon | “Diplomasi diliyle bu bir ültimatomdu. Piyasa diliyle…” — çift çeviri | teknik terimi hemen sade dile çevir |
-| “Siz” hitabı | 0,4–0,81/dk (medyan 0,6), kanca ve kapanışta yoğun; Okeanos'ta 30 sn'lik “I want you to imagine you're …” canlandırması | aynı (bizim V1–V4, V6: 0,26–0,35 — az) |
+| “Siz” hitabı | 0,4–0,81/dk (medyan 0,6), kanca ve kapanışta yoğun; Okeanos'ta 30 sn'lik “I want you to imagine you're …” canlandırması | **≤ 1/dk, yalnız belgeyi / ekranı işaret ederken** (“you can see the stamp”; kimlik C, rehber denetimi ölçer) |
 | Cesur iddiaya dürüst çekince | “tarihçiler hâlâ tartışıyor” | her büyük iddiada bir kez |
 | Bölüm sonu | ölçülen (36 video, 680 bölüm sonu): düz geçiş %59, pivot %16, özet %10, **uçurum %9, soru %6** | **3–5 bölüm uçurum/soruyla**, birkaçı pivotla biter; gerisi yeni bilgiyle akar (§4c). Uçurum cümlesini kalıplaştırma |
 | Sıra sayıları | katman/özet listelerinde (20+) | “Birincisi, en derini…” |
@@ -236,6 +236,10 @@ karşılaştırır).
 - Son vuruş: iki parçalı kısa karşıtlık (*“Biri hâlâ ayakta. Öteki yok.”*).
 
 ## 7. CTA  [GENEL]
+
+> **Bizim CTA (kimlik C, 2026-11-18):** `muhur` → `secim` sahnesi: iki aday dosya, yorumda **1** ya da **2**, tek cümle
+> abone çağrısı; cümleler her videoda yeniden yazılır (KIMLIK.md → CTA). Aşağıdaki maddeler referans ölçümüdür.
+> “sona kadar geldiyseniz / made it this far”, emoji çağrısı ve “I” bizde **yok**.
 
 - **Videonun ortasında CTA yok, sponsor yok.** Hepsi son **20–35 saniyede**, son cümleden hemen sonra.
 - Sıra: (1) teşekkür / “sona kadar geldiyseniz” → (2) **yorum çağrısı** → (3) beğen + abone (+ zil) → (4) sonraki video vaadi.

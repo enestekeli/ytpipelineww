@@ -1903,6 +1903,9 @@ def sahne_olaylari(oge):
         return [0.15] + [x + d_ for x in belge_zamanlari(oge) for d_ in (0.0, 0.8)]
     if sh["tip"] == "tez":
         return [x for x in tez_zamanlari(oge) if x is not None]
+    if sh["tip"] == "secim":
+        ts, oy = secim_zamanlari(oge)
+        return ts + ([oy] if oy is not None else [])
     if sh["tip"] == "cizelge":
         zt = cizelge_zamanlari(oge)
         return zt + [max(zt[-1] + 0.8, min(zt[-1] + 1.8, oge["sure"] - 1.8))]
@@ -2155,6 +2158,92 @@ def muhur(oge, t):
         s = et[2].format(sh["odeyen"])                       # defter satırının altında, aynı hizada
         f = _sigdir_font(ITALIK, 32, 400, [s], u(MUHUR_X - 225) - u(x0))   # mühre değmesin
         yaz_saydam(tuval, (u(x0), u(578)), s, f, ((40, 44, 48) if kagit else (240, 236, 226)) + (int(255 * q),))
+    return tuval
+
+
+# --- seçim kartı / CTA (2026-11-18, War Footing): "sonraki kaydı sen seç". İki aday dosya kartı söylendikçe gelir,
+# numaraları (1 / 2) split-flap hücrede döner; "write 1 or 2" söylenince kartların çerçevesi vurgulanır.
+SECIM_ETIKET = {"en": "NEXT ENTRY · YOUR CHOICE", "tr": "SIRADAKİ KAYIT · SEÇİM SENİN", "de": "NÄCHSTER EINTRAG · DEINE WAHL"}
+SECIM_OY_IPUCU = {"en": "write", "tr": "yaz", "de": "schreib"}
+KART_W, KART_H, KART_ARA = 470, 300, 60                    # tasarım birimi
+
+
+def _sar(metin, f, genislik, en_cok=2):
+    satirlar, s = [], ""
+    for k in metin.split():
+        aday = f"{s} {k}".strip()
+        if s and yazi_g(aday, f) > genislik:
+            satirlar.append(s); s = k
+        else:
+            s = aday
+    if s:
+        satirlar.append(s)
+    if len(satirlar) > en_cok:                              # sığmayan kısım son satıra katılır, yazı küçülmez
+        satirlar = satirlar[:en_cok - 1] + [" ".join(satirlar[en_cok - 1:])]
+    return satirlar
+
+
+def secim_zamanlari(oge):
+    """([kart_1 anı, kart_2 anı], oy anı ya da None) — sahne içi sn."""
+    sh = oge["sahne"]
+    ts = []
+    for i, a in enumerate((sh.get("adaylar") or [])[:2]):
+        yedek = 0.4 + 1.8 * i
+        z = ipucu_zamani(oge, a.get("ipucu"), None) if a.get("ipucu") else None
+        if z is None:
+            z = soylenme(oge, a.get("baslik", ""), yedek)[0]
+        z = max(0.25, z - 0.15)
+        ts.append(z if not ts else max(ts[-1] + 0.6, z))
+    oy = ipucu_zamani(oge, sh.get("oy_ipucu") or SECIM_OY_IPUCU.get(CTX.get("dil", "en"), "write"), None)
+    return ts, oy
+
+
+@lru_cache(8)
+def _secim_karti(baslik, alt, kagit_zemin):
+    w, h, pay = ui(KART_W), ui(KART_H), ui(26)
+    im = Image.new("RGBA", (w + 2 * pay, h + 2 * pay), (0, 0, 0, 0))
+    gol = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(gol).rounded_rectangle((pay + ui(6), pay + ui(10), pay + w + ui(6), pay + h + ui(10)), ui(10),
+                                          fill=(0, 0, 0, 90 if kagit_zemin else 150))
+    im.alpha_composite(gol.filter(ImageFilter.GaussianBlur(ui(10))))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((pay, pay, pay + w, pay + h), ui(10), fill=(236, 231, 218, 255), outline=(*KIRMIZI, 255),
+                        width=max(1, ui(1.5)))
+    f = font(SERIF, 31, 700)
+    y = pay + ui(150)
+    for s in _sar(baslik, f, w - ui(72)):
+        yaz(d, (pay + ui(36), y), s, f, (24, 28, 32, 255)); y += ui(42)
+    if alt:
+        yaz(d, (pay + ui(36), pay + h - ui(50)), buyuk(alt), font(SANS, 20), (*KIRMIZI, 255), 2)
+    return im
+
+
+def secim(oge, t):
+    sh = oge["sahne"]
+    tuval, kagit = _dosya_zemini(oge)
+    et = SECIM_ETIKET.get(CTX.get("dil", "en"), SECIM_ETIKET["en"])
+    ef = font(SANS, 22)
+    yaz_saydam(tuval, ((W - yazi_g(et, ef, 4)) / 2, u(92)), et, ef,
+               (*(KIRMIZI if kagit else ACIK_VURGU), int(255 * k01(t / 0.3))), 4)
+    ts, oy = secim_zamanlari(oge)
+    pay = ui(26)
+    for i, (a, ti) in enumerate(zip((sh.get("adaylar") or [])[:2], ts)):
+        p = yumusak_cik((t - ti) / 0.45)
+        if p <= 0:
+            continue
+        alt = " · ".join(str(x) for x in (a.get("tarih"), a.get("yer")) if x)
+        kart = _secim_karti(a.get("baslik", ""), alt, kagit).copy()
+        no = str(i + 1)
+        ch = no if t >= ti + 0.55 else FLAP_HARF[(i * 7 + int(t * 17) * 13) % len(FLAP_HARF)]
+        kart.alpha_composite(_flap_hucre(ch, True, 1.3), (pay + ui(32), pay + ui(30)))
+        if oy is not None and t >= oy:                      # "write 1 or 2": çerçeve vurgusu
+            q = k01((t - oy) / 0.3)
+            Cizim(kart).rounded_rectangle((pay, pay, pay + ui(KART_W), pay + ui(KART_H)), ui(10),
+                                          outline=(*KIRMIZI, int(255 * q)), width=max(2, ui(4)))
+        if p < 1:
+            kart.putalpha(kart.getchannel("A").point(lambda v, p=p: int(v * p)))
+        cx = 640 + (i - 0.5) * (KART_W + KART_ARA)
+        tuval.alpha_composite(kart, (int(u(cx) - kart.width / 2), int(u(392) - kart.height / 2 + u(22) * (1 - p))))
     return tuval
 
 
@@ -2626,4 +2715,4 @@ SON_KART_ETIKET = {"en": ("WATCH NEXT", "SUBSCRIBE"), "de": ("ALS NÄCHSTES", "A
 
 
 SAHNELER = dict(arsiv=arsiv, kartlar=kartlar, harita=harita, grafik=grafik, rakam=rakam, kisi=kisi, alinti=alinti, belge=belge,
-                baslik=baslik, tez=tez, cizelge=cizelge, son=son, dosya=dosya, muhur=muhur)
+                baslik=baslik, tez=tez, cizelge=cizelge, son=son, dosya=dosya, muhur=muhur, secim=secim)

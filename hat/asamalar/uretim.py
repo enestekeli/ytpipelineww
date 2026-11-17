@@ -174,7 +174,7 @@ def degisim_denetimi(ogeler, cozum):
             if sh.get("buyuk"):                           # rakam sayarak gelir: çizimle aynı an (rakam_soz − sayaç)
                 soz = S.rakam_soz(o)
                 olay += [b + soz - 0.75, b + soz]
-        if tip in ("tez", "cizelge", "alinti", "belge") or (tip == "grafik" and sh.get("tur") == "cizgi"):
+        if tip in ("tez", "cizelge", "alinti", "belge", "secim") or (tip == "grafik" and sh.get("tur") == "cizgi"):
             olay += [b + x for x in S.sahne_olaylari(o)]
         if tip in ("kisi", "kartlar", "rakam", "grafik", "tez", "alinti", "belge"):  # uzun boşlukta çok yavaş kamera yaklaşması
             hareket += [(b + a, b + z) for a, z in S.sahne_itme_araliklari(o)]
@@ -209,7 +209,7 @@ def yazi_orani(ogeler, cozum, adim=0.5):
             araliklar.append((b + 0.3, e))
         elif tip in ("baslik", "dosya", "muhur"):
             araliklar.append((b + 0.35, e))
-        elif tip in ("tez", "cizelge", "alinti", "belge"):
+        elif tip in ("tez", "cizelge", "alinti", "belge", "secim"):
             araliklar.append((b + min(S.sahne_olaylari(o)), e))
         elif tip == "kisi":
             araliklar.append((b + 1.0, e))

@@ -18,6 +18,7 @@ TIPLER = {
     "cizelge": dict(medya=(0, 0), alan=["notlar"]),
     "dosya":   dict(medya=(0, 0), alan=["dosya", "tarih", "yer"]),   # açılış dosya etiketi (2026-11-17)
     "muhur":   dict(medya=(0, 0), alan=["odeyen"]),                 # kapanış mührü (2026-11-18); kayıt alanları açılıştan
+    "secim":   dict(medya=(0, 0), alan=["adaylar"]),                # CTA seçim kartı (2026-11-18): iki aday dosya
 }
 
 SABLON = {
@@ -67,6 +68,10 @@ def dogrula(s):
         if sh["tip"] == "cizelge" and not (2 <= len(sh.get("notlar") or []) <= 5
                                             and all(n.get("metin") for n in sh.get("notlar") or [])):
             hatalar.append(f"{sid}: cizelge sahnesinde 2–5 not gerekli, her notta 'metin' (isteğe bağlı 'ust', 'ipucu')")
+        if sh["tip"] == "secim" and not (len(sh.get("adaylar") or []) == 2
+                                          and all(a.get("baslik") for a in sh.get("adaylar") or [])):
+            hatalar.append(f"{sid}: secim sahnesinde tam 2 aday gerekli, her adayda 'baslik' (isteğe bağlı 'tarih', 'yer', "
+                           "'ipucu')")
         if sh["tip"] == "harita" and sh.get("stil") not in (None, "parsomen", "uydu"):
             hatalar.append(f"{sid}: harita 'stil' alanı 'parsomen' ya da 'uydu' olmalı")
         for m in sh.get("medya", []):
@@ -448,6 +453,29 @@ def cift_okunus(s):
     return bulunan
 
 
+# Anlatıcı sesi "we" + araştırmacı (kimlik C, 2026-11-18): "I" yok, "you" ≤ 1/dk. Tırnak içi alıntılar sayılmaz.
+# "World War I", "Henry I", "Book I" gibi Roma rakamları: büyük harfli bir adın hemen ardından gelen "I" atlanır.
+CUMLE_BASI = {"and", "but", "so", "then", "when", "if", "here", "now", "yet", "because", "as", "what", "this", "that",
+              "today", "still", "once", "where", "after", "before", "perhaps", "maybe", "which", "who", "while"}
+SEN_SINIR = 1.0                                           # "you" / dakika
+
+
+def zamir_sayimi(metin):
+    """(birinci tekil geçişleri listesi, "you" sayısı) — tırnak içi alıntılar hariç."""
+    import re
+    m = re.sub(r"“[^”]*”|\"[^\"]*\"", " ", (metin or "").replace("’", "'"))
+    ben = []
+    for x in re.finditer(r"(?:(\S+)\s+)?\b(I(?:'m|'ve|'ll|'d)?|[Mm]e|[Mm]y|[Mm]yself)\b", m):
+        on, z = x.group(1), x.group(2)
+        if z == "I" and on:
+            o = on.strip(",;:()—–-")
+            if o[:1].isupper() and not on.endswith((".", "!", "?", ":")) and o.lower() not in CUMLE_BASI:
+                continue                                  # Roma rakamı: "War I", "Henry I"
+        ben.append(z)
+    sen = len(re.findall(r"\b[Yy]ou(?:'re|'ve|'ll|'d)?\b|\b[Yy]our(?:s|self|selves)?\b", m))
+    return ben, sen
+
+
 def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
     """stil_rehberi.md §3–§9'daki ölçülebilir hedefleri kontrol eder. (satırlar, uyarılar) döndürür."""
     k = DENETIM_DIL.get(dil, DENETIM_DIL["tr"])
@@ -496,6 +524,20 @@ def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
             kontroller.append((bool(ilk.get("alt")), "Defter satırı var" if ilk.get("alt") else
                                "Defter satırı yok: açılışın `alt` alanı \"Book II · The Second World War\" biçiminde olmalı "
                                "(KIMLIK.md → Seri biçimi)"))
+    cta_tip = A.KIMLIKLER.get(A.KIMLIK, {}).get("cta")
+    if cta_tip and son is not None:
+        ok = son["sahne"].get("tip") == cta_tip
+        kontroller.append((ok, f"CTA ritüeli: son sesli sahne `{cta_tip}`" if ok else
+                           f"CTA ritüeli yok: son sesli sahne `{cta_tip}` olmalı (iki aday dosya, yorumda 1 ya da 2; "
+                           "KIMLIK.md → CTA)"))
+    if A.KIMLIKLER.get(A.KIMLIK, {}).get("anlatici") == "we" and dil == "en":
+        ben, sen = zamir_sayimi(metin)
+        dk_sen = sen / max(toplam / 60, 1e-6)
+        kontroller.append((not ben, "Anlatıcı sesi: “I” yok" if not ben else
+                           f"Anlatıcı sesi: birinci tekil {len(ben)} kez ({', '.join(sorted(set(ben)))}); kanal sesi "
+                           "“we” + araştırmacı, uydurma kişisel deneyim yok (KIMLIK.md)"))
+        kontroller.append((dk_sen <= SEN_SINIR, f"“you” {dk_sen:.1f}/dk (sınır {SEN_SINIR:g})" if dk_sen <= SEN_SINIR else
+                           f"“you” {dk_sen:.1f}/dk — sınır {SEN_SINIR:g}; yalnız belgeyi / ekranı işaret ederken (KIMLIK.md)"))
     kapanis = A.KIMLIKLER.get(A.KIMLIK, {}).get("kapanis")
     if kapanis:
         sonlar = [sh.get("tip") for sh in s["sahneler"][-3:]]
