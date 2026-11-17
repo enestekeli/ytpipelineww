@@ -1,0 +1,298 @@
+{
+  "id": "vaLK-fEhlhg",
+  "sure_sn": 1652,
+  "kanca": {
+    "bitis_sn": 83,
+    "tur": "sahne-once",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "kesin sahne: Basel 1943, banker Alman gemisinde"
+      },
+      {
+        "sn": 15,
+        "islev": "kimlik olumsuzlamayla: casus değil, bankanın başkanı"
+      },
+      {
+        "sn": 25,
+        "islev": "ahlaki karşıtlık: askerler ölürken Nazi toplantıları"
+      },
+      {
+        "sn": 33,
+        "islev": "yükseltme: U-botlara batırmama emri"
+      },
+      {
+        "sn": 50,
+        "islev": "tür çerçevesi: tarih kitaplarının atladığı hikâye"
+      },
+      {
+        "sn": 62,
+        "islev": "iki tarafı finanse eden saygın adamlar"
+      },
+      {
+        "sn": 72,
+        "islev": "üçlü vaat: yargılanmadılar, terfi ettiler, sistem sürüyor"
+      },
+      {
+        "sn": 82,
+        "islev": "köprü: önce savaşı mümkün kılan koşullar"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 30,
+    "acik_soru_sn": null,
+    "ilk_cevap_sn": 250,
+    "tam_cevap_sn": 1355,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 83,
+      "tur": "arka-plan",
+      "ozet": "Versay tazminatı ve hiperenflasyon",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 150,
+      "tur": "arka-plan",
+      "ozet": "Wall Street'in borç zinciri çıkarı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 180,
+      "tur": "katman",
+      "ozet": "Dawes Planı, ABD kredileri, Wehrmacht'ın ön finansmanı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 265,
+      "tur": "katman",
+      "ozet": "döngüsel para akışı, Young Planı, 1929, Hitler",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 315,
+      "tur": "vaka",
+      "ozet": "Standard Oil – IG Farben patent ortaklığı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 420,
+      "tur": "vaka",
+      "ozet": "Donanma'dan saklanan kauçuk, 50 bin dolar ceza",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 505,
+      "tur": "vaka",
+      "ozet": "BIS: tabelasız banka, savaşta açık kalma kararı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 600,
+      "tur": "vaka",
+      "ozet": "BIS'in yağma Nazi altınını işlemesi",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 660,
+      "tur": "vaka",
+      "ozet": "McKittrick'in tarafsızlığı, terfi ve nişan",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 815,
+      "tur": "vaka",
+      "ozet": "Chase'in işgal altındaki Paris şubesi",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 935,
+      "tur": "vaka",
+      "ozet": "Prescott Bush ve Union Banking",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1075,
+      "tur": "vaka",
+      "ozet": "Wallenberg'ler iki tarafta, Investor AB bugün",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1240,
+      "tur": "akibet",
+      "ozet": "hükümetin kovuşturmama kararı, Nürnberg boşluğu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1350,
+      "tur": "hukum",
+      "ozet": "örüntü: sermaye siyasetin üstünde ideolojisi",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1440,
+      "tur": "bedel",
+      "ozet": "hesap verebilirlik bilançosu, cezalar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1470,
+      "tur": "bugun",
+      "ozet": "kurumlar savaştan güçlü çıktı, ilke sürüyor",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1525,
+      "tur": "ders",
+      "ozet": "komplo değil, belgeler arşivde; anlamı tartışmalı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1585,
+      "tur": "kapanis",
+      "ozet": "bedeli ödeyenler, kâr ve vahşet aynı defterde",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1624,
+      "tur": "cta",
+      "ozet": "abone, konu önerisi, misyon cümlesi",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    72,
+    300,
+    1355,
+    1505,
+    1600
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 660,
+      "ne": "McKittrick'in Basel–Berlin yolculuğu"
+    },
+    {
+      "tohum_sn": 25,
+      "odeme_sn": 1380,
+      "ne": "askerler ölürken Berlin toplantıları hükümde"
+    },
+    {
+      "tohum_sn": 72,
+      "odeme_sn": 1260,
+      "ne": "cezasızlık: bilinçli kovuşturmama politikası"
+    },
+    {
+      "tohum_sn": 75,
+      "odeme_sn": 1475,
+      "ne": "kurdukları sistem bugün hâlâ çalışıyor"
+    }
+  ],
+  "doruk_sn": 1260,
+  "karsi_tez_sn": [],
+  "ahlaki_cekince_sn": [
+    295,
+    750,
+    1360,
+    1410
+  ],
+  "bugune_bag_sn": [
+    75,
+    810,
+    1230,
+    1475,
+    1625
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 100,
+      "basamak": 3
+    },
+    {
+      "sn": 125,
+      "basamak": 2
+    },
+    {
+      "sn": 200,
+      "basamak": 3
+    },
+    {
+      "sn": 450,
+      "basamak": 2
+    },
+    {
+      "sn": 1065,
+      "basamak": 2
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 22,
+      "kisi": "Thomas McKittrick"
+    },
+    {
+      "sn": 185,
+      "kisi": "Charles Dawes"
+    },
+    {
+      "sn": 195,
+      "kisi": "Owen Young"
+    },
+    {
+      "sn": 450,
+      "kisi": "Walter Teagle"
+    },
+    {
+      "sn": 535,
+      "kisi": "Thomas Lamont"
+    },
+    {
+      "sn": 597,
+      "kisi": "Walther Funk"
+    },
+    {
+      "sn": 603,
+      "kisi": "Hermann Abs"
+    },
+    {
+      "sn": 607,
+      "kisi": "Kurt von Schröder"
+    },
+    {
+      "sn": 735,
+      "kisi": "Emil Puhl"
+    },
+    {
+      "sn": 870,
+      "kisi": "Carlos Niedermann"
+    },
+    {
+      "sn": 945,
+      "kisi": "Prescott Bush"
+    },
+    {
+      "sn": 965,
+      "kisi": "Fritz Thyssen"
+    },
+    {
+      "sn": 1085,
+      "kisi": "Jacob ve Marcus Wallenberg"
+    },
+    {
+      "sn": 1258,
+      "kisi": "Charles Higham"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1624,
+    "sure_sn": 28,
+    "tur": "uzun"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Dosya iskeleti: her vaka cezasızlık nakaratıyla kapanıyor. Başlık sesli okunmuyor, kancada başka sözcüklerle vaat ediliyor."
+}

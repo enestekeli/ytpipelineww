@@ -1,0 +1,272 @@
+{
+ "id": "5ljbdnLOUGU",
+ "sure_sn": 2135,
+ "kanca": {
+  "bitis_sn": 100,
+  "tur": "paradoks-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "şaşırtıcı olgu: 124 yıl gelir vergisi yok"
+   },
+   {
+    "sn": 10,
+    "islev": "yokluk dizisi: kesinti, 15 Nisan, IRS"
+   },
+   {
+    "sn": 18,
+    "islev": "paradoks: yine de yollar, savaşlar, imparatorluk"
+   },
+   {
+    "sn": 30,
+    "islev": "iki soru: nasıl finanse, 1913'te ne değişti"
+   },
+   {
+    "sn": 50,
+    "islev": "adsız ipucu listesi: viski, tarife, arazi"
+   },
+   {
+    "sn": 65,
+    "islev": "ters köşe: kurucular bilerek engelledi"
+   },
+   {
+    "sn": 85,
+    "islev": "vaat: bugünkü devleti açıklar"
+   },
+   {
+    "sn": 100,
+    "islev": "1783'e dönüş"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 15,
+  "acik_soru_sn": 32,
+  "ilk_cevap_sn": 290,
+  "tam_cevap_sn": 1925,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 100,
+   "tur": "arka-plan",
+   "ozet": "Devrim borcu, anayasa, paylaştırma engeli",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 285,
+   "tur": "katman",
+   "ozet": "Tarife: gelirin %90'ı, Hamilton",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 479,
+   "tur": "vaka",
+   "ozet": "Viski vergisi ve isyan",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 680,
+   "tur": "akibet",
+   "ozet": "Jefferson iç vergileri kaldırır; barış-savaş deseni",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 740,
+   "tur": "arka-plan",
+   "ozet": "Küçük federal devletin rakamları",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 794,
+   "tur": "katman",
+   "ozet": "Arazi satışları ve borcun sıfırlanması",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 930,
+   "tur": "bedel",
+   "ozet": "Arazinin Yerli sürgününe dayanması",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 973,
+   "tur": "anlati",
+   "ozet": "İç Savaş: ilk gelir vergisi, IRS'in doğuşu",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1230,
+   "tur": "akibet",
+   "ozet": "Savaş vergisinin 1872'de kaldırılması",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1257,
+   "tur": "katman",
+   "ozet": "Yaldızlı çağ: tarife gerici ve kayırmacı",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1380,
+   "tur": "anlati",
+   "ozet": "1894 vergisi, Pollock, Taft, 16. değişiklik",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1638,
+   "tur": "akibet",
+   "ozet": "Modern vergi devleti: savaş oranları, stopaj",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1800,
+   "tur": "hukum",
+   "ozet": "Kaybedilen tavan, sınırsız devlet",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1920,
+   "tur": "ders",
+   "ozet": "Kurucuların barajı; en eski tartışma",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 2040,
+   "tur": "kapanis",
+   "ozet": "Kim öder, kim karar verir; Hamilton rıhtımda",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 2110,
+   "tur": "cta",
+   "ozet": "Abone, beğeni, sonraki video",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  65,
+  720,
+  1830,
+  1960,
+  2075
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 5,
+   "odeme_sn": 1770,
+   "ne": "maaştan kesinti: stopaj"
+  },
+  {
+   "tohum_sn": 50,
+   "odeme_sn": 479,
+   "ne": "viski isyanı ipucu"
+  },
+  {
+   "tohum_sn": 65,
+   "odeme_sn": 1500,
+   "ne": "anayasal mimarinin sökülmesi"
+  },
+  {
+   "tohum_sn": 290,
+   "odeme_sn": 2095,
+   "ne": "Hamilton rıhtımda çemberi"
+  }
+ ],
+ "doruk_sn": 1450,
+ "karsi_tez_sn": [
+  1590,
+  2025
+ ],
+ "ahlaki_cekince_sn": [
+  930,
+  2030
+ ],
+ "bugune_bag_sn": [
+  1890,
+  1985,
+  2070
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 415,
+   "basamak": 2
+  },
+  {
+   "sn": 990,
+   "basamak": 3
+  },
+  {
+   "sn": 1720,
+   "basamak": 4
+  },
+  {
+   "sn": 1890,
+   "basamak": 4
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 300,
+   "kisi": "Alexander Hamilton"
+  },
+  {
+   "sn": 350,
+   "kisi": "Douglas Irwin"
+  },
+  {
+   "sn": 570,
+   "kisi": "Robert Johnson"
+  },
+  {
+   "sn": 600,
+   "kisi": "John Neville"
+  },
+  {
+   "sn": 630,
+   "kisi": "George Washington"
+  },
+  {
+   "sn": 665,
+   "kisi": "Thomas Jefferson"
+  },
+  {
+   "sn": 905,
+   "kisi": "Andrew Jackson"
+  },
+  {
+   "sn": 1030,
+   "kisi": "Abraham Lincoln"
+  },
+  {
+   "sn": 1110,
+   "kisi": "David Wells"
+  },
+  {
+   "sn": 1480,
+   "kisi": "Henry Brown"
+  },
+  {
+   "sn": 1535,
+   "kisi": "William Howard Taft"
+  },
+  {
+   "sn": 1610,
+   "kisi": "Woodrow Wilson"
+  }
+ ],
+ "canlandirma_sn": [
+  2085
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  2040
+ ],
+ "cta": {
+  "bas_sn": 2110,
+  "sure_sn": 25,
+  "tur": "sadece-abone"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Kurum biyografisi; gövde tamamen siyasi-ekonomik, gündelik kapı yalnız kanca ve kapanışta. Okuma yavaş (149 k/dk); kapanış ~5 dk."
+}

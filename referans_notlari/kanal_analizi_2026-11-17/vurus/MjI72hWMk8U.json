@@ -1,0 +1,304 @@
+{
+  "id": "MjI72hWMk8U",
+  "sure_sn": 1176,
+  "kanca": {
+    "bitis_sn": 66,
+    "tur": "mit-once",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "ders kitabı miti: 1 Eylül 1939"
+      },
+      {
+        "sn": 10,
+        "islev": "soru: kökler generallerde değil bankerlerde mi"
+      },
+      {
+        "sn": 20,
+        "islev": "mit karikatürü: iyi kazanır, son"
+      },
+      {
+        "sn": 30,
+        "islev": "üç rahatsız soru: para, dönüşüm, şirketler"
+      },
+      {
+        "sn": 52,
+        "islev": "vaat: daha karmaşık, rahatsız, güncel"
+      },
+      {
+        "sn": 60,
+        "islev": "tez + 20 yıl önce Paris'e sıçrama"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 10,
+    "acik_soru_sn": 30,
+    "ilk_cevap_sn": 185,
+    "tam_cevap_sn": 925,
+    "baslik_okunus_sn": [
+      925,
+      1115
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 66,
+      "tur": "arka-plan",
+      "ozet": "Versay, madde 231, 132 milyar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 120,
+      "tur": "arka-plan",
+      "ozet": "toprak kayıpları, Keynes'in uyarısı",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 178,
+      "tur": "karsi-tez",
+      "ozet": "'fazla sertti' anlatısı eksik; asıl sorun mimari",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 200,
+      "tur": "arka-plan",
+      "ozet": "hiperenflasyon ve Ruhr işgali",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 240,
+      "tur": "katman",
+      "ozet": "ABD sermayesi ve Dawes Planı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 300,
+      "tur": "katman",
+      "ozet": "döngüsel para akışı ve kırılganlık",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 358,
+      "tur": "katman",
+      "ozet": "1929 çöküşü, işsizlik, Brüning kemer sıkması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 390,
+      "tur": "katman",
+      "ozet": "Nazi oy merdiveni ve CEPR çalışması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 500,
+      "tur": "katman",
+      "ozet": "Hitler'in vaatleri, sanayici fonları, 1933",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 545,
+      "tur": "katman",
+      "ozet": "Dodd mektubu: 100 ABD şirketi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 580,
+      "tur": "katalog-maddesi",
+      "ozet": "Ford ve Ford-Werke",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 660,
+      "tur": "katalog-maddesi",
+      "ozet": "General Motors ve Opel",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 690,
+      "tur": "katalog-maddesi",
+      "ozet": "IBM ve Dehomag",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 735,
+      "tur": "katalog-maddesi",
+      "ozet": "Standard Oil ve IG Farben",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 755,
+      "tur": "katalog-maddesi",
+      "ozet": "diğer şirketler, bombalanan fabrikalara tazminat",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 810,
+      "tur": "katman",
+      "ozet": "Mefo bonoları ve gizli yeniden silahlanma",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 895,
+      "tur": "katman",
+      "ozet": "fetih olmadan sürdürülemeyen ekonomi",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 925,
+      "tur": "hukum",
+      "ozet": "tarihçilerin dört hatası",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1010,
+      "tur": "ders",
+      "ozet": "komplo değil, belgelenmiş tarih",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1035,
+      "tur": "bugun",
+      "ozet": "neden bugün önemli",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1065,
+      "tur": "ders",
+      "ozet": "felaket makul kararların birikimidir",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1095,
+      "tur": "kapanis",
+      "ozet": "Keynes kehaneti gerçekleşti, başlık tezi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1152,
+      "tur": "cta",
+      "ozet": "kanal vaadi ve abone çağrısı",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    15,
+    60,
+    185,
+    1000,
+    1115
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 150,
+      "odeme_sn": 1095,
+      "ne": "Keynes'in kehaneti: intikam geldi"
+    },
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 240,
+      "ne": "para nereden geldi sorusu"
+    },
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 545,
+      "ne": "ABD şirketleri sorusu"
+    },
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 820,
+      "ne": "ezilmiş ülkenin dönüşümü sorusu"
+    }
+  ],
+  "doruk_sn": 690,
+  "karsi_tez_sn": [
+    20,
+    178
+  ],
+  "ahlaki_cekince_sn": [
+    540,
+    715,
+    1125
+  ],
+  "bugune_bag_sn": [
+    1035,
+    1140
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 80,
+      "basamak": 4
+    },
+    {
+      "sn": 120,
+      "basamak": 4
+    },
+    {
+      "sn": 290,
+      "basamak": 3
+    },
+    {
+      "sn": 360,
+      "basamak": 4
+    },
+    {
+      "sn": 395,
+      "basamak": 3
+    },
+    {
+      "sn": 630,
+      "basamak": 3
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 140,
+      "kisi": "John Maynard Keynes"
+    },
+    {
+      "sn": 255,
+      "kisi": "Charles Dawes"
+    },
+    {
+      "sn": 275,
+      "kisi": "J. P. Morgan"
+    },
+    {
+      "sn": 385,
+      "kisi": "Heinrich Brüning"
+    },
+    {
+      "sn": 535,
+      "kisi": "Fritz Thyssen"
+    },
+    {
+      "sn": 565,
+      "kisi": "William Dodd"
+    },
+    {
+      "sn": 580,
+      "kisi": "Henry Ford"
+    },
+    {
+      "sn": 675,
+      "kisi": "James Mooney"
+    },
+    {
+      "sn": 705,
+      "kisi": "Edwin Black"
+    },
+    {
+      "sn": 840,
+      "kisi": "Hjalmar Schacht"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1152,
+    "sure_sn": 24,
+    "tur": "sadece-abone"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Kancadaki üç soru gövdenin üç bloğu oluyor; hüküm sıra sayılı. Başlık kalıbı MotP'nin TO serisiyle aynı."
+}

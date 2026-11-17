@@ -1,0 +1,305 @@
+{
+ "id": "p1FWjMlYuf4",
+ "sure_sn": 2254,
+ "kanca": {
+  "bitis_sn": 130,
+  "tur": "mit-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "herkes nedenini bildiğini sanır"
+   },
+   {
+    "sn": 4,
+    "islev": "yaygın cevap masal gibi parça cümlelerle"
+   },
+   {
+    "sn": 11,
+    "islev": "pivot: yanlış değil ama tehlikeli eksik"
+   },
+   {
+    "sn": 16,
+    "islev": "yöntem vaadi: parayı ve pazarlıkları takip et"
+   },
+   {
+    "sn": 30,
+    "islev": "yeniden çerçeve: yarım asırlık ekonomik soğuk savaş"
+   },
+   {
+    "sn": 52,
+    "islev": "ahlaki çekince, birinci tekil"
+   },
+   {
+    "sn": 82,
+    "islev": "ikinci kanca: kölelik finansal araçtı"
+   },
+   {
+    "sn": 95,
+    "islev": "ölçek: ölü sayısı + Kuzey ve Londra coğrafyası"
+   },
+   {
+    "sn": 118,
+    "islev": "köprü: ilk kurşuna değil daha geriye"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 11,
+  "acik_soru_sn": 2130,
+  "ilk_cevap_sn": 362,
+  "tam_cevap_sn": 1670,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 130,
+   "tur": "katman",
+   "ozet": "1828 tarifesi ve feshetme krizi",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 392,
+   "tur": "katman",
+   "ozet": "kölelik en büyük finansal varlık",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 450,
+   "tur": "katman",
+   "ozet": "Kuzey bankaları, Wall Street, Londra kredisi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 605,
+   "tur": "katman",
+   "ozet": "Batı toprakları ve Senato dengesi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 705,
+   "tur": "anlati",
+   "ozet": "1850 uzlaşması, kaçak köle yasası",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 750,
+   "tur": "anlati",
+   "ozet": "Kansas-Nebraska, yeni parti doğar",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 810,
+   "tur": "katman",
+   "ozet": "kaldırma değil sınırlama; pamuk toprağı tüketir",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 915,
+   "tur": "anlati",
+   "ozet": "Kanlı Kansas ve Yüksek Mahkeme kararı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1050,
+   "tur": "anlati",
+   "ozet": "silah deposu baskını ve tepkiler",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1105,
+   "tur": "anlati",
+   "ozet": "1860 seçimi ve ayrılık",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1150,
+   "tur": "karsi-tez",
+   "ozet": "ayrılık bildirileri, eyalet hakları miti",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1240,
+   "tur": "hukum",
+   "ozet": "ara sentez: hem kölelik hem çok fazlası",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1285,
+   "tur": "katman",
+   "ozet": "uluslararası boyut: pamuk diplomasisi",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1505,
+   "tur": "katman",
+   "ozet": "sınır eyaletleri ve özgürlük bildirgesinin sınırı",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1665,
+   "tur": "katman",
+   "ozet": "en önemli yanlış: çerçeve, yapısal kaçınılmazlık",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1840,
+   "tur": "bugun",
+   "ozet": "finansal sistem ve 2008 paraleli",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1925,
+   "tur": "akibet",
+   "ozet": "savaşın ekonomik sonucu, tazminatsız kamulaştırma",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 2015,
+   "tur": "katman",
+   "ozet": "son yanlış: devletin dönüşümü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 2085,
+   "tur": "bedel",
+   "ozet": "insan bedeli ve ihanet edilen vaatler",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 2130,
+   "tur": "hukum",
+   "ozet": "olgular değil hikâye yanlış; 1787 kökeni",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 2205,
+   "tur": "ders",
+   "ozet": "büyük çatışmaların kökü basit değil, bitmemiş hikâye",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 2240,
+   "tur": "cta",
+   "ozet": "beğeni ve abone",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  30,
+  1240,
+  1668,
+  2133,
+  2225
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 95,
+   "odeme_sn": 2090,
+   "ne": "ölü sayısı"
+  },
+  {
+   "tohum_sn": 392,
+   "odeme_sn": 2000,
+   "ne": "kölelerin toplam değeri → tazminatsız kamulaştırma"
+  },
+  {
+   "tohum_sn": 362,
+   "odeme_sn": 1110,
+   "ne": "1832 prova → 1860 ayrılık"
+  },
+  {
+   "tohum_sn": 388,
+   "odeme_sn": 1105,
+   "ne": "hangi olay tetikleyecek → seçim"
+  },
+  {
+   "tohum_sn": 30,
+   "odeme_sn": 2160,
+   "ne": "kim kontrol edecek ekseni"
+  },
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 2135,
+   "ne": "tek nedenli cevap → hikâye yanlış"
+  }
+ ],
+ "doruk_sn": 420,
+ "karsi_tez_sn": [
+  1150,
+  1240
+ ],
+ "ahlaki_cekince_sn": [
+  52,
+  1625
+ ],
+ "bugune_bag_sn": [
+  510,
+  1855,
+  2200
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 400,
+   "basamak": 3
+  },
+  {
+   "sn": 1805,
+   "basamak": 3
+  },
+  {
+   "sn": 1935,
+   "basamak": 3
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 215,
+   "kisi": "John C. Calhoun"
+  },
+  {
+   "sn": 325,
+   "kisi": "Andrew Jackson"
+  },
+  {
+   "sn": 335,
+   "kisi": "Henry Clay"
+  },
+  {
+   "sn": 365,
+   "kisi": "Abraham Lincoln"
+  },
+  {
+   "sn": 755,
+   "kisi": "Stephen Douglas"
+  },
+  {
+   "sn": 940,
+   "kisi": "John Brown"
+  },
+  {
+   "sn": 970,
+   "kisi": "Roger Taney"
+  },
+  {
+   "sn": 1145,
+   "kisi": "Jefferson Davis"
+  },
+  {
+   "sn": 1220,
+   "kisi": "Alexander Stephens"
+  }
+ ],
+ "canlandirma_sn": [
+  595
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  1150
+ ],
+ "cta": {
+  "bas_sn": 2240,
+  "sure_sn": 14,
+  "tur": "sadece-abone"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Başlık hiç okunmuyor; ikinci yarısı numaralı 'yanlışlar' omurgası olarak 362/625/818/1670/2015'te etiketleniyor. Şok (para) erken, kavramsal derinlik geç."
+}

@@ -728,11 +728,18 @@ def elestiri_girdi(a):
             satir.append(f"[{no}] ({int(sn // 60)}:{int(sn % 60):02d}) {c}")
             kelime += len(c.split())
     y = S.get("yapi") or {}
+    import matematik
+    from asamalar.hazirlik import tahmini_ogeler
+    ogeler, toplam = tahmini_ogeler(S, p.dil)
+    mat, _ = matematik.senaryo_denetimi(S, ogeler, toplam, p.dil)
     md = [f"# Eleştiri girdisi — {S.get('baslik', p.slug)}", "",
           f"- Kelime: {kelime} (≈{kelime / 175:.0f} dk, 175 kelime/dk) · cümle: {no}",
           f"- Yapı: kanca **{y.get('kanca')}** ({sablon.YAPI['kanca'].get(y.get('kanca'), '?')}) · iskelet **{y.get('iskelet')}**"
           f" ({sablon.YAPI['iskelet'].get(y.get('iskelet'), '?')}) · kapanış **{y.get('kapanis')}**",
           "", "## Şablon denetimi (otomatik)", *[f"- {x}" for x in sd["satirlar"]],
+          "", "## Senaryo matematiği (otomatik, tahmini zaman; hedefler referans formülünden)",
+          f"- Vuruş planı (yazarın beyanı, senaryo.json → vurus): `{json.dumps(S.get('vurus'), ensure_ascii=False)}`",
+          *[f"- {x}" for x in mat],
           "", "## Önceki videolar (eskiden yeniye)", *[f"- {x[2].get('baslik')} — {x[2].get('yapi')}" for x in onceki],
           "", "## Senaryo (numaralı cümleler; parantezde tahmini zaman)", *satir]
     d = _klasor(p, "elestiri")

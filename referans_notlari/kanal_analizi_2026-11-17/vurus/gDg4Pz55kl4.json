@@ -1,0 +1,301 @@
+{
+ "id": "gDg4Pz55kl4",
+ "sure_sn": 1769,
+ "kanca": {
+  "bitis_sn": 116,
+  "tur": "sahne-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "canlandırma + kesin tarih/yer: komşunun işgali"
+   },
+   {
+    "sn": 15,
+    "islev": "hız rakamları: saatler ve günler"
+   },
+   {
+    "sn": 25,
+    "islev": "konu ülke izleyen olarak girer"
+   },
+   {
+    "sn": 33,
+    "islev": "dört yönden kuşatma"
+   },
+   {
+    "sn": 45,
+    "islev": "ada imgesi, günleri sayılı beklentisi"
+   },
+   {
+    "sn": 62,
+    "islev": "kırılma: hiç gelmediler, üçlü süpürme"
+   },
+   {
+    "sn": 80,
+    "islev": "açık soru: neden?"
+   },
+   {
+    "sn": 95,
+    "islev": "seçenekli soru, son seçenek kinik"
+   },
+   {
+    "sn": 105,
+    "islev": "üçlü vaat: demir, kan, pazarlık"
+   },
+   {
+    "sn": 113,
+    "islev": "başlık okunuşu + köprü"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 62,
+  "acik_soru_sn": 82,
+  "ilk_cevap_sn": 236,
+  "tam_cevap_sn": 1600,
+  "baslik_okunus_sn": [
+   113,
+   1570,
+   1715
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 116,
+   "tur": "arka-plan",
+   "ozet": "tarafsızlık geleneği, temkinli hükümet, zayıf ordu",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 208,
+   "tur": "katman",
+   "ozet": "tarafsızlık satılır; yüksek kaliteli demir cevheri",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 360,
+   "tur": "arka-plan",
+   "ozet": "iki ihraç yolu; Norveç işgalinin asıl nedeni",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 444,
+   "tur": "anlati",
+   "ozet": "İngiliz planı ve Kış Savaşı",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 575,
+   "tur": "anlati",
+   "ozet": "Alman işgal planının büyümesi",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 635,
+   "tur": "katman",
+   "ozet": "1. katman: işgal pahalı olurdu",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 723,
+   "tur": "katman",
+   "ozet": "2. katman: uysal ticaret ortağı",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 813,
+   "tur": "katman",
+   "ozet": "en karanlık: asker transit anlaşması",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 930,
+   "tur": "katman",
+   "ozet": "bir tümenin geçişine izin, kabine krizi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1033,
+   "tur": "katman",
+   "ozet": "cevher ihracatı ve rulmanlar iki tarafa",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1190,
+   "tur": "karsi-tez",
+   "ozet": "gerçekten tarafsız mıydı",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1218,
+   "tur": "anlati",
+   "ozet": "rüzgâr döner, ödünler azalır",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 1262,
+   "tur": "anlati",
+   "ozet": "neredeyse işgal: kâğıtta kalan planlar",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1380,
+   "tur": "bedel",
+   "ozet": "kazanç ve iyi işler",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1467,
+   "tur": "bedel",
+   "ozet": "suçlar listesi, millî mit, komisyon",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1535,
+   "tur": "vaka",
+   "ozet": "bir ailenin iki taraflı oyunu minyatür",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1570,
+   "tur": "hukum",
+   "ozet": "askerî değil: ekonomi ve zamanlama",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1645,
+   "tur": "ders",
+   "ozet": "tarafsızlık bir pazarlıktır; ulusal mitler",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1712,
+   "tur": "kapanis",
+   "ozet": "bir dahaki sefere sorana cevap; üçlüye dönüş",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1738,
+   "tur": "cta",
+   "ozet": "teşekkür, beğeni, abone, adı verilen sonraki video",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  105,
+  806,
+  1600,
+  1718
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 105,
+   "odeme_sn": 1735,
+   "ne": "demir-kan-pazarlık üçlüsü"
+  },
+  {
+   "tohum_sn": 236,
+   "odeme_sn": 1035,
+   "ne": "cevher kalitesi → cevher ihracatı"
+  },
+  {
+   "tohum_sn": 360,
+   "odeme_sn": 590,
+   "ne": "buzsuz liman → işgal planı"
+  },
+  {
+   "tohum_sn": 650,
+   "odeme_sn": 1580,
+   "ne": "işgal pahalı olurdu → 'evet' kabul zinciri"
+  }
+ ],
+ "doruk_sn": 905,
+ "karsi_tez_sn": [
+  690,
+  1190
+ ],
+ "ahlaki_cekince_sn": [
+  1200
+ ],
+ "bugune_bag_sn": [
+  700,
+  1500,
+  1665
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 15,
+   "basamak": 2
+  },
+  {
+   "sn": 245,
+   "basamak": 4
+  },
+  {
+   "sn": 375,
+   "basamak": 2
+  },
+  {
+   "sn": 900,
+   "basamak": 5
+  },
+  {
+   "sn": 1110,
+   "basamak": 2
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 150,
+   "kisi": "Per Albin Hansson"
+  },
+  {
+   "sn": 330,
+   "kisi": "Winston Churchill"
+  },
+  {
+   "sn": 420,
+   "kisi": "Erich Raeder"
+  },
+  {
+   "sn": 605,
+   "kisi": "Vidkun Quisling"
+  },
+  {
+   "sn": 685,
+   "kisi": "Carl Bildt"
+  },
+  {
+   "sn": 750,
+   "kisi": "Kral Gustaf V"
+  },
+  {
+   "sn": 1205,
+   "kisi": "Paul Levine"
+  },
+  {
+   "sn": 1270,
+   "kisi": "Nikolaus von Falkenhorst"
+  },
+  {
+   "sn": 1410,
+   "kisi": "Folke Bernadotte"
+  },
+  {
+   "sn": 1420,
+   "kisi": "Raoul Wallenberg"
+  }
+ ],
+ "canlandirma_sn": [
+  0
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  1712
+ ],
+ "cta": {
+  "bas_sn": 1738,
+  "sure_sn": 31,
+  "tur": "uzun"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Ekonomik temel erken (%13), tehdit zirvesi geç (%71). Sayılı özet yok; hüküm 'evet ×3 → ama' kabul zinciri."
+}

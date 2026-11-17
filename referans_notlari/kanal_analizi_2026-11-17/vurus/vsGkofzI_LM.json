@@ -1,0 +1,253 @@
+{
+ "id": "vsGkofzI_LM",
+ "sure_sn": 2384,
+ "kanca": {
+  "bitis_sn": 115,
+  "tur": "canlandirma",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "kurgu karakter: 1932 Chicago yaşlı adam"
+   },
+   {
+    "sn": 28,
+    "islev": "yokluk dizisi: çek, numara, ofis yok"
+   },
+   {
+    "sn": 40,
+    "islev": "nakarat soru: bana ne olacak"
+   },
+   {
+    "sn": 45,
+    "islev": "tez: parasız yaşlılık yavaş ölüm"
+   },
+   {
+    "sn": 55,
+    "islev": "en genç kurum: yokluk anaforu"
+   },
+   {
+    "sn": 80,
+    "islev": "ölçek: 316 yıl"
+   },
+   {
+    "sn": 90,
+    "islev": "paradoks: yine de yaşadılar, yama"
+   },
+   {
+    "sn": 112,
+    "islev": "tarım dönemine dönüş"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 28,
+  "acik_soru_sn": 835,
+  "ilk_cevap_sn": 120,
+  "tam_cevap_sn": 840,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 116,
+   "tur": "arka-plan",
+   "ozet": "Tarım dönemi: yaşlının toprak kozu",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 267,
+   "tur": "katman",
+   "ozet": "Darülaceze: cezalandırıcı kurum",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 452,
+   "tur": "katman",
+   "ozet": "Üç kusurlu ağ: savaş, şirket, eyalet emekliliği",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 820,
+   "tur": "katman",
+   "ozet": "Aile, localar, hayır ve ölüm",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1020,
+   "tur": "vaka",
+   "ozet": "Büyük Buhran çöküşü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1201,
+   "tur": "anlati",
+   "ozet": "Townsend hareketi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1463,
+   "tur": "anlati",
+   "ozet": "Perkins, komite ve 1935 yasası",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1717,
+   "tur": "akibet",
+   "ozet": "Uygulama ve geciken ödemeler",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1846,
+   "tur": "vaka",
+   "ozet": "Ida May Fuller: ilk çek",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 2035,
+   "tur": "akibet",
+   "ozet": "Dönüştürücü kurum: yoksulluğun düşüşü",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 2190,
+   "tur": "bugun",
+   "ozet": "Bugünkü fon açığı ve tartışma",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 2237,
+   "tur": "kapanis",
+   "ozet": "Şans listesi, kamu sözü, 90 yıl",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 2355,
+   "tur": "cta",
+   "ozet": "Aile hafızası yorumu, beğeni, abone",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  90,
+  780,
+  1000,
+  1770,
+  2300
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 2150,
+   "ne": "Chicago'daki yaşlı adama dönüş"
+  },
+  {
+   "tohum_sn": 40,
+   "odeme_sn": 1950,
+   "ne": "bana ne olacak sorusunun cevabı"
+  },
+  {
+   "tohum_sn": 60,
+   "odeme_sn": 1920,
+   "ne": "posta kutusundaki çek"
+  },
+  {
+   "tohum_sn": 1290,
+   "odeme_sn": 2310,
+   "ne": "çöp karıştıran kadın kapanışta"
+  }
+ ],
+ "doruk_sn": 1095,
+ "karsi_tez_sn": [
+  565,
+  1440
+ ],
+ "ahlaki_cekince_sn": [
+  960,
+  2165
+ ],
+ "bugune_bag_sn": [
+  55,
+  2190,
+  2290
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 540,
+   "basamak": 3
+  },
+  {
+   "sn": 700,
+   "basamak": 2
+  },
+  {
+   "sn": 1050,
+   "basamak": 2
+  },
+  {
+   "sn": 1380,
+   "basamak": 3
+  },
+  {
+   "sn": 1955,
+   "basamak": 3
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 290,
+   "kisi": "Josiah Quincy"
+  },
+  {
+   "sn": 390,
+   "kisi": "Dorothea Dix"
+  },
+  {
+   "sn": 510,
+   "kisi": "Benjamin Harrison"
+  },
+  {
+   "sn": 1215,
+   "kisi": "Francis Townsend"
+  },
+  {
+   "sn": 1385,
+   "kisi": "Robert Earl Clements"
+  },
+  {
+   "sn": 1465,
+   "kisi": "Huey Long"
+  },
+  {
+   "sn": 1475,
+   "kisi": "Charles Coughlin"
+  },
+  {
+   "sn": 1505,
+   "kisi": "Frances Perkins"
+  },
+  {
+   "sn": 1850,
+   "kisi": "Ida May Fuller"
+  },
+  {
+   "sn": 1915,
+   "kisi": "Elizabeth Corcoran Burke"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  1075
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  565,
+  835,
+  1060,
+  2345
+ ],
+ "cta": {
+  "bas_sn": 2355,
+  "sure_sn": 29,
+  "tur": "soru-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Başlık sorusu açıkça ancak 13:55'te soruluyor; kancadaki nakarat soru Ida May Fuller ile ödeniyor. Bölüm sınırları info.json chapters'tan."
+}

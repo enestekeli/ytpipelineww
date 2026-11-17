@@ -1,0 +1,240 @@
+{
+ "id": "9-eQiEQOhyo",
+ "sure_sn": 1683,
+ "kanca": {
+  "bitis_sn": 65,
+  "tur": "canlandirma",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "izleyicinin bu akşamı: termostat ritüeli"
+   },
+   {
+    "sn": 20,
+    "islev": "konforu söküp at: yokluk dizisi"
+   },
+   {
+    "sn": 35,
+    "islev": "bedel: yalnız odun ve post"
+   },
+   {
+    "sn": 45,
+    "islev": "kapsam: 250 yıl, her Amerikalı"
+   },
+   {
+    "sn": 58,
+    "islev": "anlam vaadi: uygarlık-doğa çizgisi"
+   },
+   {
+    "sn": 65,
+    "islev": "başa dönüş: Yerli halklar"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 35,
+  "acik_soru_sn": null,
+  "ilk_cevap_sn": 115,
+  "tam_cevap_sn": 1270,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 65,
+   "tur": "katalog-maddesi",
+   "ozet": "Yerli barınakları: tipi, uzun ev, iglo",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 270,
+   "tur": "katalog-maddesi",
+   "ozet": "Yerli giysisi: karibu kılı, yağ",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 310,
+   "tur": "katalog-maddesi",
+   "ozet": "Yerli kış hazırlığı: pemmikan, depolama",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 390,
+   "tur": "vaka",
+   "ozet": "Hazırlıksız sömürgeciler: Jamestown, Plymouth",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 525,
+   "tur": "katalog-maddesi",
+   "ozet": "Koloni şöminesi ve odun yükü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 690,
+   "tur": "katalog-maddesi",
+   "ozet": "Ek hileler: sıvama, yatak ısıtıcı, ortak yatak",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 800,
+   "tur": "katalog-maddesi",
+   "ozet": "Franklin sobası ve tasarım kusuru",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 900,
+   "tur": "vaka",
+   "ozet": "Küçük Buz Çağı ve 1816 yazsız yıl",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1070,
+   "tur": "katalog-maddesi",
+   "ozet": "Yiyecek saklama ve kök mahzeni",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1140,
+   "tur": "katalog-maddesi",
+   "ozet": "Ova öncüleri: çim ev, bizon tezeği",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1245,
+   "tur": "katalog-maddesi",
+   "ozet": "Topluluk dayanışması",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1310,
+   "tur": "anlati",
+   "ozet": "Kömür, kazan, radyatör, termostat",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1500,
+   "tur": "kapanis",
+   "ozet": "Konfor yeni; hatırla dizisi; termostat anıt",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1660,
+   "tur": "cta",
+   "ozet": "Beğeni, abone, şaşırtan şey sorusu",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  55,
+  90,
+  1505,
+  1600
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 15,
+   "odeme_sn": 1590,
+   "ne": "termostat anıta dönüşür"
+  },
+  {
+   "tohum_sn": 480,
+   "odeme_sn": 1575,
+   "ne": "Plymouth ölüleri kapanışta"
+  },
+  {
+   "tohum_sn": 600,
+   "odeme_sn": 1590,
+   "ne": "40 kord odun hatırlatması"
+  },
+  {
+   "tohum_sn": 340,
+   "odeme_sn": 1595,
+   "ne": "pemmikan hatırlatması"
+  }
+ ],
+ "doruk_sn": 455,
+ "karsi_tez_sn": [
+  540
+ ],
+ "ahlaki_cekince_sn": [
+  750,
+  785
+ ],
+ "bugune_bag_sn": [
+  160,
+  1560,
+  1620
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 435,
+   "basamak": 2
+  },
+  {
+   "sn": 480,
+   "basamak": 3
+  },
+  {
+   "sn": 990,
+   "basamak": 4
+  },
+  {
+   "sn": 1470,
+   "basamak": 5
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 510,
+   "kisi": "Squanto"
+  },
+  {
+   "sn": 725,
+   "kisi": "Philip Vickers Fithian"
+  },
+  {
+   "sn": 815,
+   "kisi": "Benjamin Franklin"
+  },
+  {
+   "sn": 875,
+   "kisi": "David Rittenhouse"
+  },
+  {
+   "sn": 1000,
+   "kisi": "Thomas Robbins"
+  },
+  {
+   "sn": 1350,
+   "kisi": "Dave Lennox"
+  },
+  {
+   "sn": 1390,
+   "kisi": "Franz San Galli"
+  },
+  {
+   "sn": 1475,
+   "kisi": "Warren Johnson"
+  },
+  {
+   "sn": 1485,
+   "kisi": "Alice Parker"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  20,
+  1580
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  1560
+ ],
+ "cta": {
+  "bas_sn": 1660,
+  "sure_sn": 23,
+  "tur": "soru-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Videoda hiç soru yok; başlık sorusu yalnız ima. Kronolojik akış içinde yöntem kataloğu; tam_cevap topluluk sentezi olarak işaretlendi."
+}

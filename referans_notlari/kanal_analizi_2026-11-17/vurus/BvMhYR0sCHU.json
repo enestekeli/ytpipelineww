@@ -1,0 +1,204 @@
+{
+ "id": "BvMhYR0sCHU",
+ "sure_sn": 1511,
+ "kanca": {
+  "bitis_sn": 60,
+  "tur": "canlandirma",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "izleyicinin eski ev gözlemi"
+   },
+   {
+    "sn": 8,
+    "islev": "beş tuhaf nesne vitrini"
+   },
+   {
+    "sn": 22,
+    "islev": "iç ses sorusu: ne işe yarardı"
+   },
+   {
+    "sn": 27,
+    "islev": "vaat: hepsinin amacı vardı"
+   },
+   {
+    "sn": 35,
+    "islev": "üç kademe: ölüm, ev emeği, gizli hiyerarşi"
+   },
+   {
+    "sn": 45,
+    "islev": "tez: evler donmuş anlık fotoğraf"
+   },
+   {
+    "sn": 60,
+    "islev": "ilk madde: duvardaki jiletler"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 0,
+  "acik_soru_sn": 22,
+  "ilk_cevap_sn": 100,
+  "tam_cevap_sn": 1385,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 60,
+   "tur": "katalog-maddesi",
+   "ozet": "Jilet yarıkları",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 230,
+   "tur": "katalog-maddesi",
+   "ozet": "Çizme kazıyıcı ve at gübresi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 360,
+   "tur": "katalog-maddesi",
+   "ozet": "Vasistas pencereleri ve verem",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 535,
+   "tur": "katalog-maddesi",
+   "ozet": "Uyku verandası: temiz hava reçetesi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 755,
+   "tur": "katalog-maddesi",
+   "ozet": "Süt kapağı ve kömür kanalı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 905,
+   "tur": "katalog-maddesi",
+   "ozet": "Hizmetçi merdiveni, zil panosu, yemek asansörü",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1085,
+   "tur": "katalog-maddesi",
+   "ozet": "Vermont cadı pencereleri",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1265,
+   "tur": "katalog-maddesi",
+   "ozet": "Telefon nişi",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1380,
+   "tur": "kapanis",
+   "ozet": "Artık var olmayan sorunlara çözümler",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1490,
+   "tur": "cta",
+   "ozet": "Abone ve eski ev yorumu sorusu",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  27,
+  50,
+  1385,
+  1470
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 8,
+   "odeme_sn": 60,
+   "ne": "aynanın arkasındaki yarık"
+  },
+  {
+   "tohum_sn": 10,
+   "odeme_sn": 535,
+   "ne": "prizli ikinci kat verandası"
+  },
+  {
+   "tohum_sn": 10,
+   "odeme_sn": 905,
+   "ne": "mutfak arkasındaki ikinci merdiven"
+  },
+  {
+   "tohum_sn": 10,
+   "odeme_sn": 1085,
+   "ne": "45 derece eğik pencere"
+  },
+  {
+   "tohum_sn": 35,
+   "odeme_sn": 1060,
+   "ne": "görünmez kalması gerekenler"
+  },
+  {
+   "tohum_sn": 65,
+   "odeme_sn": 1440,
+   "ne": "jilet keşfi kapanışta"
+  }
+ ],
+ "doruk_sn": 1075,
+ "karsi_tez_sn": [
+  90,
+  1100,
+  1165
+ ],
+ "ahlaki_cekince_sn": [
+  1060
+ ],
+ "bugune_bag_sn": [
+  1340,
+  1440
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 210,
+   "basamak": 2
+  },
+  {
+   "sn": 280,
+   "basamak": 3
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 75,
+   "kisi": "King Camp Gillette"
+  },
+  {
+   "sn": 640,
+   "kisi": "Philip King Brown"
+  },
+  {
+   "sn": 690,
+   "kisi": "Katherine Ott"
+  },
+  {
+   "sn": 1230,
+   "kisi": "Devin Coleman"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  62
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  62,
+  240,
+  1290,
+  1440
+ ],
+ "cta": {
+  "bas_sn": 1490,
+  "sure_sn": 21,
+  "tur": "soru-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Saf madde listesi; her madde ne görürsün, gerçek amaç, tarihsel sorun, neden yok oldu, bugün nerede sırasıyla. Karanlık katman (hizmetçiler) %60–72'ye saklanmış."
+}

@@ -1,0 +1,277 @@
+{
+ "id": "d2ANMl30_AE",
+ "sure_sn": 1838,
+ "kanca": {
+  "bitis_sn": 59,
+  "tur": "mit-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "yaygın başlangıç tarihi + sahne"
+   },
+   {
+    "sn": 7,
+    "islev": "kısmi kabul + dörtlü neden listesi"
+   },
+   {
+    "sn": 17,
+    "islev": "aksiyom: savaşlar parça parça inşa edilir"
+   },
+   {
+    "sn": 24,
+    "islev": "süperlatif + bomba metaforu + sorumlular"
+   },
+   {
+    "sn": 38,
+    "islev": "ölü sayısı + daralan geri sarma üçlüsü"
+   },
+   {
+    "sn": 52,
+    "islev": "tez aforizması: mürekkep ve kan"
+   },
+   {
+    "sn": 59,
+    "islev": "kesin tarih/yer ile sahneye geçiş"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 7,
+  "acik_soru_sn": 1700,
+  "ilk_cevap_sn": 110,
+  "tam_cevap_sn": 1540,
+  "baslik_okunus_sn": [
+   54,
+   1538,
+   1772
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 59,
+   "tur": "katman",
+   "ozet": "Versay: sahne, kayıplar, kısıtlar, tazminat",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 270,
+   "tur": "arka-plan",
+   "ozet": "Almanya'nın içinden: aşağılanma, arkadan bıçaklanma miti",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 350,
+   "tur": "katman",
+   "ozet": "hiperenflasyon ve orta sınıfın yok oluşu",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 480,
+   "tur": "anlati",
+   "ozet": "başarısız darbe ve hapiste yazılan kitap",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 535,
+   "tur": "katman",
+   "ozet": "kredi planı, Amerikan sermayesi, sahte refah",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 605,
+   "tur": "katman",
+   "ozet": "kısır borç döngüsü",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 660,
+   "tur": "katman",
+   "ozet": "1929 çöküşü, işsizlik, Nazilerin yükselişi",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 818,
+   "tur": "katman",
+   "ozet": "Japonya, Mançurya, dişsiz Cemiyet",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 990,
+   "tur": "katman",
+   "ozet": "İtalya ve Etiyopya, sulandırılmış yaptırım",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1080,
+   "tur": "katman",
+   "ozet": "Versay'ın sökülmesi ve Ren kumarı",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1210,
+   "tur": "katman",
+   "ozet": "İspanya iç savaşı provası",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1315,
+   "tur": "katman",
+   "ozet": "ilhak, Südetler, Münih",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1440,
+   "tur": "anlati",
+   "ozet": "Çekoslovakya, garanti, pakt, Polonya",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1530,
+   "tur": "hukum",
+   "ozet": "başlamadı: ters kronolojik zincir",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1560,
+   "tur": "hukum",
+   "ozet": "karşı-olgusal 'eğer' zinciri, ama yapmadılar",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1620,
+   "tur": "ders",
+   "ozet": "otoriterliğin dört aşamalı örüntüsü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1700,
+   "tur": "hukum",
+   "ozet": "gerçekten kim sorumluydu",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1770,
+   "tur": "kapanis",
+   "ozet": "bir dahaki sefere; 'başladı' anaforası",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1795,
+   "tur": "bugun",
+   "ozet": "tarih kafiyelenir, bugünkü işaretler",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1826,
+   "tur": "cta",
+   "ozet": "koşullu abone",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  52,
+  810,
+  1540,
+  1745,
+  1772
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 45,
+   "odeme_sn": 1555,
+   "ne": "tek belge, tek oda, tek saray"
+  },
+  {
+   "tohum_sn": 145,
+   "odeme_sn": 1820,
+   "ne": "20 yıl yanan fitil → bir sonraki fitil"
+  },
+  {
+   "tohum_sn": 30,
+   "odeme_sn": 1715,
+   "ne": "inşa edenler listesi → 'X yarattı' listesi"
+  },
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1538,
+   "ne": "1 Eylül 1939 miti"
+  }
+ ],
+ "doruk_sn": 1540,
+ "karsi_tez_sn": [
+  7,
+  1705
+ ],
+ "ahlaki_cekince_sn": [
+  1712
+ ],
+ "bugune_bag_sn": [
+  1795
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 150,
+   "basamak": 4
+  },
+  {
+   "sn": 390,
+   "basamak": 4
+  },
+  {
+   "sn": 715,
+   "basamak": 3
+  },
+  {
+   "sn": 765,
+   "basamak": 3
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 485,
+   "kisi": "Adolf Hitler"
+  },
+  {
+   "sn": 545,
+   "kisi": "Charles Dawes"
+  },
+  {
+   "sn": 935,
+   "kisi": "Lord Lytton"
+  },
+  {
+   "sn": 990,
+   "kisi": "Benito Mussolini"
+  },
+  {
+   "sn": 1020,
+   "kisi": "Haile Selassie"
+  },
+  {
+   "sn": 1215,
+   "kisi": "Francisco Franco"
+  },
+  {
+   "sn": 1370,
+   "kisi": "Neville Chamberlain"
+  },
+  {
+   "sn": 1410,
+   "kisi": "Winston Churchill"
+  }
+ ],
+ "canlandirma_sn": [
+  270
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  270,
+  1770
+ ],
+ "cta": {
+  "bas_sn": 1826,
+  "sure_sn": 12,
+  "tur": "sadece-abone"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "info.json bölümleri (0, 8, 655, 907, 1443, 1824) otomatik görünüyor; 660 ve 1440 sınırlarıyla örtüşüyor. Heatmap zirveleri anlatı dorukları değil; 1680 sonrası yeniden izleme ~0."
+}

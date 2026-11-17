@@ -1,0 +1,337 @@
+{
+  "id": "sHz-38h3drM",
+  "sure_sn": 1849,
+  "kanca": {
+    "bitis_sn": 142,
+    "tur": "sahne-once",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "canlandırma: 6 Nisan 1941 Belgrad"
+      },
+      {
+        "sn": 30,
+        "islev": "geri sayım: Balkanlar düşüyor"
+      },
+      {
+        "sn": 45,
+        "islev": "istisna: biri hariç, Türkiye"
+      },
+      {
+        "sn": 50,
+        "islev": "tuhaflık: Türkiye neden ödül"
+      },
+      {
+        "sn": 80,
+        "islev": "ikinci tuhaflık: dostluk antlaşması"
+      },
+      {
+        "sn": 113,
+        "islev": "açık soru"
+      },
+      {
+        "sn": 120,
+        "islev": "üç nesne ipucu"
+      },
+      {
+        "sn": 135,
+        "islev": "tez cümlesi"
+      },
+      {
+        "sn": 142,
+        "islev": "köprü: Balkanların önemi"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 45,
+    "acik_soru_sn": 113,
+    "ilk_cevap_sn": 750,
+    "tam_cevap_sn": 1205,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 142,
+      "tur": "arka-plan",
+      "ozet": "Hitler'in doğu hedefi ve Balkan sorunu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 200,
+      "tur": "anlati",
+      "ozet": "Mussolini'nin Yunan fiyaskosu, Marita",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 290,
+      "tur": "anlati",
+      "ozet": "Yugoslav darbesi, Balkanların çöküşü",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 395,
+      "tur": "arka-plan",
+      "ozet": "Atatürk'ten İnönü'ye",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 520,
+      "tur": "katman",
+      "ozet": "kaçış maddeli ittifak, aktif tarafsızlık",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 585,
+      "tur": "katman",
+      "ozet": "Çakmak Hattı ve ordu",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 660,
+      "tur": "anlati",
+      "ozet": "von Papen ve Hitler'in mektubu",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 750,
+      "tur": "katman",
+      "ozet": "Gelibolu hayaleti",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 810,
+      "tur": "anlati",
+      "ozet": "Dostluk Antlaşması",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 865,
+      "tur": "katman",
+      "ozet": "kromit bağımlılığı ve Clodius",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1065,
+      "tur": "katman",
+      "ozet": "askerî coğrafya, Halder",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1140,
+      "tur": "vaka",
+      "ozet": "Gertrude planı ve Stalingrad",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1205,
+      "tur": "katman",
+      "ozet": "Barbarossa: en büyük neden",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1286,
+      "tur": "katman",
+      "ozet": "Montrö ve boğazlar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1380,
+      "tur": "anlati",
+      "ozet": "Adana ve Kahire'de oyalama",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1440,
+      "tur": "akibet",
+      "ozet": "saf değiştirme, sembolik savaş ilanı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1485,
+      "tur": "bedel",
+      "ozet": "kayıp kıyası, ekmek, Struma",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1575,
+      "tur": "akibet",
+      "ozet": "İnönü ve liderlerin akıbeti",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1630,
+      "tur": "bugun",
+      "ozet": "küçük ülke diplomasisi dersi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1650,
+      "tur": "hukum",
+      "ozet": "işgal Hitler'e değmezdi: sentez",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1700,
+      "tur": "karsi-tez",
+      "ozet": "eleştiri ve alternatif",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1725,
+      "tur": "kapanis",
+      "ozet": "Gertrude hayaleti, hiçbir şey olmadı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1817,
+      "tur": "cta",
+      "ozet": "bayrak emojisi ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    120,
+    880,
+    1050,
+    1230,
+    1650,
+    1795
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 120,
+      "odeme_sn": 750,
+      "ne": "Gelibolu hayaleti"
+    },
+    {
+      "tohum_sn": 120,
+      "odeme_sn": 865,
+      "ne": "kromit dağı"
+    },
+    {
+      "tohum_sn": 120,
+      "odeme_sn": 435,
+      "ne": "pragmatik cumhurbaşkanı"
+    },
+    {
+      "tohum_sn": 90,
+      "odeme_sn": 810,
+      "ne": "18 Haziran antlaşması"
+    },
+    {
+      "tohum_sn": 510,
+      "odeme_sn": 1530,
+      "ne": "ekmek–baba sözü"
+    },
+    {
+      "tohum_sn": 1140,
+      "odeme_sn": 1725,
+      "ne": "Gertrude planı"
+    }
+  ],
+  "doruk_sn": 1205,
+  "karsi_tez_sn": [
+    1700
+  ],
+  "ahlaki_cekince_sn": [
+    1540,
+    1700
+  ],
+  "bugune_bag_sn": [
+    1630
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 0,
+      "basamak": 2
+    },
+    {
+      "sn": 600,
+      "basamak": 3
+    },
+    {
+      "sn": 960,
+      "basamak": 4
+    },
+    {
+      "sn": 1010,
+      "basamak": 3
+    },
+    {
+      "sn": 1495,
+      "basamak": 3
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 210,
+      "kisi": "Mussolini"
+    },
+    {
+      "sn": 225,
+      "kisi": "Metaksas"
+    },
+    {
+      "sn": 315,
+      "kisi": "Kral II. Petar"
+    },
+    {
+      "sn": 400,
+      "kisi": "Atatürk"
+    },
+    {
+      "sn": 440,
+      "kisi": "İsmet İnönü"
+    },
+    {
+      "sn": 595,
+      "kisi": "Fevzi Çakmak"
+    },
+    {
+      "sn": 625,
+      "kisi": "Fahrettin Altay"
+    },
+    {
+      "sn": 665,
+      "kisi": "Franz von Papen"
+    },
+    {
+      "sn": 775,
+      "kisi": "Mustafa Kemal (Gelibolu)"
+    },
+    {
+      "sn": 820,
+      "kisi": "Şükrü Saracoğlu"
+    },
+    {
+      "sn": 990,
+      "kisi": "Albert Speer"
+    },
+    {
+      "sn": 1077,
+      "kisi": "Franz Halder"
+    },
+    {
+      "sn": 1385,
+      "kisi": "Churchill"
+    },
+    {
+      "sn": 1405,
+      "kisi": "Roosevelt"
+    }
+  ],
+  "canlandirma_sn": [
+    0
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    1080
+  ],
+  "cta": {
+    "bas_sn": 1817,
+    "sure_sn": 29,
+    "tur": "emoji-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Kancadaki üç nesne 435–865 arasında sırayla ödeniyor. En güçlü neden %65'e saklanmış."
+}

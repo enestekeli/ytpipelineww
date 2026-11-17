@@ -1,0 +1,278 @@
+{
+  "id": "EY1PcVJAmzk",
+  "sure_sn": 1697,
+  "kanca": {
+    "bitis_sn": 92,
+    "tur": "canlandirma",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "canlandırma: mücevherli dev sarayda yaşamak"
+      },
+      {
+        "sn": 15,
+        "islev": "canlandırma: tek gecede soyulup yola atılmak"
+      },
+      {
+        "sn": 25,
+        "islev": "doğrulama: masal değil belge"
+      },
+      {
+        "sn": 30,
+        "islev": "başlık açıklama biçiminde"
+      },
+      {
+        "sn": 35,
+        "islev": "bilinen kısım: padişahın sürgünü, şehzadelerin vurulması"
+      },
+      {
+        "sn": 57,
+        "islev": "açık soru: peki ya kadınlar?"
+      },
+      {
+        "sn": 65,
+        "islev": "süperlatif vaat + dehşet listesi"
+      },
+      {
+        "sn": 80,
+        "islev": "kaynak: tanıklık kitabı"
+      },
+      {
+        "sn": 90,
+        "islev": "köprü: neye sahip olduklarını anla"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 15,
+    "acik_soru_sn": 57,
+    "ilk_cevap_sn": 545,
+    "tam_cevap_sn": 1235,
+    "baslik_okunus_sn": [
+      30,
+      1235
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 92,
+      "tur": "arka-plan",
+      "ozet": "Babür serveti, harem dünyası, güçlü prensesler",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 185,
+      "tur": "arka-plan",
+      "ozet": "son padişahın şair sarayı, prensesin çocukluğu",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 270,
+      "tur": "anlati",
+      "ozet": "1857 isyanının sebepleri, Delhi'ye giriş",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 360,
+      "tur": "anlati",
+      "ozet": "kuşatma, saraydaki açlık, Delhi'nin düşüşü",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 450,
+      "tur": "anlati",
+      "ozet": "Kan Kapısı: şehzadelerin vurulması",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 520,
+      "tur": "kopru",
+      "ozet": "kadınların görünmez silinişi",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 545,
+      "tur": "akibet",
+      "ozet": "prensesin son gecesi, kaçış, kulübe, hac gemisi",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 692,
+      "tur": "akibet",
+      "ozet": "tanıklık kitabı ve şairin sert gözlemi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 765,
+      "tur": "bedel",
+      "ozet": "Delhi'nin cezalandırılması, sarayın kışlaya dönüşü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 880,
+      "tur": "akibet",
+      "ozet": "padişahın davası, Rangoon sürgünü, ölümü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1020,
+      "tur": "akibet",
+      "ozet": "dağılma, kimlik gizleme, yoksullaşma",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1105,
+      "tur": "bugun",
+      "ozet": "torunlar: ayda 70 dolar, Kızıl Kale davası",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1230,
+      "tur": "hukum",
+      "ozet": "kasıtlı imha: hanedan kadınlar üzerinden sürer",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1320,
+      "tur": "anlati",
+      "ozet": "şiirin yağması ve tanıklıkların kurtuluşu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1410,
+      "tur": "ders",
+      "ozet": "fethin mekaniği, Romanov paraleli",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1470,
+      "tur": "ders",
+      "ozet": "tarihi kim yazar, kim silinir",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1530,
+      "tur": "bugun",
+      "ozet": "turistler ve musluk başındaki torun",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1565,
+      "tur": "kapanis",
+      "ozet": "tanıklığın değeri, gemi sahnesiyle çember",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1668,
+      "tur": "cta",
+      "ozet": "beğen, abone, diğer videolar",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    65,
+    545,
+    1235,
+    1440,
+    1630
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 80,
+      "odeme_sn": 1350,
+      "ne": "tanıklık kitabı"
+    },
+    {
+      "tohum_sn": 660,
+      "odeme_sn": 1650,
+      "ne": "gemideki tarikat sorusu"
+    },
+    {
+      "tohum_sn": 1125,
+      "odeme_sn": 1540,
+      "ne": "torun gelin"
+    },
+    {
+      "tohum_sn": 15,
+      "odeme_sn": 550,
+      "ne": "tek gece"
+    }
+  ],
+  "doruk_sn": 740,
+  "karsi_tez_sn": [],
+  "ahlaki_cekince_sn": [
+    400,
+    1200
+  ],
+  "bugune_bag_sn": [
+    1105,
+    1530
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 110,
+      "basamak": 3
+    },
+    {
+      "sn": 1160,
+      "basamak": 2
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 40,
+      "kisi": "Bahadur Shah Zafar"
+    },
+    {
+      "sn": 50,
+      "kisi": "William Hodson"
+    },
+    {
+      "sn": 82,
+      "kisi": "Khwaja Hasan Nizami"
+    },
+    {
+      "sn": 155,
+      "kisi": "Jahanara"
+    },
+    {
+      "sn": 205,
+      "kisi": "Mirza Ghalib"
+    },
+    {
+      "sn": 260,
+      "kisi": "Kulsum Zamani Begum"
+    },
+    {
+      "sn": 990,
+      "kisi": "Zeenat Mahal"
+    },
+    {
+      "sn": 1108,
+      "kisi": "Laila Umahani"
+    },
+    {
+      "sn": 1125,
+      "kisi": "Sultana Begum"
+    },
+    {
+      "sn": 1205,
+      "kisi": "Yakub Habibuddin Tusi"
+    }
+  ],
+  "canlandirma_sn": [
+    0,
+    15
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    0,
+    1165
+  ],
+  "cta": {
+    "bas_sn": 1668,
+    "sure_sn": 29,
+    "tur": "sadece-abone"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Bir prensesin yolculuğu omurga; sayı çok az, kanıt dili tanıklık. CTA beğen+abone, yorum çağrısı yok."
+}

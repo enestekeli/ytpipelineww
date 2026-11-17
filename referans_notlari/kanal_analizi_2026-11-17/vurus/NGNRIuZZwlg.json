@@ -1,0 +1,352 @@
+{
+  "id": "NGNRIuZZwlg",
+  "sure_sn": 2609,
+  "kanca": {
+    "bitis_sn": 178,
+    "tur": "sonuctan-geri",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "bugünün sınırları, savaşları, kampları sayılıyor"
+      },
+      {
+        "sn": 20,
+        "islev": "geriye çizilen çizgi: kapalı odalar"
+      },
+      {
+        "sn": 40,
+        "islev": "haftalarda çizilen harita, süren sonuç"
+      },
+      {
+        "sn": 50,
+        "islev": "1916 sahnesi: siperler"
+      },
+      {
+        "sn": 70,
+        "islev": "toprak alınmadan, sorulmadan gizli bölüşüm"
+      },
+      {
+        "sn": 85,
+        "islev": "pivot: emperyalizm hikâyesinin eksik yarısı"
+      },
+      {
+        "sn": 100,
+        "islev": "mali mimari vaadi: her sınırın ardında bilanço"
+      },
+      {
+        "sn": 125,
+        "islev": "ders kitabında olmayan aktörler"
+      },
+      {
+        "sn": 145,
+        "islev": "açık yol haritası: beş başlık"
+      },
+      {
+        "sn": 175,
+        "islev": "köprü: çok daha geriye gitmek gerek"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 30,
+    "acik_soru_sn": null,
+    "ilk_cevap_sn": 480,
+    "tam_cevap_sn": 1645,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 178,
+      "tur": "arka-plan",
+      "ozet": "Osmanlı'nın çöküşü, 'hasta adam'",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 240,
+      "tur": "arka-plan",
+      "ozet": "Avrupa güçleri Osmanlı topraklarına göz dikiyor",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 300,
+      "tur": "anlati",
+      "ozet": "D'Arcy imtiyazı ve fışkıran kuyu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 390,
+      "tur": "katman",
+      "ozet": "Churchill, donanmanın petrole geçişi, %51 hisse",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 505,
+      "tur": "katman",
+      "ozet": "Mezopotamya petrolü, Gulbenkian, TPC",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 590,
+      "tur": "kopru",
+      "ozet": "savaş: aynı toprak için çoklu sözler",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 630,
+      "tur": "vaka",
+      "ozet": "McMahon–Hüseyin sözü ve Arap İsyanı",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 790,
+      "tur": "vaka",
+      "ozet": "Sykes-Picot gizli anlaşması",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 900,
+      "tur": "vaka",
+      "ozet": "Balfour Deklarasyonu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 980,
+      "tur": "katman",
+      "ozet": "Rothschild ailesi, Edmond'un 50 yıllık yatırımı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1290,
+      "tur": "katman",
+      "ozet": "mektup neden Rothschild'e yazıldı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1350,
+      "tur": "katman",
+      "ozet": "Britanya'nın gerekçeleri: ABD, Rusya, finans, Süveyş",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1505,
+      "tur": "katman",
+      "ozet": "yeraltı nehri: petrol, Balfour'un Mezopotamya sözü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1570,
+      "tur": "katman",
+      "ozet": "ateşkes sonrası Musul, San Remo'da sınır–hisse takası",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1680,
+      "tur": "katman",
+      "ozet": "ABD şirketleri, IPC, Kırmızı Çizgi Anlaşması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1790,
+      "tur": "katman",
+      "ozet": "Rothschild'lerin iki taraflı çıkarı: yapısal",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1830,
+      "tur": "akibet",
+      "ozet": "gizli antlaşmaların ifşası, Faysal, Lawrence",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1950,
+      "tur": "akibet",
+      "ozet": "mandalar: Suriye'nin yıkılışı, Lübnan'ın bölünmesi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2040,
+      "tur": "akibet",
+      "ozet": "Kürtlerin silinen sözü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2100,
+      "tur": "akibet",
+      "ozet": "Irak'ın kurulması, mezhep yönetimi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2160,
+      "tur": "akibet",
+      "ozet": "Filistin, 1936–39, Nakba",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2280,
+      "tur": "bugun",
+      "ozet": "petrol mirası, millîleştirme, IŞİD 2014",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2380,
+      "tur": "karsi-tez",
+      "ozet": "Rothschild mirasına iki yönlü bakış",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 2425,
+      "tur": "ders",
+      "ozet": "harita ile sermayenin görünmez ilişkisi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2520,
+      "tur": "bugun",
+      "ozet": "1916 çizgileri hâlâ kan döküyor",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2570,
+      "tur": "kapanis",
+      "ozet": "son kısmı yanlış hesapladılar ama hasar verildi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2588,
+      "tur": "cta",
+      "ozet": "koşullu paylaşma ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    100,
+    1645,
+    1800,
+    2440,
+    2550
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 2550,
+      "ne": "bugünkü Orta Doğu manşetleri"
+    },
+    {
+      "tohum_sn": 40,
+      "odeme_sn": 860,
+      "ne": "haftalarda çizilen harita: Akka–Kerkük çizgisi"
+    },
+    {
+      "tohum_sn": 500,
+      "odeme_sn": 1580,
+      "ne": "Musul petrolü"
+    },
+    {
+      "tohum_sn": 530,
+      "odeme_sn": 1720,
+      "ne": "Gulbenkian'ın %5 hissesi"
+    },
+    {
+      "tohum_sn": 1050,
+      "odeme_sn": 1790,
+      "ne": "Rothschild'lerin Shell hisseleri"
+    },
+    {
+      "tohum_sn": 680,
+      "odeme_sn": 1850,
+      "ne": "Araplara verilen sözün ifşası"
+    }
+  ],
+  "doruk_sn": 1645,
+  "karsi_tez_sn": [
+    85,
+    2380
+  ],
+  "ahlaki_cekince_sn": [
+    1365,
+    1800,
+    2345,
+    2380
+  ],
+  "bugune_bag_sn": [
+    0,
+    2075,
+    2140,
+    2250,
+    2340,
+    2520
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 335,
+      "basamak": 3
+    },
+    {
+      "sn": 545,
+      "basamak": 4
+    },
+    {
+      "sn": 1180,
+      "basamak": 3
+    },
+    {
+      "sn": 1240,
+      "basamak": 3
+    },
+    {
+      "sn": 1710,
+      "basamak": 2
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 330,
+      "kisi": "William Knox D'Arcy"
+    },
+    {
+      "sn": 395,
+      "kisi": "Winston Churchill"
+    },
+    {
+      "sn": 525,
+      "kisi": "Calouste Gulbenkian"
+    },
+    {
+      "sn": 640,
+      "kisi": "Henry McMahon, Hussein bin Ali"
+    },
+    {
+      "sn": 735,
+      "kisi": "Faysal, T. E. Lawrence"
+    },
+    {
+      "sn": 810,
+      "kisi": "Mark Sykes, François Georges-Picot"
+    },
+    {
+      "sn": 945,
+      "kisi": "Walter Rothschild"
+    },
+    {
+      "sn": 1060,
+      "kisi": "Edmond de Rothschild"
+    },
+    {
+      "sn": 1320,
+      "kisi": "Chaim Weizmann"
+    },
+    {
+      "sn": 2120,
+      "kisi": "Percy Cox"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 2588,
+    "sure_sn": 21,
+    "tur": "kisa-muhur"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Bugünle açılıp bugünle kapanan çember. CTA koşullu paylaşma; şemadaki türlere tam uymuyor."
+}

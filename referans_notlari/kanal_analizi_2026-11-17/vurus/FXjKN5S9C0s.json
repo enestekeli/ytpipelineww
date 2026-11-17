@@ -1,0 +1,373 @@
+{
+  "id": "FXjKN5S9C0s",
+  "sure_sn": 2692,
+  "kanca": {
+    "bitis_sn": 155,
+    "tur": "tez-once",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "tez: imparatorluk düşüşünün oyun kitabı"
+      },
+      {
+        "sn": 12,
+        "islev": "içeridekiler düşüşü fark etmez"
+      },
+      {
+        "sn": 25,
+        "islev": "Hollanda modern kapitalizmi icat etti"
+      },
+      {
+        "sn": 40,
+        "islev": "ölçek: ticaretin üçte biri, 2 milyon nüfus"
+      },
+      {
+        "sn": 60,
+        "islev": "tek cümlelik çöküş, aşınma"
+      },
+      {
+        "sn": 85,
+        "islev": "bugüne yönlendirme: hikâye şimdi için"
+      },
+      {
+        "sn": 100,
+        "islev": "nokta nokta paraleller: gulden/dolar, VOC, savaş"
+      },
+      {
+        "sn": 150,
+        "islev": "tanıdık retorik soru, başa dönüş"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 0,
+    "acik_soru_sn": null,
+    "ilk_cevap_sn": 545,
+    "tam_cevap_sn": 2025,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 155,
+      "tur": "arka-plan",
+      "ozet": "VOC'nin kuruluşu ve ilk halka arz",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 225,
+      "tur": "arka-plan",
+      "ozet": "VOC'nin gücü ve tahmini değeri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 290,
+      "tur": "arka-plan",
+      "ozet": "gulden ve Amsterdam Bankası",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 330,
+      "tur": "arka-plan",
+      "ozet": "sistemin motoru, altın çağ verileri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 360,
+      "tur": "anlati",
+      "ozet": "1650 Amsterdam'da yürüyüş canlandırması",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 495,
+      "tur": "kopru",
+      "ozet": "başarının içindeki çöküş tohumu",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 540,
+      "tur": "katman",
+      "ozet": "VOC bürokrasisi ve yapısal yolsuzluk",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 625,
+      "tur": "katman",
+      "ozet": "sahte raporlar, borçla temettü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 660,
+      "tur": "katman",
+      "ozet": "model eskiyor, rakipler yükseliyor",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 720,
+      "tur": "katman",
+      "ozet": "sermayenin İngiliz tahvillerine kaçışı",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 780,
+      "tur": "katman",
+      "ozet": "1.–3. İngiliz-Hollanda savaşlarının birikimli maliyeti",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 875,
+      "tur": "anlati",
+      "ozet": "4. savaşın tetiklenmesi: Sint Eustatius",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 960,
+      "tur": "anlati",
+      "ozet": "ekonomik boğma, VOC ödemeleri durdurur",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1020,
+      "tur": "anlati",
+      "ozet": "banka hücumu ve guldenin çöküşü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1110,
+      "tur": "akibet",
+      "ozet": "VOC'nin ve bankanın sonu, Fransız işgali",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1145,
+      "tur": "bedel",
+      "ozet": "Banda ve Batavya katliamları, tekel rantı",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1290,
+      "tur": "bugun",
+      "ozet": "Dalio'nun düşüş göstergeleri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1350,
+      "tur": "bugun",
+      "ozet": "ABD borcu ve Holland borcu kıyası",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1410,
+      "tur": "bugun",
+      "ozet": "doların rezerv payı ve alternatifler",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1530,
+      "tur": "bugun",
+      "ozet": "doların yaptırım aracına dönüşmesi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1590,
+      "tur": "bugun",
+      "ozet": "rekabet avantajının aşınması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1705,
+      "tur": "bugun",
+      "ozet": "siyasi parçalanma",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1830,
+      "tur": "bugun",
+      "ozet": "finansallaşma ve 2008",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1910,
+      "tur": "bugun",
+      "ozet": "gerileyen hegemonun saldırganlığı, tarifeler",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2025,
+      "tur": "ders",
+      "ozet": "rezerv statüsü gücün sonucu",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 2070,
+      "tur": "katman",
+      "ozet": "guldenden sterline geçiş",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2205,
+      "tur": "bugun",
+      "ozet": "yönetilen mi kaotik mi düşüş",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2275,
+      "tur": "karsi-tez",
+      "ozet": "ABD çok daha büyük, geçişler yavaş",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2340,
+      "tur": "ders",
+      "ozet": "düşüş tohumu zirvede ekilir",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2400,
+      "tur": "ders",
+      "ozet": "makul kararların birikimi",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 2460,
+      "tur": "akibet",
+      "ozet": "bugünkü Hollanda: etkili ama hegemon değil",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2505,
+      "tur": "bugun",
+      "ozet": "2026 göstergeleri, uyarı ama kehanet değil",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 2580,
+      "tur": "kapanis",
+      "ozet": "asıl soru ve oyun kitabı çemberi",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 2670,
+      "tur": "cta",
+      "ozet": "içerikten soru-yorum ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    0,
+    90,
+    1290,
+    2340,
+    2510,
+    2655
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 2655,
+      "ne": "imparatorlukların oyun kitabı"
+    },
+    {
+      "tohum_sn": 12,
+      "odeme_sn": 2505,
+      "ne": "düşüş yaşanırken fark edilmez"
+    },
+    {
+      "tohum_sn": 110,
+      "odeme_sn": 1020,
+      "ne": "guldenin banka hücumunda ölümü"
+    },
+    {
+      "tohum_sn": 115,
+      "odeme_sn": 1410,
+      "ne": "doların rezerv payı düşüşü"
+    },
+    {
+      "tohum_sn": 120,
+      "odeme_sn": 880,
+      "ne": "4. İngiliz-Hollanda Savaşı"
+    },
+    {
+      "tohum_sn": 125,
+      "odeme_sn": 540,
+      "ne": "VOC'nin yolsuzlukla çöküşü"
+    }
+  ],
+  "doruk_sn": 1045,
+  "karsi_tez_sn": [
+    2275,
+    2550
+  ],
+  "ahlaki_cekince_sn": [
+    2000,
+    2275,
+    2550
+  ],
+  "bugune_bag_sn": [
+    85,
+    1290,
+    1830,
+    1910,
+    2205,
+    2505,
+    2580
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 40,
+      "basamak": 2
+    },
+    {
+      "sn": 225,
+      "basamak": 4
+    },
+    {
+      "sn": 965,
+      "basamak": 2
+    },
+    {
+      "sn": 1050,
+      "basamak": 3
+    },
+    {
+      "sn": 1350,
+      "basamak": 4
+    },
+    {
+      "sn": 1410,
+      "basamak": 5
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 935,
+      "kisi": "Henry Laurens"
+    },
+    {
+      "sn": 1145,
+      "kisi": "Jan Pieterszoon Coen"
+    },
+    {
+      "sn": 1295,
+      "kisi": "Ray Dalio"
+    },
+    {
+      "sn": 2000,
+      "kisi": "Donald Trump"
+    },
+    {
+      "sn": 2085,
+      "kisi": "William of Orange"
+    }
+  ],
+  "canlandirma_sn": [
+    360
+  ],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 2670,
+    "sure_sn": 22,
+    "tur": "soru-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "İki kefe: ilk %48 geçmiş, sonrası bugün. 34:30'da kanaldaki önceki videoya gönderme var."
+}

@@ -1,0 +1,285 @@
+{
+  "id": "2WMuOqlMBhg",
+  "sure_sn": 1694,
+  "kanca": {
+    "bitis_sn": 105,
+    "tur": "belge",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "mektup hitabıyla açılış"
+      },
+      {
+        "sn": 5,
+        "islev": "tarih ve yer: bunker"
+      },
+      {
+        "sn": 12,
+        "islev": "mektubun içeriği"
+      },
+      {
+        "sn": 20,
+        "islev": "çocukları neden yanına aldığı"
+      },
+      {
+        "sn": 22,
+        "islev": "gecikmeli alıcı: esir kampındaki oğul"
+      },
+      {
+        "sn": 35,
+        "islev": "çaresizlik"
+      },
+      {
+        "sn": 37,
+        "islev": "üç gün sonra altı ölü + yaşlar"
+      },
+      {
+        "sn": 50,
+        "islev": "tek çocuk hayatta"
+      },
+      {
+        "sn": 57,
+        "islev": "hikâye kampta bitmiyor"
+      },
+      {
+        "sn": 60,
+        "islev": "ileri sarma: servet, kızlar, kaza"
+      },
+      {
+        "sn": 75,
+        "islev": "iki iplik çerçevesi"
+      },
+      {
+        "sn": 90,
+        "islev": "kaynak listesi"
+      },
+      {
+        "sn": 102,
+        "islev": "köprü: trende başla"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 57,
+    "acik_soru_sn": 1620,
+    "ilk_cevap_sn": 770,
+    "tam_cevap_sn": 1620,
+    "baslik_okunus_sn": [
+      1620
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 105,
+      "tur": "arka-plan",
+      "ozet": "anne-babanın evliliği, doğum, sanayi imparatorluğu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 175,
+      "tur": "anlati",
+      "ozet": "boşanma, yeni evlilik, velayet çelişkisi, çocuklar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 300,
+      "tur": "anlati",
+      "ozet": "oğulun savaşı ve esir düşmesi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 370,
+      "tur": "vaka",
+      "ozet": "babanın fabrikalarında zorla çalıştırma (eş zamanlı ironi)",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 460,
+      "tur": "anlati",
+      "ozet": "bunker ve annenin mektubu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 595,
+      "tur": "anlati",
+      "ozet": "çocukların ölümü: çelişen tanıklar, kalıntılar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 735,
+      "tur": "akibet",
+      "ozet": "mektubun ulaşması, sessizlik, tahliye",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 775,
+      "tur": "akibet",
+      "ozet": "babanın hafif sınıflandırılması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 870,
+      "tur": "akibet",
+      "ozet": "eğitim, evlilik, 1954 mirası",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 960,
+      "tur": "akibet",
+      "ozet": "şirketler, yüzen araba, abinin BMW kararı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1065,
+      "tur": "akibet",
+      "ozet": "havacılık ve 1967 kazası",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1195,
+      "tur": "akibet",
+      "ozet": "paranın akıbeti: miras, Kuveyt, dul eşin ölümü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1290,
+      "tur": "bugun",
+      "ozet": "kızların holdingi ve milyarlar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1410,
+      "tur": "bedel",
+      "ozet": "ailenin hesaplaşması: belgesel ve tarih çalışması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1500,
+      "tur": "hukum",
+      "ozet": "savunma ve eleştirmenler: biri ötekini iptal etmiyor",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1615,
+      "tur": "kapanis",
+      "ozet": "fiil listesiyle özet, sadakat öğüdü çemberi",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1655,
+      "tur": "cta",
+      "ozet": "ahlaki soru, abone, içerik köprüsü",
+      "bitis": "soru"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    75,
+    1610,
+    1630
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 540,
+      "ne": "annenin mektubu"
+    },
+    {
+      "tohum_sn": 540,
+      "odeme_sn": 1640,
+      "ne": "sadakat öğüdü"
+    },
+    {
+      "tohum_sn": 160,
+      "odeme_sn": 1050,
+      "ne": "abi (BMW)"
+    },
+    {
+      "tohum_sn": 65,
+      "odeme_sn": 1110,
+      "ne": "açıklanamamış kaza"
+    },
+    {
+      "tohum_sn": 65,
+      "odeme_sn": 1310,
+      "ne": "milyarder kızlar"
+    }
+  ],
+  "doruk_sn": 640,
+  "karsi_tez_sn": [
+    1505,
+    1590
+  ],
+  "ahlaki_cekince_sn": [
+    205,
+    690,
+    845,
+    1180
+  ],
+  "bugune_bag_sn": [
+    1290,
+    1400
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 400,
+      "basamak": 3
+    },
+    {
+      "sn": 1260,
+      "basamak": 4
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 0,
+      "kisi": "Magda Goebbels"
+    },
+    {
+      "sn": 22,
+      "kisi": "Harald Quandt"
+    },
+    {
+      "sn": 45,
+      "kisi": "Joseph Goebbels"
+    },
+    {
+      "sn": 110,
+      "kisi": "Günther Quandt"
+    },
+    {
+      "sn": 160,
+      "kisi": "Herbert Quandt"
+    },
+    {
+      "sn": 485,
+      "kisi": "Hanna Reitsch"
+    },
+    {
+      "sn": 520,
+      "kisi": "Erna Flegel"
+    },
+    {
+      "sn": 600,
+      "kisi": "Helmut Kunz"
+    },
+    {
+      "sn": 880,
+      "kisi": "Inge Quandt"
+    },
+    {
+      "sn": 1440,
+      "kisi": "Joachim Scholtyseck"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1655,
+    "sure_sn": 39,
+    "tur": "soru-yorum"
+  },
+  "ortada_cta_sn": [
+    855
+  ],
+  "notlar": "Başlık sorusu kancada ima, kapanışta açıkça soruluyor. Ortadaki CTA yalnız düzeltme çağrısı (abone yok)."
+}

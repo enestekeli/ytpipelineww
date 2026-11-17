@@ -1,0 +1,262 @@
+{
+ "id": "ahUtiSKEVDc",
+ "sure_sn": 1963,
+ "kanca": {
+  "bitis_sn": 114,
+  "tur": "sahne-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "kesin sahne: tarih, cephe uzunluğu, rakam yağmuru"
+   },
+   {
+    "sn": 26,
+    "islev": "süperlatif: tarihin en büyük işgal gücü"
+   },
+   {
+    "sn": 33,
+    "islev": "paradoks: müttefik gibiydiler, dört kanıt"
+   },
+   {
+    "sn": 54,
+    "islev": "ana soru açıkça"
+   },
+   {
+    "sn": 63,
+    "islev": "ders kitabı cevapları: kısmen doğru ama tembel"
+   },
+   {
+    "sn": 76,
+    "islev": "kanıt vaadi: belgeler listesi"
+   },
+   {
+    "sn": 91,
+    "islev": "tez çerçevesi: üç krizin çarpışması"
+   },
+   {
+    "sn": 106,
+    "islev": "karanlık nüans: onun bakışından mantıklı"
+   },
+   {
+    "sn": 112,
+    "islev": "zaman sıçraması köprüsü: hapishane hücresi"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 33,
+  "acik_soru_sn": 54,
+  "ilk_cevap_sn": 125,
+  "tam_cevap_sn": 1648,
+  "baslik_okunus_sn": [
+   1641
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 114,
+   "tur": "katman",
+   "ozet": "ideoloji: Kavgam ve yaşam alanı",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 261,
+   "tur": "arka-plan",
+   "ozet": "paktın nedeni, I. DS abluka travması, gizli protokol",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 363,
+   "tur": "katman",
+   "ozet": "paktın ekonomik ikizi: Sovyet hammaddesi",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 459,
+   "tur": "katman",
+   "ozet": "strateji: İngiltere'nin iki umudu",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 622,
+   "tur": "katman",
+   "ozet": "kaynak: petrol, Romanya ve Bakü",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 838,
+   "tur": "katman",
+   "ozet": "kaynak: gıda ve Açlık Planı",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1099,
+   "tur": "katman",
+   "ozet": "zamanlama: neden 1941, Kış Savaşı dersi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1287,
+   "tur": "karsi-tez",
+   "ozet": "önleyici savaş tezi belgelerle çürütülür",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1380,
+   "tur": "anlati",
+   "ozet": "direktif, plan, beş haftalık gecikme",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1470,
+   "tur": "anlati",
+   "ozet": "işgal, ilk zafer, çözülme",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1550,
+   "tur": "bedel",
+   "ozet": "insan maliyeti ve yok etme savaşı",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1640,
+   "tur": "hukum",
+   "ozet": "başlık sorusu: tek neden değil yakınsama",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1745,
+   "tur": "ders",
+   "ozet": "dağ evine dönüş, kaynak takıntısı örüntüsü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1815,
+   "tur": "hukum",
+   "ozet": "hata değil, rejimin amacıydı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1860,
+   "tur": "bugun",
+   "ozet": "örüntü farklı biçimlerde tekrarlanabilir",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1940,
+   "tur": "cta",
+   "ozet": "teşekkür, beğeni, abone, seri vaadi",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  91,
+  1105,
+  1648,
+  1742,
+  1835
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 91,
+   "odeme_sn": 1648,
+   "ne": "üç kriz → aynı sırayla geri sayım"
+  },
+  {
+   "tohum_sn": 112,
+   "odeme_sn": 1865,
+   "ne": "hapishane kitabı → 16 yıllık açık vaat"
+  },
+  {
+   "tohum_sn": 455,
+   "odeme_sn": 1745,
+   "ne": "dağ evi konferansı → dağ evi terası"
+  },
+  {
+   "tohum_sn": 40,
+   "odeme_sn": 420,
+   "ne": "Sovyet petrolü Alman tanklarını yürütüyor → ironi"
+  },
+  {
+   "tohum_sn": 300,
+   "odeme_sn": 870,
+   "ne": "abluka açlığı rakamı → gıda katmanı"
+  }
+ ],
+ "doruk_sn": 1000,
+ "karsi_tez_sn": [
+  63,
+  1287
+ ],
+ "ahlaki_cekince_sn": [],
+ "bugune_bag_sn": [
+  1880,
+  1925
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 0,
+   "basamak": 4
+  },
+  {
+   "sn": 630,
+   "basamak": 3
+  },
+  {
+   "sn": 740,
+   "basamak": 3
+  },
+  {
+   "sn": 1050,
+   "basamak": 4
+  },
+  {
+   "sn": 1555,
+   "basamak": 2
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 315,
+   "kisi": "Joseph Stalin"
+  },
+  {
+   "sn": 325,
+   "kisi": "Joachim von Ribbentrop"
+  },
+  {
+   "sn": 328,
+   "kisi": "Vyacheslav Molotov"
+  },
+  {
+   "sn": 465,
+   "kisi": "Winston Churchill"
+  },
+  {
+   "sn": 715,
+   "kisi": "Ion Antonescu"
+  },
+  {
+   "sn": 890,
+   "kisi": "Herbert Backe"
+  },
+  {
+   "sn": 1050,
+   "kisi": "Timothy Snyder"
+  },
+  {
+   "sn": 1300,
+   "kisi": "Viktor Suvorov"
+  }
+ ],
+ "canlandirma_sn": [],
+ "dogrudan_hitap_yogun_sn": [],
+ "cta": {
+  "bas_sn": 1940,
+  "sure_sn": 23,
+  "tur": "uzun"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Kancada sayılı çerçeve ilan edilip katmanlar aynı sırayla açılıyor, hükümde geri sayılıyor. Bölüm kapıları çoğunlukla soru."
+}

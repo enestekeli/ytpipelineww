@@ -1,0 +1,309 @@
+{
+ "id": "Biw97wTigyQ",
+ "sure_sn": 1758,
+ "kanca": {
+  "bitis_sn": 108,
+  "tur": "sahne-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "şimdiki zamanla kesin sahne: saat, tarih, son fotoğraf"
+   },
+   {
+    "sn": 31,
+    "islev": "kırılma: dakiklik bugün sorun"
+   },
+   {
+    "sn": 33,
+    "islev": "hassasiyet merdiveni: mesafe, avcı, dakika"
+   },
+   {
+    "sn": 50,
+    "islev": "sızıntı: güzergâh radyoda yayınlandı"
+   },
+   {
+    "sn": 58,
+    "islev": "sonuç önceden verilir: ölümler"
+   },
+   {
+    "sn": 64,
+    "islev": "mit: operasyon adı intikam der"
+   },
+   {
+    "sn": 72,
+    "islev": "pivot: hesaplı bahis, üçlü bahis"
+   },
+   {
+    "sn": 90,
+    "islev": "açık soru: intikam mı soğuk takas mı"
+   },
+   {
+    "sn": 95,
+    "islev": "kaynak vaadi"
+   },
+   {
+    "sn": 105,
+    "islev": "köprü: gerçekte kimdi"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 72,
+  "acik_soru_sn": 90,
+  "ilk_cevap_sn": 540,
+  "tam_cevap_sn": 1665,
+  "baslik_okunus_sn": [
+   1658
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 108,
+   "tur": "arka-plan",
+   "ozet": "Amerika'yı tanıyan savaş karşıtı amiral",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 210,
+   "tur": "arka-plan",
+   "ozet": "paradoks, uydurma övünme, ABD'de nefret",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 285,
+   "tur": "anlati",
+   "ozet": "kaybedilen savaş, hava taarruzu, ziyaret kararı",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 360,
+   "tur": "katman",
+   "ozet": "istihbarat: yayınlanan mesaj, kırılan şifre",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 510,
+   "tur": "katman",
+   "ozet": "karar odası: yerine kim gelir, takas hesabı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 600,
+   "tur": "karsi-tez",
+   "ozet": "başkan emri efsanesi kanıtsız",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 680,
+   "tur": "anlati",
+   "ozet": "lojistik: dolambaçlı rota, yakıt, pusula, dakika",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 810,
+   "tur": "anlati",
+   "ozet": "Japon tarafı: göz ardı edilen uyarılar",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 885,
+   "tur": "anlati",
+   "ozet": "kalkış ve saldırı",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1015,
+   "tur": "akibet",
+   "ozet": "enkaz, ceset efsanesi, cenaze, propaganda",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1160,
+   "tur": "katman",
+   "ozet": "Japon soruşturması şifreyi sorgulamaz",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1210,
+   "tur": "katman",
+   "ozet": "asıl tehdit Amerikalılar: gevezelik ve örtbas",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1350,
+   "tur": "vaka",
+   "ozet": "tetiği kim çekti: kredi davası",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1440,
+   "tur": "karsi-tez",
+   "ozet": "eleştirmenlerin üç argümanı, hukuki savunma",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1605,
+   "tur": "bedel",
+   "ozet": "Japon tarafının yası, kurtulanın sonu",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1658,
+   "tur": "hukum",
+   "ozet": "başlık sorusu: takas ve bilgi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1718,
+   "tur": "cta",
+   "ozet": "karar koltuğu sorusu, beğeni, abone, sonraki video",
+   "bitis": "soru"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  72,
+  535,
+  595,
+  665,
+  1345,
+  1665,
+  1700
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 15,
+   "odeme_sn": 900,
+   "ne": "dakiklik → hesaplanan dakikada buluşma"
+  },
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 880,
+   "ne": "kalkış sahnesi ortada ödenir"
+  },
+  {
+   "tohum_sn": 90,
+   "odeme_sn": 1435,
+   "ne": "intikam mı takas mı sorusu"
+  },
+  {
+   "tohum_sn": 210,
+   "odeme_sn": 1220,
+   "ne": "Beyaz Saray övünmesi → pilotun açık telsizi"
+  },
+  {
+   "tohum_sn": 120,
+   "odeme_sn": 1110,
+   "ne": "gençlikteki deniz savaşı → aynı savaşın kahramanıyla cenaze kıyası"
+  },
+  {
+   "tohum_sn": 480,
+   "odeme_sn": 1505,
+   "ne": "genç şifre subayı → ahlaki itiraz"
+  },
+  {
+   "tohum_sn": 60,
+   "odeme_sn": 990,
+   "ne": "dönmeyecek pilot"
+  }
+ ],
+ "doruk_sn": 1220,
+ "karsi_tez_sn": [
+  600,
+  1440
+ ],
+ "ahlaki_cekince_sn": [
+  1185,
+  1475
+ ],
+ "bugune_bag_sn": [
+  1565
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 30,
+   "basamak": 4
+  },
+  {
+   "sn": 315,
+   "basamak": 2
+  },
+  {
+   "sn": 690,
+   "basamak": 3
+  },
+  {
+   "sn": 1350,
+   "basamak": 6
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 0,
+   "kisi": "Isoroku Yamamoto"
+  },
+  {
+   "sn": 195,
+   "kisi": "Hiroyuki Agawa"
+  },
+  {
+   "sn": 375,
+   "kisi": "Joseph Wenger"
+  },
+  {
+   "sn": 455,
+   "kisi": "Alva Lasswell"
+  },
+  {
+   "sn": 480,
+   "kisi": "John Paul Stevens"
+  },
+  {
+   "sn": 512,
+   "kisi": "Edwin Layton"
+  },
+  {
+   "sn": 515,
+   "kisi": "Chester Nimitz"
+  },
+  {
+   "sn": 650,
+   "kisi": "William Halsey"
+  },
+  {
+   "sn": 735,
+   "kisi": "John Mitchell"
+  },
+  {
+   "sn": 765,
+   "kisi": "Thomas Lanphier"
+  },
+  {
+   "sn": 768,
+   "kisi": "Rex Barber"
+  },
+  {
+   "sn": 850,
+   "kisi": "Matome Ugaki"
+  },
+  {
+   "sn": 1570,
+   "kisi": "Harold Koh"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  1718
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  1718
+ ],
+ "cta": {
+  "bas_sn": 1718,
+  "sure_sn": 40,
+  "tur": "soru-yorum"
+ },
+ "ortada_cta_sn": [
+  669
+ ],
+ "notlar": "Açılış sahnesi ortada (880–900) kronolojide ödeniyor; sonda çember soru üzerinden. Tez yedi kez, hep piyasa/bahis sözcüğüyle."
+}

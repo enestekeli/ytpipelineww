@@ -3,6 +3,8 @@ import json, unittest
 from yardimci import gecici_dizin, proje_yaz, python_calistir, senaryo, uzun_metin
 
 YAPI = {"kanca": "belge", "iskelet": "karakter", "kapanis": "acik-soru"}
+VURUS = {"kanca_bitis": "s01", "ilk_cevap": "s01", "doruk": "s01", "asil_cevap": "s01", "tez": ["s01"],
+         "tohum_odeme": [{"tohum": "s01", "odeme": "s01"}], "bolumler": [{"bas": "s01", "bitis": "duz"}]}
 
 # senaryo aşaması proje klasörünü modül yüklenirken okur (HAT_PROJELER) → ayrı süreçte çalıştırılır
 SABLON_KOD = """
@@ -58,7 +60,11 @@ class SablonEntegrasyon(unittest.TestCase):
         self.assertTrue(self._calistir(senaryo(uzun_metin(1)), mod="konu", deneme=True).startswith("GECTI"))
 
     def test_temiz_senaryo_gecer(self):
-        self.assertEqual(self._calistir(senaryo(uzun_metin(1), yapi=YAPI), mod="konu"), "GECTI 0")
+        self.assertEqual(self._calistir(senaryo(uzun_metin(1), yapi=YAPI, vurus=VURUS), mod="konu"), "GECTI 0")
+
+    def test_konu_ver_vurus_plani_yoksa_durur(self):
+        cikti = self._calistir(senaryo(uzun_metin(1), yapi=YAPI), mod="konu")
+        self.assertTrue(cikti.startswith("DURDU"), cikti)
 
     def test_konu_ver_iddia_tablosu_yoksa_durur(self):
         cikti = self._calistir(senaryo("About 70,000 men crossed in 1939. " + uzun_metin(1), yapi=YAPI), mod="konu")

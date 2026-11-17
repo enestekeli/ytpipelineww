@@ -1,0 +1,258 @@
+{
+  "id": "EF9Z4CTOB-A",
+  "sure_sn": 1681,
+  "kanca": {
+    "bitis_sn": 55,
+    "tur": "canlandirma",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "canlandırma: tanrı sayılan hükümdarın çocuğu olmak"
+      },
+      {
+        "sn": 10,
+        "islev": "ölçek: 3.000 yıllık soy"
+      },
+      {
+        "sn": 14,
+        "islev": "düşüş imgesi: küçük arabayla saraydan götürülme"
+      },
+      {
+        "sn": 22,
+        "islev": "grotesk imge: tuvalet altına gömülen ceset"
+      },
+      {
+        "sn": 25,
+        "islev": "doğrulama: film değil gerçek"
+      },
+      {
+        "sn": 31,
+        "islev": "başlık sorusu açıklama biçiminde"
+      },
+      {
+        "sn": 40,
+        "islev": "vaat listesi: hapis, sürgün, idam, hayatta kalma"
+      },
+      {
+        "sn": 50,
+        "islev": "köprü: önce babayı anlamak gerek"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 0,
+    "acik_soru_sn": 31,
+    "ilk_cevap_sn": 570,
+    "tam_cevap_sn": 1640,
+    "baslik_okunus_sn": [
+      31,
+      495
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 55,
+      "tur": "arka-plan",
+      "ozet": "imparatorun yükselişi, taç giyme, Rastafari şöhreti",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 148,
+      "tur": "arka-plan",
+      "ozet": "yedi çocuğun tanıtımı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 183,
+      "tur": "akibet",
+      "ozet": "devrim öncesi ölen çocuklar tek tek",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 355,
+      "tur": "arka-plan",
+      "ozet": "devrimin sebepleri: kıtlık, ordu, Derg",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 470,
+      "tur": "anlati",
+      "ozet": "1974 devrilişi ve küçük arabayla götürülme",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 510,
+      "tur": "akibet",
+      "ozet": "veliaht: felç, sürgün, oturma odasında taç, ölüm",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 690,
+      "tur": "akibet",
+      "ozet": "büyük prenses ve kadınlar: 14 yıl mahkemesiz hapis",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 810,
+      "tur": "akibet",
+      "ozet": "60'ların katliamı, torunun idamı, Kızıl Terör",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 930,
+      "tur": "akibet",
+      "ozet": "hapiste ölen torun, düşes, tahliye öncesi ölüm",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1075,
+      "tur": "akibet",
+      "ozet": "büyük prensesin tahliyesi, tek kelimelik cevap, ölümü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1110,
+      "tur": "akibet",
+      "ozet": "imparatorun öldürülmesi, tuvalet altı mezar, 2000 cenazesi",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1265,
+      "tur": "bugun",
+      "ozet": "yaşayan torunlar ve Taç Konseyi",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1440,
+      "tur": "arka-plan",
+      "ozet": "Soğuk Savaş bağlamı ve Derg'in kıtlığı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1500,
+      "tur": "akibet",
+      "ozet": "darbecinin cezasız sürgünü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1560,
+      "tur": "ders",
+      "ozet": "iktidarın çabuk erimesi, devrimin herkesi yutması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1600,
+      "tur": "kapanis",
+      "ozet": "nesne çemberi ve bedelin üçlü sayımı",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1662,
+      "tur": "cta",
+      "ozet": "bayrak emojisi, abone, sonraki video",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    40,
+    870,
+    1575,
+    1650
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 14,
+      "odeme_sn": 480,
+      "ne": "küçük araba"
+    },
+    {
+      "tohum_sn": 14,
+      "odeme_sn": 1600,
+      "ne": "küçük araba (kapanış)"
+    },
+    {
+      "tohum_sn": 22,
+      "odeme_sn": 1150,
+      "ne": "tuvalet altı mezar"
+    },
+    {
+      "tohum_sn": 10,
+      "odeme_sn": 1590,
+      "ne": "3.000 yıllık soy"
+    },
+    {
+      "tohum_sn": 690,
+      "odeme_sn": 1075,
+      "ne": "büyük prensesin 14 yılı"
+    }
+  ],
+  "doruk_sn": 1150,
+  "karsi_tez_sn": [
+    1625
+  ],
+  "ahlaki_cekince_sn": [
+    1240
+  ],
+  "bugune_bag_sn": [
+    1265,
+    1340,
+    1530
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 350,
+      "basamak": 3
+    },
+    {
+      "sn": 1490,
+      "basamak": 3
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 0,
+      "kisi": "Haile Selassie"
+    },
+    {
+      "sn": 510,
+      "kisi": "Asfa Wossen"
+    },
+    {
+      "sn": 690,
+      "kisi": "Tenagnework"
+    },
+    {
+      "sn": 845,
+      "kisi": "Eskinder Desta"
+    },
+    {
+      "sn": 870,
+      "kisi": "Mengistu Haile Mariam"
+    },
+    {
+      "sn": 935,
+      "kisi": "Ejigayehu"
+    },
+    {
+      "sn": 990,
+      "kisi": "Sara Gizaw"
+    },
+    {
+      "sn": 1275,
+      "kisi": "Ermias Sahle Selassie"
+    }
+  ],
+  "canlandirma_sn": [
+    0
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    0
+  ],
+  "cta": {
+    "bas_sn": 1662,
+    "sure_sn": 19,
+    "tur": "emoji-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "'After' vaadi %30'da açık pivotla başlıyor. Devrim öncesi ölümler de kişi kişi akıbet olarak sayıldı."
+}

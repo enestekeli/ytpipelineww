@@ -1,0 +1,300 @@
+{
+  "id": "Dh7nJNKrDdo",
+  "sure_sn": 1756,
+  "kanca": {
+    "bitis_sn": 61,
+    "tur": "tez-once",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "bilmece: adı verilmeyen, 1921 öncesi olmayan ülke"
+      },
+      {
+        "sn": 3,
+        "islev": "üçlü olumsuzlama: otel odasında çizildi"
+      },
+      {
+        "sn": 15,
+        "islev": "motif ifşası: yer altındaki petrol"
+      },
+      {
+        "sn": 25,
+        "islev": "suç özeti: vilayetler, ithal kral, referandum"
+      },
+      {
+        "sn": 42,
+        "islev": "tez: kurtuluş kılığında imparatorluk"
+      },
+      {
+        "sn": 61,
+        "islev": "köprü: öncesini anlamak"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 15,
+    "acik_soru_sn": null,
+    "ilk_cevap_sn": 540,
+    "tam_cevap_sn": 1200,
+    "baslik_okunus_sn": [
+      42
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 61,
+      "tur": "arka-plan",
+      "ozet": "Osmanlı'nın üç ayrı vilayeti",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 120,
+      "tur": "katman",
+      "ozet": "donanmanın petrole geçişi, Anglo-Persian",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 210,
+      "tur": "katman",
+      "ozet": "Türk Petrol Şirketi ve Gulbenkian",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 270,
+      "tur": "anlati",
+      "ozet": "Mezopotamya işgali, Maude'un kurtarıcı sözü",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 330,
+      "tur": "katman",
+      "ozet": "Sykes-Picot ve McMahon ihaneti",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 485,
+      "tur": "katman",
+      "ozet": "San Remo: Musul petrol payıyla alındı",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 575,
+      "tur": "anlati",
+      "ozet": "1920 ayaklanması ve maliyeti",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 715,
+      "tur": "anlati",
+      "ozet": "Kahire Konferansı ve vekil kral fikri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 830,
+      "tur": "anlati",
+      "ozet": "Faysal: güçsüzlüğü için seçilen kral",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 925,
+      "tur": "anlati",
+      "ozet": "%96 referandum ve taç giyme",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 990,
+      "tur": "katman",
+      "ozet": "1922 antlaşması: hukuki boyunduruk",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1050,
+      "tur": "bedel",
+      "ozet": "hava polisliği ve gaz önerisi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1140,
+      "tur": "katman",
+      "ozet": "75 yıllık imtiyaz ve Kerkük",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1290,
+      "tur": "katman",
+      "ozet": "göstermelik bağımsızlık 1932",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1380,
+      "tur": "akibet",
+      "ozet": "Faysal'dan naipliğe, 1941 işgali",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1480,
+      "tur": "akibet",
+      "ozet": "1958 devrimi, monarşinin sonu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1590,
+      "tur": "bugun",
+      "ozet": "miras: Kürt, Sünni–Şii, 2003",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1650,
+      "tur": "ders",
+      "ozet": "bölgedeki ortak emperyal kalıp",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1700,
+      "tur": "kapanis",
+      "ozet": "istikrarsızlık mühendislikti; mühür",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1738,
+      "tur": "cta",
+      "ozet": "beğeni ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    42,
+    840,
+    1290,
+    1380,
+    1710
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 5,
+      "odeme_sn": 720,
+      "ne": "otel odası, Semiramis Oteli"
+    },
+    {
+      "tohum_sn": 5,
+      "odeme_sn": 1600,
+      "ne": "otel odalarında çizilen sınırlar"
+    },
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 890,
+      "ne": "Irak'ı hiç görmemiş kral"
+    },
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 945,
+      "ne": "kontrollü referandum, %96"
+    },
+    {
+      "tohum_sn": 210,
+      "odeme_sn": 1150,
+      "ne": "Bay %5 Gulbenkian"
+    },
+    {
+      "tohum_sn": 120,
+      "odeme_sn": 700,
+      "ne": "Churchill 1911, sömürge bakanı Churchill"
+    }
+  ],
+  "doruk_sn": 1110,
+  "karsi_tez_sn": [
+    1700
+  ],
+  "ahlaki_cekince_sn": [
+    1430
+  ],
+  "bugune_bag_sn": [
+    1620,
+    1700
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 640,
+      "basamak": 5
+    },
+    {
+      "sn": 1130,
+      "basamak": 2
+    },
+    {
+      "sn": 1260,
+      "basamak": 4
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 120,
+      "kisi": "Winston Churchill"
+    },
+    {
+      "sn": 215,
+      "kisi": "Calouste Gulbenkian"
+    },
+    {
+      "sn": 300,
+      "kisi": "Stanley Maude"
+    },
+    {
+      "sn": 340,
+      "kisi": "Sykes ve Picot"
+    },
+    {
+      "sn": 410,
+      "kisi": "Şerif Hüseyin"
+    },
+    {
+      "sn": 445,
+      "kisi": "T.E. Lawrence"
+    },
+    {
+      "sn": 745,
+      "kisi": "Percy Cox"
+    },
+    {
+      "sn": 750,
+      "kisi": "Gertrude Bell"
+    },
+    {
+      "sn": 820,
+      "kisi": "Faysal"
+    },
+    {
+      "sn": 1110,
+      "kisi": "Hugh Trenchard"
+    },
+    {
+      "sn": 1320,
+      "kisi": "Nuri es-Said"
+    },
+    {
+      "sn": 1410,
+      "kisi": "Gazi"
+    },
+    {
+      "sn": 1440,
+      "kisi": "II. Faysal"
+    },
+    {
+      "sn": 1530,
+      "kisi": "Abdülselam Arif"
+    },
+    {
+      "sn": 1585,
+      "kisi": "Kasım"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1738,
+    "sure_sn": 16,
+    "tur": "sadece-abone"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Başlık 42'de yakın parafrazla söyleniyor, aynen okunmuyor. Hiç soru cümlesi yok; saf kronolojik iddia–kanıt akışı."
+}

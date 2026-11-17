@@ -1,0 +1,227 @@
+{
+ "id": "iL3fNeFYF1I",
+ "sure_sn": 1601,
+ "kanca": {
+  "bitis_sn": 100,
+  "tur": "canlandirma",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "kurgu denizci Thomas, Şubat 1813"
+   },
+   {
+    "sn": 30,
+    "islev": "güverteye iner, sıcaklık bekler"
+   },
+   {
+    "sn": 40,
+    "islev": "yokluk dizisi: ateş, radyatör yok"
+   },
+   {
+    "sn": 55,
+    "islev": "ıslak giysiyle yeniden nöbet"
+   },
+   {
+    "sn": 60,
+    "islev": "genelleme ve kapsam"
+   },
+   {
+    "sn": 80,
+    "islev": "vaat sıfatları"
+   },
+   {
+    "sn": 95,
+    "islev": "başlığın sesli okunuşu"
+   },
+   {
+    "sn": 100,
+    "islev": "ilk alt soru: neden ateş yok"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 40,
+  "acik_soru_sn": 95,
+  "ilk_cevap_sn": 215,
+  "tam_cevap_sn": 975,
+  "baslik_okunus_sn": [
+   95
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 100,
+   "tur": "katalog-maddesi",
+   "ozet": "Ateş yasağı; subaya kızgın demir",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 230,
+   "tur": "katalog-maddesi",
+   "ozet": "Gövde yalıtımı ve vücut ısısı",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 300,
+   "tur": "katalog-maddesi",
+   "ozet": "Yün ve flanel",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 380,
+   "tur": "katalog-maddesi",
+   "ozet": "Pea coat",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 480,
+   "tur": "katalog-maddesi",
+   "ozet": "Muşamba, katran, sou'wester",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 585,
+   "tur": "katalog-maddesi",
+   "ozet": "Çıplak eller ve donma",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 630,
+   "tur": "katalog-maddesi",
+   "ozet": "Mutfak ve Brodie sobası",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 755,
+   "tur": "katalog-maddesi",
+   "ozet": "Sıcak yemek ve kahve",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 810,
+   "tur": "katalog-maddesi",
+   "ozet": "Grog ve içki tayını",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 885,
+   "tur": "katalog-maddesi",
+   "ozet": "Hamak ve baş-ayak dizilim",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1100,
+   "tur": "katalog-maddesi",
+   "ozet": "Vardiya sistemi ve uykusuzluk",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1240,
+   "tur": "vaka",
+   "ozet": "Arktik balinacılar: 1871 ve 1897",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1430,
+   "tur": "akibet",
+   "ozet": "Buhar ısıtmasının gelişi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1475,
+   "tur": "kapanis",
+   "ozet": "Özet dizisi, Thomas'a dönüş",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1580,
+   "tur": "cta",
+   "ozet": "Beğeni, abone, sonraki konu sorusu",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  80,
+  1500,
+  1575
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1530,
+   "ne": "Thomas'a dönüş, kurgu itirafı"
+  },
+  {
+   "tohum_sn": 45,
+   "odeme_sn": 960,
+   "ne": "14 inçlik kanvas"
+  },
+  {
+   "tohum_sn": 625,
+   "odeme_sn": 1240,
+   "ne": "Arktik balinacılara dönüş sözü"
+  },
+  {
+   "tohum_sn": 100,
+   "odeme_sn": 640,
+   "ne": "tek açık ateş mutfakta"
+  }
+ ],
+ "doruk_sn": 1340,
+ "karsi_tez_sn": [
+  370,
+  870
+ ],
+ "ahlaki_cekince_sn": [],
+ "bugune_bag_sn": [
+  380,
+  1525
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 960,
+   "basamak": 2
+  },
+  {
+   "sn": 1340,
+   "basamak": 3
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 0,
+   "kisi": "Thomas (kurgu)"
+  },
+  {
+   "sn": 515,
+   "kisi": "Edward Le Roy"
+  },
+  {
+   "sn": 660,
+   "kisi": "Alexander Brodie"
+  },
+  {
+   "sn": 815,
+   "kisi": "Edward Vernon"
+  },
+  {
+   "sn": 1410,
+   "kisi": "William McKinley"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  1525
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  960
+ ],
+ "cta": {
+  "bas_sn": 1580,
+  "sure_sn": 21,
+  "tur": "soru-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Saf yöntem kataloğu; tek felaket bloğu %78–89'a saklanmış. Başlık 1:35'te birebir okunuyor."
+}

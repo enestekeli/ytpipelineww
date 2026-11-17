@@ -1,0 +1,265 @@
+{
+  "id": "b4hnJ5AELgM",
+  "sure_sn": 1677,
+  "kanca": {
+    "bitis_sn": 88,
+    "tur": "canlandirma",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "canlandırma: kral oğlu, mekanik kaplanlar"
+      },
+      {
+        "sn": 15,
+        "islev": "babanın gücü listesi"
+      },
+      {
+        "sn": 25,
+        "islev": "tek gece: gülle, baba ölü, kemer sökülüyor"
+      },
+      {
+        "sn": 35,
+        "islev": "çocuğun bakışı: subay krallık bitti diyor"
+      },
+      {
+        "sn": 40,
+        "islev": "doğrulama + kesin tarih"
+      },
+      {
+        "sn": 52,
+        "islev": "başlık sorusu açıklama biçiminde"
+      },
+      {
+        "sn": 60,
+        "islev": "kimse konuşmuyor + süperlatif"
+      },
+      {
+        "sn": 70,
+        "islev": "ileri sarma: çekçek çeken torunlar"
+      },
+      {
+        "sn": 82,
+        "islev": "köprü: önce babayı anla"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 0,
+    "acik_soru_sn": 52,
+    "ilk_cevap_sn": 535,
+    "tam_cevap_sn": 1180,
+    "baslik_okunus_sn": [
+      52
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 88,
+      "tur": "arka-plan",
+      "ozet": "dedenin yükselişi ve İngilizlere karşı zaferi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 180,
+      "tur": "arka-plan",
+      "ozet": "Tipu'nun yönetimi, roketler, ittifaklar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 300,
+      "tur": "vaka",
+      "ozet": "1792 antlaşması: rehine verilen iki oğul",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 390,
+      "tur": "anlati",
+      "ozet": "1799 kuşatması, ihanet, Tipu'nun ölümü",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 520,
+      "tur": "akibet",
+      "ozet": "eski hanedanın dönüşü, oğulların Vellore sürgünü",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 625,
+      "tur": "akibet",
+      "ozet": "Vellore İsyanı: oğulların kısa zaferi ve bastırılış",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 780,
+      "tur": "akibet",
+      "ozet": "Kalküta'ya sürgün, rehine oğulun yolda ölümü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 840,
+      "tur": "akibet",
+      "ozet": "bataklık mahallede gözetim, sürgün tekniği",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 930,
+      "tur": "akibet",
+      "ozet": "geri sayım: 12 oğuldan 11'i ölüyor",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1045,
+      "tur": "akibet",
+      "ozet": "son oğul: cami, arazi, golf kulübü ironisi",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 1110,
+      "tur": "akibet",
+      "ozet": "küçülen maaşlar, vakıf, yoksullaşma",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1170,
+      "tur": "bugun",
+      "ozet": "çekçek çeken torunlar, cadde ironisi, doğum günü",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1320,
+      "tur": "akibet",
+      "ozet": "istisna figür: soydan gelen savaş kahramanı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1500,
+      "tur": "ders",
+      "ozet": "sömürge şablonu: kraldan maaşlıya, maaşlıdan yoksula",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1560,
+      "tur": "kapanis",
+      "ozet": "kaplan çemberi, ölçek karşılaştırması, son vuruş",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1668,
+      "tur": "cta",
+      "ozet": "yalnız abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    920,
+    1510,
+    1595
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 5,
+      "odeme_sn": 1565,
+      "ne": "mekanik kaplan"
+    },
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 510,
+      "ne": "kılıç kemeri"
+    },
+    {
+      "tohum_sn": 330,
+      "odeme_sn": 810,
+      "ne": "rehine oğul"
+    },
+    {
+      "tohum_sn": 70,
+      "odeme_sn": 1180,
+      "ne": "çekçek"
+    },
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 1660,
+      "ne": "kaplan lakabı → yavrular"
+    }
+  ],
+  "doruk_sn": 1200,
+  "karsi_tez_sn": [],
+  "ahlaki_cekince_sn": [
+    500
+  ],
+  "bugune_bag_sn": [
+    1080,
+    1170,
+    1630
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 410,
+      "basamak": 4
+    },
+    {
+      "sn": 960,
+      "basamak": 4
+    },
+    {
+      "sn": 1630,
+      "basamak": 2
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 45,
+      "kisi": "Tipu Sultan"
+    },
+    {
+      "sn": 95,
+      "kisi": "Hyder Ali"
+    },
+    {
+      "sn": 335,
+      "kisi": "Abdul Khaliq ve Muiz-ud-din"
+    },
+    {
+      "sn": 425,
+      "kisi": "David Baird"
+    },
+    {
+      "sn": 480,
+      "kisi": "Mir Sadiq"
+    },
+    {
+      "sn": 595,
+      "kisi": "Fateh Haidar"
+    },
+    {
+      "sn": 735,
+      "kisi": "Rollo Gillespie"
+    },
+    {
+      "sn": 1045,
+      "kisi": "Ghulam Muhammad"
+    },
+    {
+      "sn": 1195,
+      "kisi": "Anwar Ali Shah"
+    },
+    {
+      "sn": 1335,
+      "kisi": "Noor Inayat Khan"
+    }
+  ],
+  "canlandirma_sn": [
+    0,
+    35
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    0
+  ],
+  "cta": {
+    "bas_sn": 1668,
+    "sure_sn": 9,
+    "tur": "sadece-abone"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Kuşak kuşak geri sayım ve %80'de kurtarıcı istisna figür. Tek taraflı kahramanlaştırma."
+}

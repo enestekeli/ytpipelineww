@@ -1,0 +1,239 @@
+{
+  "id": "wxC1L1cBVjs",
+  "sure_sn": 1563,
+  "kanca": {
+    "bitis_sn": 92,
+    "tur": "kiyas-vinyet",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "ihtişam listesi: 600 yıl, üç kıta"
+      },
+      {
+        "sn": 30,
+        "islev": "kırılma: bir gecede gitti"
+      },
+      {
+        "sn": 40,
+        "islev": "sürgün ayrıntısı: 156 kişi"
+      },
+      {
+        "sn": 55,
+        "islev": "aşağılanma imgeleri: bulaşık, çöp, ödünç villa"
+      },
+      {
+        "sn": 72,
+        "islev": "kimse konuşmuyor"
+      },
+      {
+        "sn": 77,
+        "islev": "başlık başka kelimelerle + üç sıfatlı vaat"
+      },
+      {
+        "sn": 90,
+        "islev": "köprü: önce çöküşü anla"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 35,
+    "acik_soru_sn": null,
+    "ilk_cevap_sn": 390,
+    "tam_cevap_sn": 1525,
+    "baslik_okunus_sn": [
+      77
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 92,
+      "tur": "arka-plan",
+      "ozet": "19. yüzyıl gerilemesi ve Jön Türkler",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 210,
+      "tur": "arka-plan",
+      "ozet": "Birinci Dünya Savaşı ve Mondros",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 270,
+      "tur": "anlati",
+      "ozet": "Kemal'in yükselişi, saltanatın kaldırılması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 386,
+      "tur": "akibet",
+      "ozet": "son padişahın kaçışı, San Remo, ölümü",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 483,
+      "tur": "akibet",
+      "ozet": "hilafetin kaldırılması, sürgün emri, gece treni",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 611,
+      "tur": "akibet",
+      "ozet": "156 kişi, 1.000 lira, dönüş umudu, dağılma",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 690,
+      "tur": "akibet",
+      "ozet": "halifenin sürgün hayatı ve Paris'te ölümü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 811,
+      "tur": "akibet",
+      "ozet": "toplu sürgün: vatansızlık, yoksulluk, ihanet, gözetim",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 985,
+      "tur": "vaka",
+      "ozet": "son padişahın onuru: teklifi reddetme",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1031,
+      "tur": "akibet",
+      "ozet": "bireysel vinyetler: prenses, prens, şüpheli ölüm",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1110,
+      "tur": "akibet",
+      "ozet": "dönüş: kadınlar 1952, erkekler 1974",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1200,
+      "tur": "bugun",
+      "ozet": "Osmanoğlu ailesi, saray ziyareti, aile reisleri",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1314,
+      "tur": "bedel",
+      "ozet": "çöküşün jeopolitik bedeli: mandalar, hilafet boşluğu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1380,
+      "tur": "bugun",
+      "ozet": "neo-Osmanlı canlanma, ailenin bugünkü yeri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1460,
+      "tur": "ders",
+      "ozet": "insani ders: soyulmuş iktidar ve onur",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1500,
+      "tur": "kapanis",
+      "ozet": "öteki hanedanlarla kıyas",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1547,
+      "tur": "cta",
+      "ozet": "abone ve iki yorum sorusu",
+      "bitis": "soru"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    60,
+    1465,
+    1525
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 55,
+      "odeme_sn": 900,
+      "ne": "bulaşık ve çöp"
+    },
+    {
+      "tohum_sn": 55,
+      "odeme_sn": 1475,
+      "ne": "çöp (kapanış)"
+    },
+    {
+      "tohum_sn": 60,
+      "odeme_sn": 450,
+      "ne": "ödünç villa"
+    },
+    {
+      "tohum_sn": 40,
+      "odeme_sn": 615,
+      "ne": "156 kişi"
+    }
+  ],
+  "doruk_sn": 900,
+  "karsi_tez_sn": [],
+  "ahlaki_cekince_sn": [
+    375
+  ],
+  "bugune_bag_sn": [
+    1200,
+    1330,
+    1380
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 0,
+      "basamak": 4
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 140,
+      "kisi": "II. Abdülhamid"
+    },
+    {
+      "sn": 230,
+      "kisi": "Mustafa Kemal"
+    },
+    {
+      "sn": 265,
+      "kisi": "VI. Mehmed"
+    },
+    {
+      "sn": 490,
+      "kisi": "II. Abdülmecid"
+    },
+    {
+      "sn": 1050,
+      "kisi": "Neslişah Sultan"
+    },
+    {
+      "sn": 1080,
+      "kisi": "Osman Fuad"
+    },
+    {
+      "sn": 1270,
+      "kisi": "Dündar Osmanoğlu"
+    },
+    {
+      "sn": 1300,
+      "kisi": "Harun Osmanoğlu"
+    }
+  ],
+  "canlandirma_sn": [
+    1250
+  ],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1547,
+    "sure_sn": 16,
+    "tur": "soru-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Bölüm sınırları kanalın chapters'ına dayanıyor. Başlık sorusu açıkça sorulmuyor, yalnız vaat ediliyor."
+}

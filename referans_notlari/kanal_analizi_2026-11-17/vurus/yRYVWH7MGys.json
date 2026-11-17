@@ -1,0 +1,252 @@
+{
+ "id": "yRYVWH7MGys",
+ "sure_sn": 1668,
+ "kanca": {
+  "bitis_sn": 63,
+  "tur": "mit-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "bugünkü istatistik: 60 M katılımcı"
+   },
+   {
+    "sn": 15,
+    "islev": "yaygın varsayım: hep vardı"
+   },
+   {
+    "sn": 20,
+    "islev": "düzeltme: 1978'de yoktu"
+   },
+   {
+    "sn": 30,
+    "islev": "jargonlu yokluk dizisi ve başlık sorusu"
+   },
+   {
+    "sn": 40,
+    "islev": "vaat: karanlık, karmaşık"
+   },
+   {
+    "sn": 50,
+    "islev": "ipucu: bir buçuk sayfa vergi kanunu"
+   },
+   {
+    "sn": 63,
+    "islev": "geri dönüş: emekliliksiz çağ"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 20,
+  "acik_soru_sn": 35,
+  "ilk_cevap_sn": 160,
+  "tam_cevap_sn": 1320,
+  "baslik_okunus_sn": [
+   35
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 63,
+   "tur": "arka-plan",
+   "ozet": "Emekliliksiz çağ ve sanayileşme",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 150,
+   "tur": "katman",
+   "ozet": "Darülaceze: ilk huzurevi",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 330,
+   "tur": "katman",
+   "ozet": "Kardeşlik dernekleri ve dini yurtlar",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 395,
+   "tur": "katman",
+   "ozet": "İlk şirket emeklilikleri ve yasal boşluk",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 533,
+   "tur": "vaka",
+   "ozet": "Buhran ve Sosyal Güvenlik",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 735,
+   "tur": "anlati",
+   "ozet": "Üç ayaklı tabure ve altın çağ",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 815,
+   "tur": "vaka",
+   "ozet": "Studebaker çöküşü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 985,
+   "tur": "akibet",
+   "ozet": "ERISA ve istenmeyen sonucu",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 1080,
+   "tur": "anlati",
+   "ozet": "401(k) maddesi ve Ted Benna",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1245,
+   "tur": "katman",
+   "ozet": "Patlama: emekliliklerin yerini alış",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1310,
+   "tur": "hukum",
+   "ozet": "Risk şirketten bireye geçti",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1350,
+   "tur": "bedel",
+   "ozet": "Benna'nın pişmanlığı, tasarruf rakamları",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1410,
+   "tur": "bugun",
+   "ozet": "Çöken tabure: bugünkü kriz",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1470,
+   "tur": "ders",
+   "ozet": "Her adım ilerleme sanıldı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1580,
+   "tur": "kapanis",
+   "ozet": "Kaza eseri sistem, bakiye çemberi",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 1655,
+   "tur": "cta",
+   "ozet": "Abone ve teşekkür",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  45,
+  1320,
+  1550,
+  1590
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 55,
+   "odeme_sn": 1110,
+   "ne": "bir buçuk sayfa vergi kanunu"
+  },
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1595,
+   "ne": "60 milyon Amerikalı"
+  },
+  {
+   "tohum_sn": 5,
+   "odeme_sn": 1620,
+   "ne": "izleyicinin 401(k) hesabı"
+  },
+  {
+   "tohum_sn": 200,
+   "odeme_sn": 1580,
+   "ne": "darülaceze korkusu bugün"
+  },
+  {
+   "tohum_sn": 760,
+   "odeme_sn": 1430,
+   "ne": "üç ayaklı tabure çöküyor"
+  }
+ ],
+ "doruk_sn": 900,
+ "karsi_tez_sn": [
+  15,
+  1470
+ ],
+ "ahlaki_cekince_sn": [
+  660,
+  1500
+ ],
+ "bugune_bag_sn": [
+  0,
+  1350,
+  1410,
+  1620
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 475,
+   "basamak": 3
+  },
+  {
+   "sn": 900,
+   "basamak": 5
+  },
+  {
+   "sn": 1290,
+   "basamak": 2
+  },
+  {
+   "sn": 1395,
+   "basamak": 2
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 200,
+   "kisi": "Will Carleton"
+  },
+  {
+   "sn": 600,
+   "kisi": "Franklin D. Roosevelt"
+  },
+  {
+   "sn": 990,
+   "kisi": "Jacob Javits"
+  },
+  {
+   "sn": 1000,
+   "kisi": "Jimmy Hoffa"
+  },
+  {
+   "sn": 1010,
+   "kisi": "Gerald Ford"
+  },
+  {
+   "sn": 1145,
+   "kisi": "Ted Benna"
+  }
+ ],
+ "canlandirma_sn": [
+  270
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  270,
+  1620
+ ],
+ "cta": {
+  "bas_sn": 1655,
+  "sure_sn": 13,
+  "tur": "sadece-abone"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Kurum biyografisi, risk kimde ekseninde; ilk %40 Sosyal Güvenlik videosuyla ortak malzeme. Bölüm sınırları info.json chapters'tan."
+}

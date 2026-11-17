@@ -68,10 +68,10 @@ için duruyor, **aynen kullanılmaz** (denetim "The Real Reason …", "… It Wa
 
 | % süre | Bölüm | Ne olur |
 |---|---|---|
-| 0–6 (en fazla 12) | **Kanca** (55–165 sn) | Aşağıdaki 8 adım |
+| 0–6 (en fazla 12) | **Kanca** (55–165 sn; ölçülen niş medyanı ~95 sn = %5,5, hedef 60–120 sn — §4c) | Aşağıdaki 8 adım (seçeneklerden biri, §4b) |
 | 6–25 | **Köprü / arka plan** | “{X}'i anlamak için önce {Y}'yi anlamamız gerek.” Karakterler tanıtılır |
 | 25–65 | **Katmanlar** (3–5 katman, 10–20 alt bölüm) | Her katman: tarih+yer açılışı → rakam merdiveni → kısa hüküm → uçurum geçişi |
-| ~50 | **En derin katman** | En çok açıklayan katman en sona saklanır: “hikâyenin en karanlık dönemeci”. Çoğu zaman para; ama gizli belge (Okeanos NATO: Molotov memorandumu %56), bahis/hesap (Okeanos Müttefikler %51) ya da ekonominin suç ortaklığı yüzü (MotP İsveç: ekonomi %13'te kurulur, sona saklanan bedeli %46–67) da olur |
+| ~50 (ölçülen: doruk %43–68, asıl cevap %68–92 — §4c) | **En derin katman** | En çok açıklayan katman en sona saklanır: “hikâyenin en karanlık dönemeci”. Çoğu zaman para; ama gizli belge (Okeanos NATO: Molotov memorandumu %56), bahis/hesap (Okeanos Müttefikler %51) ya da ekonominin suç ortaklığı yüzü (MotP İsveç: ekonomi %13'te kurulur, sona saklanan bedeli %46–67) da olur |
 | 67–80 | **Hüküm** | Videonun **tek gerçek sorusu**: “Peki gerçekte neden/kim…?” + sayılı özet (Birincisi… İkincisi… Üçüncüsü…) |
 | 80–90 | **Bedel / kazanan–kaybeden / mit vs gerçek** | Kim kazandı, kim ödedi; efsane neden cazip, neden eksik |
 | 88–97 | **Ders + bugün** | Evrensel ders, bugünkü paralel, “bir dahaki sefere biri size … derse” |
@@ -142,6 +142,55 @@ Kurallar (denetim uyarır; yasak kalıp ve eksik/geçersiz `yapi` aşamayı **du
   yazılır; §6 kalıp bankası **yapıdır**, cümle değildir.
 - **Başlık:** ilk üç kelimesi son 5 videodan biriyle aynı olmaz (bilinçli seri adı `senaryo.json → "seri"` hariç).
 
+## 4c. Senaryo matematiği ve vuruş planı (KURAL, 2026-11-17)
+
+**Kaynak:** 5 kanal × en çok izlenen videolar, 36 transkript; kod ölçümü (`hat/matematik.py`) + vuruş haritaları +
+YouTube "en çok tekrar izlenen" eğrisi (22 video). Ayrıntı: `referans_notlari/kanal_analizi_2026-11-17/MATEMATIK.md`.
+Bu sayılar beş kanalın **ortak** davranışıdır (tek kanalın imzası değil); hedef aralıklar çeyrekler arası aralıktan.
+
+| Vuruş | Niş medyanı | Hedef (referansların ~%80–90'ının girdiği aralık) |
+|---|---|---|
+| Vaadin ilk iması | ilk ~20 sn | ilk 30 sn |
+| Kanca biter | ~95 sn (%5,5) | 55–135 sn |
+| İlk kısmi cevap (NE) | %18 | %6–42 |
+| Doruk (en büyük ifşa) | %57 | %30–78 |
+| Asıl cevap (NEDEN) | %79 | %60–96, doruktan önce değil (medyan aralık 7 dk) |
+| Son bugün/ders bloğu | %86–89 | %80'den sonra; ders kısa |
+| CTA | son ~22 sn | yalnız sonda |
+| Bölüm | 18–19 × ~90 sn | 40–165 sn (en çok %35'i dışında) |
+| Uçurum/soru ile biten bölüm | 3 | 1–6 |
+| Tez tekrarı | 5 | 3–7; ilki kancada, sonuncusu son %10'da, ikisi aynı yerde değil |
+| Tohum–ödeme | 5 çift, mesafe %62 | en az 4, mesafe medyanı ≥%30 |
+| Açılış imgesi kapanışta | 36/36 | zorunlu |
+
+Denetim kalibre edildi (2026-11-17): 36 referans videonun kendisi her kontrolü %78–100 oranında geçer; yani uyarı,
+senaryonun başarılı videoların açıkça dışında kaldığı anlamına gelir. Medyanlar hedeftir, aralıklar sınırdır.
+
+**Dil:** hız ve cümle uzunluğu baştan sona sabittir (182 k/dk, cümle ~16 kelime); ritim cümle uzunluğundaki çeşitlilikten
+gelir (std ≥7 kelime) ve kısa cümle zincirlerinden (≥0,15/dk). Değişen şey **bilgi yoğunluğudur**: kancada dakikada ~10
+yeni özel ad, gövdede ≥4,5 (medyan 6), sona doğru azalır; rakam ≥3,5/dk (medyan 4,7). "You" hitabı kancada (medyan 1,3/dk) ve
+CTA'da yoğun, gövdede az; zorunlu değil.
+
+**Neden bilgi yoğunluğu:** izleyicinin tekrar izlediği dilimler yeni insan, yer, rakam ve tarih yoğun dilimler (ρ +0,36 /
++0,23 / +0,21); soru, hitap, kısa cümle, "but" tek başına bir etki göstermiyor; tez tekrarı ve cevabın özetlendiği anlar
+çevresinden az izleniyor. Yeniden söyleyen, yorumlayan, somut bilgi taşımayan uzun bölüm yazma.
+
+**Vuruş planı (zorunlu):** senaryo `senaryo.json → "vurus"` alanında hangi sahnenin ne olduğunu yazar; kod zamanlamaya
+çevirip hedeflerle karşılaştırır (`vid.py sablon` tahmini zamanla, senaryo aşaması gerçek ses zamanıyla), eleştirmen ajanı
+beyanın doğru olup olmadığına bakar. Konu ver projesinde alan yoksa ya da bozuksa senaryo seslendirilmez.
+
+```json
+"vurus": {
+  "kanca_bitis": "s04", "ilk_cevap": "s09", "doruk": "s21", "asil_cevap": "s30", "bugun": "s33",
+  "acilis_imgesi_donus": "s37",
+  "tez": ["s02", "s11", "s19", "s27", "s36"],
+  "tohum_odeme": [{"tohum": "s01", "odeme": "s37", "ne": "haritadaki boşluk"}],
+  "bolumler": [{"bas": "s05", "bitis": "pivot"}, {"bas": "s08", "bitis": "ucurum"}]
+}
+```
+`bolumler`: her bölümün ilk sahnesi ve bitiş türü (`ucurum` | `soru` | `pivot` | `ozet` | `duz`); bölüm = konu, zaman,
+mekân ya da argümanın değiştiği yer (sahne ≠ bölüm; bir bölüm genelde 2–6 sahne).
+
 ## 5. Cümle ve anlatım kuralları  [GENEL]
 
 İngilizce projede **“İngilizce hedef”**, Türkçe projede “Türkçe uygulama” geçerlidir (2026-11-07: V6 eski Türkçe
@@ -156,12 +205,12 @@ Kurallar (denetim uyarır; yasak kalıp ve eksik/geçersiz `yapi` aşamayı **du
 | “Değil X. Y'ydi.” düzeltme çifti | elle 10–24 (otomatik sayım 2–22; “X, not Y”, “didn't … / … did” biçimlerini kaçırır) | **en az 12**, biçimleri karıştır: ayrı cümle, “X, not Y”, “not just”, “didn't need to … It …” | en az 10 |
 | Sayı | 3,2–6,0 sayı/dk (medyan 5,1) + 1,1–2,1 yıl/dk [OK] | **~5 sayı/dk**. Bugünkü para karşılığı şart değil (Okeanos ve MotP İsveç/Yamamoto hiç vermiyor): **ölçek çapası** (oran, kıyas) yeter | ~3 sayı/dk |
 | Yaklaşıklık sözcükleri | ~1,7/dk | “yaklaşık, kabaca, tahminen” — güven tamponu |
-| Tez cümlesi | 3–4 kez neredeyse aynı kalıpla | kancada ima, ~%50'de açık, hükümde, kapanışta |
+| Tez cümlesi | 4–7 kez (ölçülen medyan 5, ~5,5 dk arayla; ilki kancada, sonuncusu son %5'te) | **4–6 kez, her seferinde farklı kelime ve farklı kanıtla** (aynı kalıp hem şablon riski hem izleyicinin atladığı an — §4c) |
 | Tek metafor ailesi | kancada ekilir, hükümde hasat edilir (fitil/kibrit; kalkan/kılıç) | her videoda bir aile seç |
 | Jargon | “Diplomasi diliyle bu bir ültimatomdu. Piyasa diliyle…” — çift çeviri | teknik terimi hemen sade dile çevir |
 | “Siz” hitabı | 0,4–0,81/dk (medyan 0,6), kanca ve kapanışta yoğun; Okeanos'ta 30 sn'lik “I want you to imagine you're …” canlandırması | aynı (bizim V1–V4, V6: 0,26–0,35 — az) |
 | Cesur iddiaya dürüst çekince | “tarihçiler hâlâ tartışıyor” | her büyük iddiada bir kez |
-| Bölüm sonu | her bölüm uçurumla biter (~6+/video) | “Ama bu bile tek başına yetmezdi.” |
+| Bölüm sonu | ölçülen (36 video, 680 bölüm sonu): düz geçiş %59, pivot %16, özet %10, **uçurum %9, soru %6** | **3–5 bölüm uçurum/soruyla**, birkaçı pivotla biter; gerisi yeni bilgiyle akar (§4c). Uçurum cümlesini kalıplaştırma |
 | Sıra sayıları | katman/özet listelerinde (20+) | “Birincisi, en derini…” |
 
 ## 6. Geçiş ve kalıp bankası (bizim cümlelerimiz)  [GENEL]

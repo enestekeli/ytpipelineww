@@ -1,0 +1,297 @@
+{
+ "id": "n9jBeN9SaOA",
+ "sure_sn": 1818,
+ "kanca": {
+  "bitis_sn": 87,
+  "tur": "kiyas-vinyet",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "canlandırma: aynı yılda iki karşıt sahne"
+   },
+   {
+    "sn": 20,
+    "islev": "karşı-olgusal soru: kimse kuzeyi seçmezdi"
+   },
+   {
+    "sn": 32,
+    "islev": "o zamanki rakamlar: eşit gelir, adalar daha zengin"
+   },
+   {
+    "sn": 50,
+    "islev": "bugüne sıçrama: gelir farkı, dolar başına sent"
+   },
+   {
+    "sn": 65,
+    "islev": "açık soru"
+   },
+   {
+    "sn": 72,
+    "islev": "vaat: karmaşık, tuhaf, insani"
+   },
+   {
+    "sn": 82,
+    "islev": "başlık okunuşu"
+   },
+   {
+    "sn": 85,
+    "islev": "köprü: en başa dön"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 20,
+  "acik_soru_sn": 65,
+  "ilk_cevap_sn": 240,
+  "tam_cevap_sn": 1645,
+  "baslik_okunus_sn": [
+   84
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 87,
+   "tur": "arka-plan",
+   "ozet": "fetih: vergi, emek ve maden mantığı",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 148,
+   "tur": "anlati",
+   "ozet": "gümüş dağı ve dev maden kenti",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 172,
+   "tur": "katman",
+   "ozet": "zorla çalıştırma, haraç, sömürücü kurumlar",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 255,
+   "tur": "katman",
+   "ozet": "değersiz kuzey, başarısız koloni, kapsayıcı kurumlar",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 365,
+   "tur": "katman",
+   "ozet": "şaşırtıcı olgu: koloni döneminde eşitlik, talih dönüşü",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 437,
+   "tur": "katman",
+   "ozet": "yol bağımlılığı; 1. parça kaynak donanımı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 540,
+   "tur": "katman",
+   "ozet": "2. parça: kurumlar",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 600,
+   "tur": "katman",
+   "ozet": "3. parça: bağımsızlık sonrası, anayasa sayıları",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 725,
+   "tur": "anlati",
+   "ozet": "kaudiyolar ve istikrarsızlık",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 795,
+   "tur": "katman",
+   "ozet": "toprak: dağıtım yasası vs satın alma yasası",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 905,
+   "tur": "katman",
+   "ozet": "eğitim ve oy hakkı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 965,
+   "tur": "karsi-tez",
+   "ozet": "coğrafya açıklaması komşu çiftleriyle düşer",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1025,
+   "tur": "katman",
+   "ozet": "kaynak laneti",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1100,
+   "tur": "anlati",
+   "ozet": "19. yy: sanayileşme vs emtia ihracatı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1200,
+   "tur": "anlati",
+   "ozet": "ithal ikamesi ve kayıp on yıl",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1268,
+   "tur": "bedel",
+   "ozet": "kendi tarafının suçu: ABD müdahaleleri",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1360,
+   "tur": "vaka",
+   "ozet": "Arjantin'in düşüşü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1442,
+   "tur": "bugun",
+   "ozet": "bugünkü rakamlar, sabit oran, göç",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1540,
+   "tur": "bedel",
+   "ozet": "kazananlar ve kaybedenler",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1612,
+   "tur": "ders",
+   "ozet": "izleyici için üç ders",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1720,
+   "tur": "kapanis",
+   "ozet": "tek nedenli açıklamaları reddet, antitez",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1772,
+   "tur": "cta",
+   "ozet": "emoji yorum, abone, adı verilen sonraki video",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  355,
+  450,
+  1645,
+  1735
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1772,
+   "ne": "gümüş kadeh → gümüş sikke emojisi"
+  },
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1735,
+   "ne": "iki karşıt sahne → kapanış antitezi"
+  },
+  {
+   "tohum_sn": 50,
+   "odeme_sn": 1442,
+   "ne": "bugünkü gelir farkı"
+  },
+  {
+   "tohum_sn": 148,
+   "odeme_sn": 1590,
+   "ne": "maden zenginleri → torunları dünyayı yönetmiyor"
+  }
+ ],
+ "doruk_sn": 1480,
+ "karsi_tez_sn": [
+  965,
+  1620
+ ],
+ "ahlaki_cekince_sn": [
+  840
+ ],
+ "bugune_bag_sn": [
+  1442,
+  1525,
+  1760
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 32,
+   "basamak": 4
+  },
+  {
+   "sn": 50,
+   "basamak": 3
+  },
+  {
+   "sn": 380,
+   "basamak": 3
+  },
+  {
+   "sn": 680,
+   "basamak": 4
+  },
+  {
+   "sn": 1230,
+   "basamak": 2
+  },
+  {
+   "sn": 1445,
+   "basamak": 8
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 185,
+   "kisi": "Francisco de Toledo"
+  },
+  {
+   "sn": 300,
+   "kisi": "Daron Acemoglu, James Robinson"
+  },
+  {
+   "sn": 450,
+   "kisi": "Engerman ve Sokoloff"
+  },
+  {
+   "sn": 640,
+   "kisi": "Simón Bolívar"
+  },
+  {
+   "sn": 975,
+   "kisi": "Jared Diamond"
+  },
+  {
+   "sn": 1140,
+   "kisi": "W. Arthur Lewis"
+  },
+  {
+   "sn": 1325,
+   "kisi": "Jacobo Arbenz"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  715
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  1612,
+  1720
+ ],
+ "cta": {
+  "bas_sn": 1772,
+  "sure_sn": 46,
+  "tur": "emoji-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Gizli neden değil etken etken açıklayıcı; mit sayımı kancada yok, sonda izleyiciye silah olarak veriliyor. 'Karanlık' dönüm çok erken (%9,5)."
+}

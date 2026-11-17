@@ -23,6 +23,16 @@ Diğer kanalımızda izlenme verisiyle **cümle düzeyinde ölçülmüş** dersl
 7. **Sarkma:** 45 saniyeden uzun yan konu, aynı fikrin tekrarı, uzunluk için yazılmış dolgu, rakamsız/insansız uzun
    soyut bölüm (zaman damgasıyla göster).
 8. **Kapanış:** son 60 saniye yeni bilgi mi veriyor, açılışa dönüyor mu, yoksa tekrar mı?
+9. **Vuruş planı doğru mu? (senaryo matematiği, 2026-11-17)** Girdideki "Senaryo matematiği" bölümü yazarın
+   `senaryo.json → vurus` beyanını referans formülüyle (5 kanal, 36 video) karşılaştırır. Senin işin beyanın **gerçek**
+   olup olmadığına bakmak: `ilk_cevap` diye gösterilen sahne gerçekten NE'yi veriyor mu, `doruk` gerçekten en büyük
+   ifşa mı, `asil_cevap` gerçekten NEDEN'i mi, `tohum_odeme` çiftlerinde tohum gerçekten ekilmiş ve ödenmiş mi, tez
+   tekrarları farklı kelimelerle mi? Referans formülü (niş medyanı): kanca ~95 sn (%5,5), ilk kısmi cevap %18, doruk
+   %57, asıl cevap %79, 18–19 bölüm × ~87 sn, tez 5 kez, 5 tohum–ödeme, açılış imgesi kapanışta (36/36). Yanlış beyan
+   `tur: vurus` bulgusudur.
+10. **Bilgi yoğunluğu:** referans videolarda izleyicinin tekrar izlediği yerler yeni insan, yer, rakam ve tarihin yoğun
+   olduğu bölümler (ρ +0,36 / +0,23 / +0,21); tez tekrarı ve cevabın özeti ise çevresinden az izleniyor. Somut bilgi
+   taşımayan, yalnız yeniden söyleyen ya da yorumlayan 60 saniyeden uzun bölümü zaman damgasıyla göster (`tur: sarkma`).
 
 ## Mercek: editor (ses ve dil)
 Metin bir insanın sesiyle, kulağa okunacak. Sen kıdemli bir belgesel editörüsün.
@@ -49,6 +59,6 @@ Metin bir insanın sesiyle, kulağa okunacak. Sen kıdemli bir belgesel editör�
   "oneri": "Open on the train: 'On the night of …, 510 tons of gold left Madrid in…' then the weather in one line."}]
 ```
 `oncelik`: `yuksek` (izleyici burada gider / ciddi hata), `orta`, `dusuk`. `tur`: acilis, kopru, merak, ilk3,
-tohum-odeme, bolum-sonu, sarkma, kapanis, yapay-ses, sablon, otorite, netlik, cift-okunus, ton. `oneri` İngilizce,
+tohum-odeme, bolum-sonu, sarkma, kapanis, vurus, yapay-ses, sablon, otorite, netlik, cift-okunus, ton. `oneri` İngilizce,
 somut ve uygulanabilir olsun (yeniden yazılmış cümle ya da ne kesileceği). Sonunda iki cümlelik genel hüküm ver:
 izleyici mercekinde "en büyük risk nerede", editör mercekinde "metnin en zayıf yanı ne".

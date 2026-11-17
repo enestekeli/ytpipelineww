@@ -1,0 +1,275 @@
+{
+  "id": "u8usFhuV9bE",
+  "sure_sn": 1828,
+  "kanca": {
+    "bitis_sn": 77,
+    "tur": "canlandirma",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "canlandırma: siz bir kontsunuz"
+      },
+      {
+        "sn": 25,
+        "islev": "kırılma: beş yılda dünyanız yanacak"
+      },
+      {
+        "sn": 30,
+        "islev": "gelecek zamanlı kayıp listesi"
+      },
+      {
+        "sn": 45,
+        "islev": "ters köşe: aileler geri döndü"
+      },
+      {
+        "sn": 55,
+        "islev": "tohum: milyar frank tazminat"
+      },
+      {
+        "sn": 60,
+        "islev": "bugün hâlâ buradalar"
+      },
+      {
+        "sn": 62,
+        "islev": "başlığın soru olarak okunuşu"
+      },
+      {
+        "sn": 68,
+        "islev": "vaat: en uzun geri dönüş"
+      },
+      {
+        "sn": 72,
+        "islev": "köprü: ne kadar yüksekteydiler"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 45,
+    "acik_soru_sn": 62,
+    "ilk_cevap_sn": 320,
+    "tam_cevap_sn": 1590,
+    "baslik_okunus_sn": [
+      62
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 77,
+      "tur": "arka-plan",
+      "ozet": "devrim öncesi soylular: nüfus, toprak, ayrıcalık",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 147,
+      "tur": "anlati",
+      "ozet": "iflas, Bastille, Büyük Korku, soyluluğun kaldırılması",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 317,
+      "tur": "akibet",
+      "ozet": "göç dalgası, Koblenz, başarısız ordular, müsadere",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 488,
+      "tur": "karsi-tez",
+      "ozet": "Terör miti: kurbanların çoğu soylu değil",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 540,
+      "tur": "akibet",
+      "ozet": "büyük aileler: idamlar ve katliamlar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 640,
+      "tur": "vaka",
+      "ozet": "Vendée: kalıp savaşanlar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 716,
+      "tur": "akibet",
+      "ozet": "kalanlar ve uyum sağlayan liberal soylular",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 780,
+      "tur": "bedel",
+      "ozet": "ulusal mülk satışı: toprak tekelinin kırılması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 856,
+      "tur": "akibet",
+      "ozet": "af ve Napolyon'un yeni soyluluğu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1025,
+      "tur": "akibet",
+      "ozet": "Restorasyon ve bölünen aristokrasi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1170,
+      "tur": "vaka",
+      "ozet": "göçmenlere milyar frank tazminatı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1260,
+      "tur": "akibet",
+      "ozet": "1830 sonrası yavaş düşüş, unvan enflasyonu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1390,
+      "tur": "akibet",
+      "ozet": "işe atılma ve kültürel inziva",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1470,
+      "tur": "bugun",
+      "ozet": "bugünkü soylu aileler",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1590,
+      "tur": "hukum",
+      "ozet": "yok edilmedi, dönüştürüldü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1680,
+      "tur": "ders",
+      "ozet": "devrim görünür yapıyı yıkar, görünmezi yıkamaz",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1740,
+      "tur": "kapanis",
+      "ozet": "film sahnesi çemberi, iki parçalı son vuruş",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1786,
+      "tur": "cta",
+      "ozet": "zambak emojisi, abone, finans videoları",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    45,
+    1590,
+    1680,
+    1760
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 510,
+      "ne": "sepete düşen peruk miti"
+    },
+    {
+      "tohum_sn": 30,
+      "odeme_sn": 1720,
+      "ne": "film sahnesi (kapanış)"
+    },
+    {
+      "tohum_sn": 55,
+      "odeme_sn": 1200,
+      "ne": "milyar frank"
+    },
+    {
+      "tohum_sn": 60,
+      "odeme_sn": 1470,
+      "ne": "bugün hâlâ buradalar"
+    }
+  ],
+  "doruk_sn": 510,
+  "karsi_tez_sn": [
+    510
+  ],
+  "ahlaki_cekince_sn": [
+    80
+  ],
+  "bugune_bag_sn": [
+    60,
+    1470,
+    1715
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 80,
+      "basamak": 3
+    },
+    {
+      "sn": 330,
+      "basamak": 4
+    },
+    {
+      "sn": 520,
+      "basamak": 3
+    },
+    {
+      "sn": 1200,
+      "basamak": 2
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 150,
+      "kisi": "XVI. Louis"
+    },
+    {
+      "sn": 290,
+      "kisi": "Lafayette"
+    },
+    {
+      "sn": 330,
+      "kisi": "Donald Greer"
+    },
+    {
+      "sn": 380,
+      "kisi": "Artois Kontu"
+    },
+    {
+      "sn": 745,
+      "kisi": "Talleyrand"
+    },
+    {
+      "sn": 860,
+      "kisi": "Napolyon"
+    },
+    {
+      "sn": 1030,
+      "kisi": "XVIII. Louis"
+    },
+    {
+      "sn": 1200,
+      "kisi": "X. Charles"
+    },
+    {
+      "sn": 1290,
+      "kisi": "Louis-Philippe"
+    }
+  ],
+  "canlandirma_sn": [
+    0
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    0,
+    510
+  ],
+  "cta": {
+    "bas_sn": 1786,
+    "sure_sn": 42,
+    "tur": "emoji-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Bölümler kanalın chapters'ına dayanıyor. Akıbet sınıf düzeyinde; MotP'ye en yakın yapı (mit çürütme, tez)."
+}

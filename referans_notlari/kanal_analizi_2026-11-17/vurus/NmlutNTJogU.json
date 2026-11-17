@@ -1,0 +1,294 @@
+{
+  "id": "NmlutNTJogU",
+  "sure_sn": 1829,
+  "kanca": {
+    "bitis_sn": 66,
+    "tur": "canlandirma",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "üçlü canlandırma: teknoloji, ordu, kaybedilen savaş"
+      },
+      {
+        "sn": 15,
+        "islev": "başarı ve rakam: %90 uçak benzini"
+      },
+      {
+        "sn": 38,
+        "islev": "ve yine de: 1945 çöküş imgeleri"
+      },
+      {
+        "sn": 54,
+        "islev": "tez: en iddialı kimya deneyi"
+      },
+      {
+        "sn": 66,
+        "islev": "köprü: 1. Dünya Savaşı travması"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 12,
+    "acik_soru_sn": 1407,
+    "ilk_cevap_sn": 404,
+    "tam_cevap_sn": 1425,
+    "baslik_okunus_sn": [
+      1765
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 66,
+      "tur": "arka-plan",
+      "ozet": "1. DS travması, kömür zengini petrol fakiri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 125,
+      "tur": "anlati",
+      "ozet": "Bergius ve Fischer-Tropsch süreçleri",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 210,
+      "tur": "anlati",
+      "ozet": "Leuna zararı ve Nazi fiyat garantisi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 322,
+      "tur": "katman",
+      "ozet": "sentetik sanayinin ölçeği",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 404,
+      "tur": "katman",
+      "ozet": "zayıflık: maliyet, yoğunlaşma, saklanamaz",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 444,
+      "tur": "anlati",
+      "ozet": "erken zaferler, Ploiești, Kafkasya",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 560,
+      "tur": "anlati",
+      "ozet": "Tidal Wave baskını",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 630,
+      "tur": "katman",
+      "ozet": "reaktör kimyası ve kırılganlık",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 740,
+      "tur": "bedel",
+      "ozet": "zorla çalıştırma, Monowitz",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 815,
+      "tur": "anlati",
+      "ozet": "petrol hedefi kararı, Leuna baskını",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 920,
+      "tur": "anlati",
+      "ozet": "üretim ve uçak benzini çöküşü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 985,
+      "tur": "anlati",
+      "ozet": "Geilenberg programı, yeraltı tesisleri",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1110,
+      "tur": "anlati",
+      "ozet": "Romanya'nın kaybı, ekonominin boğulması",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1170,
+      "tur": "akibet",
+      "ozet": "Luftwaffe çöküşü ve atlı ordu",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1256,
+      "tur": "anlati",
+      "ozet": "Ardennes kumarı ve Peiper",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1355,
+      "tur": "akibet",
+      "ozet": "1945'te hareketsiz tümenler",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1407,
+      "tur": "hukum",
+      "ozet": "dört gerçek",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1545,
+      "tur": "akibet",
+      "ozet": "teknolojinin sonrası: Paperclip, Sasol",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1590,
+      "tur": "ders",
+      "ozet": "ikamenin sınırları, kazananlar, dört ders",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1710,
+      "tur": "kapanis",
+      "ozet": "Ardennes imgesi, aylık zincir, başlık cevabı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1803,
+      "tur": "cta",
+      "ozet": "damla emojisi ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    60,
+    404,
+    1380,
+    1420,
+    1765
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 38,
+      "odeme_sn": 1290,
+      "ne": "Ardennes karında terk edilen tanklar"
+    },
+    {
+      "tohum_sn": 38,
+      "odeme_sn": 1710,
+      "ne": "Ardennes imgesi kapanışta"
+    },
+    {
+      "tohum_sn": 420,
+      "odeme_sn": 1425,
+      "ne": "saklanamayan tesisler, yoğunlaşma"
+    },
+    {
+      "tohum_sn": 645,
+      "odeme_sn": 1517,
+      "ne": "Bütefisch, Nürnberg cezası"
+    },
+    {
+      "tohum_sn": 740,
+      "odeme_sn": 1505,
+      "ne": "zorla çalıştırma, dördüncü gerçek"
+    },
+    {
+      "tohum_sn": 1215,
+      "odeme_sn": 1230,
+      "ne": "Rommel'in benzin sözü"
+    }
+  ],
+  "doruk_sn": 900,
+  "karsi_tez_sn": [],
+  "ahlaki_cekince_sn": [
+    740,
+    1500,
+    1708
+  ],
+  "bugune_bag_sn": [
+    1560,
+    1590
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 15,
+      "basamak": 2
+    },
+    {
+      "sn": 360,
+      "basamak": 3
+    },
+    {
+      "sn": 480,
+      "basamak": 3
+    },
+    {
+      "sn": 580,
+      "basamak": 3
+    },
+    {
+      "sn": 930,
+      "basamak": 5
+    },
+    {
+      "sn": 1140,
+      "basamak": 3
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 140,
+      "kisi": "Friedrich Bergius"
+    },
+    {
+      "sn": 185,
+      "kisi": "Fischer ve Tropsch"
+    },
+    {
+      "sn": 255,
+      "kisi": "Carl Bosch"
+    },
+    {
+      "sn": 645,
+      "kisi": "Heinrich Bütefisch"
+    },
+    {
+      "sn": 795,
+      "kisi": "Albert Speer"
+    },
+    {
+      "sn": 840,
+      "kisi": "Carl Spaatz"
+    },
+    {
+      "sn": 990,
+      "kisi": "Edmund Geilenberg"
+    },
+    {
+      "sn": 1215,
+      "kisi": "Erwin Rommel"
+    },
+    {
+      "sn": 1310,
+      "kisi": "Joachim Peiper"
+    }
+  ],
+  "canlandirma_sn": [
+    0
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    0
+  ],
+  "cta": {
+    "bas_sn": 1803,
+    "sure_sn": 24,
+    "tur": "emoji-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Açık soru geç (%77) geliyor, cevap sayılı dört madde. Başlık 1765'te cevap olarak neredeyse aynen söyleniyor."
+}

@@ -1,0 +1,315 @@
+{
+  "id": "p2UEpSmGWGI",
+  "sure_sn": 1754,
+  "kanca": {
+    "bitis_sn": 110,
+    "tur": "tez-once",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "genel aforizma: imparatorluk sessizce devrilir"
+      },
+      {
+        "sn": 10,
+        "islev": "üç sessiz imge: imza, el sıkışma, havale"
+      },
+      {
+        "sn": 20,
+        "islev": "kesin sahne: 1945 Washington odası"
+      },
+      {
+        "sn": 25,
+        "islev": "uçurum: müzakereci ölmekte"
+      },
+      {
+        "sn": 30,
+        "islev": "karakter kartı: Keynes"
+      },
+      {
+        "sn": 45,
+        "islev": "durum: iflas eden Britanya"
+      },
+      {
+        "sn": 70,
+        "islev": "tez ve dört fiilli liste"
+      },
+      {
+        "sn": 95,
+        "islev": "kısa efsane düzeltmesi: özel ilişki"
+      },
+      {
+        "sn": 110,
+        "islev": "köprü: neden diz çöktüğünü anlamak"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 10,
+    "acik_soru_sn": null,
+    "ilk_cevap_sn": 740,
+    "tam_cevap_sn": 1560,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 110,
+      "tur": "arka-plan",
+      "ozet": "1939'da imparatorluğun mali gücü",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 150,
+      "tur": "katman",
+      "ozet": "toplam savaşın bedeli, ihracat çöküşü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 260,
+      "tur": "katman",
+      "ozet": "varlık satışı, sterlin bakiyeleri, mali Dunkirk",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 370,
+      "tur": "anlati",
+      "ozet": "Lend-Lease ve ani sonu",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 505,
+      "tur": "anlati",
+      "ozet": "Keynes Washington'da, hibe beklentisi",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 570,
+      "tur": "katman",
+      "ozet": "ABD'nin hesabı: imparatorluk tercihine karşı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 690,
+      "tur": "anlati",
+      "ozet": "müzakere ve üç koşul",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 810,
+      "tur": "katman",
+      "ozet": "kredi imparatorluğu ayakta tutmak içindi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 870,
+      "tur": "anlati",
+      "ozet": "anlaşmanın rakamları",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 900,
+      "tur": "anlati",
+      "ozet": "iki parlamentoda onay tartışması",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1036,
+      "tur": "anlati",
+      "ozet": "konvertibilite krizi, 35 gün",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1150,
+      "tur": "katman",
+      "ozet": "Hindistan, Yunanistan, Truman Doktrini",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1290,
+      "tur": "bedel",
+      "ozet": "Marshall hibeleri ironisi",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1350,
+      "tur": "akibet",
+      "ozet": "devalüasyon ve 2006'ya dek ödeme",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1413,
+      "tur": "vaka",
+      "ozet": "Süveyş: finansal kaldıraç",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1500,
+      "tur": "akibet",
+      "ozet": "Keynes'in ölümü",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1560,
+      "tur": "hukum",
+      "ozet": "kredi değil satın alma; ABD kazancı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1620,
+      "tur": "karsi-tez",
+      "ozet": "dekolonizasyonun çok nedeni",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1650,
+      "tur": "kapanis",
+      "ozet": "imparatorluk havaleyle biter; çek defteri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1727,
+      "tur": "cta",
+      "ozet": "abone ve zil",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    70,
+    95,
+    860,
+    1490,
+    1560,
+    1710
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 10,
+      "odeme_sn": 1700,
+      "ne": "banka havalesi"
+    },
+    {
+      "tohum_sn": 25,
+      "odeme_sn": 1505,
+      "ne": "ölmekte olan müzakereci"
+    },
+    {
+      "tohum_sn": 345,
+      "odeme_sn": 835,
+      "ne": "mali Dunkirk"
+    },
+    {
+      "tohum_sn": 540,
+      "odeme_sn": 1265,
+      "ne": "hibe beklentisi, Marshall hibeleri"
+    },
+    {
+      "tohum_sn": 1370,
+      "odeme_sn": 1413,
+      "ne": "1956 ödeme ertelemesi, Süveyş"
+    }
+  ],
+  "doruk_sn": 1080,
+  "karsi_tez_sn": [
+    1620
+  ],
+  "ahlaki_cekince_sn": [
+    1620
+  ],
+  "bugune_bag_sn": [
+    1700
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 195,
+      "basamak": 3
+    },
+    {
+      "sn": 240,
+      "basamak": 3
+    },
+    {
+      "sn": 870,
+      "basamak": 4
+    },
+    {
+      "sn": 1095,
+      "basamak": 3
+    },
+    {
+      "sn": 1350,
+      "basamak": 4
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 30,
+      "kisi": "John Maynard Keynes"
+    },
+    {
+      "sn": 380,
+      "kisi": "Franklin Roosevelt"
+    },
+    {
+      "sn": 430,
+      "kisi": "Harry Truman"
+    },
+    {
+      "sn": 455,
+      "kisi": "Clement Attlee"
+    },
+    {
+      "sn": 510,
+      "kisi": "Lord Halifax"
+    },
+    {
+      "sn": 700,
+      "kisi": "Fred Vinson"
+    },
+    {
+      "sn": 705,
+      "kisi": "Dean Acheson"
+    },
+    {
+      "sn": 710,
+      "kisi": "William Clayton"
+    },
+    {
+      "sn": 905,
+      "kisi": "Leopold Amery"
+    },
+    {
+      "sn": 935,
+      "kisi": "Emanuel Shinwell"
+    },
+    {
+      "sn": 960,
+      "kisi": "Winston Churchill"
+    },
+    {
+      "sn": 1445,
+      "kisi": "Eisenhower"
+    },
+    {
+      "sn": 1475,
+      "kisi": "Anthony Eden"
+    },
+    {
+      "sn": 1525,
+      "kisi": "Robert Skidelsky"
+    },
+    {
+      "sn": 1535,
+      "kisi": "Lionel Robbins"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [
+    165
+  ],
+  "cta": {
+    "bas_sn": 1727,
+    "sure_sn": 26,
+    "tur": "sadece-abone"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Keynes karakter yayı (25, 565, 1500) tezi taşıyor. Açık soru yok; 'how' cevabı 740–1100 arasında katman katman."
+}

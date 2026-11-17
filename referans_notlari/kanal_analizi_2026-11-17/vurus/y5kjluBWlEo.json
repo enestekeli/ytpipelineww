@@ -1,0 +1,256 @@
+{
+ "id": "y5kjluBWlEo",
+ "sure_sn": 1768,
+ "kanca": {
+  "bitis_sn": 95,
+  "tur": "canlandirma",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "şimdiki an: evdeki klima uğultusu"
+   },
+   {
+    "sn": 20,
+    "islev": "uğultu durur: yokluk dizisi"
+   },
+   {
+    "sn": 35,
+    "islev": "ölçek bedene: bütün hayat boyunca sıcak"
+   },
+   {
+    "sn": 48,
+    "islev": "başlık sorusu açıkça"
+   },
+   {
+    "sn": 52,
+    "islev": "cevap tek değil, bir ağ"
+   },
+   {
+    "sn": 65,
+    "islev": "tez: sıcağa göre uygarlık kurdular, öldüler"
+   },
+   {
+    "sn": 85,
+    "islev": "açık döngü: 1902'nin genç mühendisi"
+   },
+   {
+    "sn": 95,
+    "islev": "binalardan başlama"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 20,
+  "acik_soru_sn": 48,
+  "ilk_cevap_sn": 120,
+  "tam_cevap_sn": 870,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 95,
+   "tur": "katalog-maddesi",
+   "ozet": "Mimari: yüksek tavan, shotgun, dogtrot, vasistas",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 330,
+   "tur": "katalog-maddesi",
+   "ozet": "Buz ticareti: Frederic Tudor",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 500,
+   "tur": "katalog-maddesi",
+   "ozet": "Buz hasadı ve buzcu",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 600,
+   "tur": "karsi-tez",
+   "ozet": "Romantik buz algısı: kirli ve pahalı",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 665,
+   "tur": "vaka",
+   "ozet": "1896 New York sıcak dalgası",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 770,
+   "tur": "akibet",
+   "ozet": "Roosevelt'in kariyeri ve 1901 yasası",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 810,
+   "tur": "vaka",
+   "ozet": "1936 dalgası; sıcak en ölümcül afet",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 870,
+   "tur": "katalog-maddesi",
+   "ozet": "Gündelik ritim: uyku, yemek, giysi, su",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 990,
+   "tur": "katalog-maddesi",
+   "ozet": "Uyku verandası ve yangın merdiveni",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1050,
+   "tur": "katalog-maddesi",
+   "ozet": "Zenginlerin yazlığa kaçışı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1095,
+   "tur": "katalog-maddesi",
+   "ozet": "Klimalı sinema ve yaz gişe filmi",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1160,
+   "tur": "anlati",
+   "ozet": "Willis Carrier ve Brooklyn matbaası",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1290,
+   "tur": "anlati",
+   "ozet": "Ev klimasının yavaş yayılması",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1380,
+   "tur": "akibet",
+   "ozet": "Güney Kuşağı göçü ve siyasi coğrafya",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1505,
+   "tur": "bedel",
+   "ozet": "Silinen yaşam: verandalar, buz sanayii",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1590,
+   "tur": "bugun",
+   "ozet": "Enerji, iklim döngüsü, küresel erişim",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1680,
+   "tur": "kapanis",
+   "ozet": "Uğultu çemberi ve dayanma anaforu",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1755,
+   "tur": "cta",
+   "ozet": "Beğeni, abone, teşekkür",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  65,
+  90,
+  1495,
+  1715
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1680,
+   "ne": "klima uğultusu çemberi"
+  },
+  {
+   "tohum_sn": 85,
+   "odeme_sn": 1160,
+   "ne": "genç mühendis Carrier"
+  },
+  {
+   "tohum_sn": 270,
+   "odeme_sn": 930,
+   "ne": "ayrı mutfak yeniden anılır"
+  },
+  {
+   "tohum_sn": 90,
+   "odeme_sn": 1380,
+   "ne": "coğrafyayı değiştirme vaadi"
+  }
+ ],
+ "doruk_sn": 740,
+ "karsi_tez_sn": [
+  600
+ ],
+ "ahlaki_cekince_sn": [
+  855,
+  1480,
+  1640
+ ],
+ "bugune_bag_sn": [
+  0,
+  1080,
+  1140,
+  1590,
+  1680
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 480,
+   "basamak": 2
+  },
+  {
+   "sn": 740,
+   "basamak": 3
+  },
+  {
+   "sn": 1380,
+   "basamak": 3
+  },
+  {
+   "sn": 1460,
+   "basamak": 2
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 360,
+   "kisi": "Frederic Tudor"
+  },
+  {
+   "sn": 645,
+   "kisi": "Salvatore Basile"
+  },
+  {
+   "sn": 770,
+   "kisi": "Theodore Roosevelt"
+  },
+  {
+   "sn": 1185,
+   "kisi": "Willis Carrier"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  20,
+  180
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  110,
+  1680
+ ],
+ "cta": {
+  "bas_sn": 1755,
+  "sure_sn": 13,
+  "tur": "sadece-abone"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "İlk %60 yöntem kataloğu, son üçte bir buluş biyografisi ve siyasi coğrafya. Başlık birebir okunmuyor; soru kancada başka sözlerle soruluyor."
+}

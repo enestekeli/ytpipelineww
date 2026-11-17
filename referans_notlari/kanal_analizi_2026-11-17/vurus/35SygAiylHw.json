@@ -1,0 +1,285 @@
+{
+  "id": "35SygAiylHw",
+  "sure_sn": 1633,
+  "kanca": {
+    "bitis_sn": 121,
+    "tur": "tez-once",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "geniş durum: dünyanın bankeri, kredi imparatorluğu"
+      },
+      {
+        "sn": 25,
+        "islev": "aforizma: kredi sonraki ödeme kadar güçlü"
+      },
+      {
+        "sn": 28,
+        "islev": "rakam merdiveni: borç, Morgan açığı, savaş harcaması"
+      },
+      {
+        "sn": 52,
+        "islev": "Wilson parayı silah olarak kullanıyor"
+      },
+      {
+        "sn": 60,
+        "islev": "üçlü: seçenek, altın, zaman tükeniyor"
+      },
+      {
+        "sn": 66,
+        "islev": "retorik soru ve cevap: bankere mektup"
+      },
+      {
+        "sn": 75,
+        "islev": "bildirgenin adı ve bugüne etkisi"
+      },
+      {
+        "sn": 86,
+        "islev": "yaygın inanç: insani jest anlatısı"
+      },
+      {
+        "sn": 95,
+        "islev": "atlanan dört öğe sayılıyor"
+      },
+      {
+        "sn": 119,
+        "islev": "tez: hikâyenin tamamı"
+      },
+      {
+        "sn": 121,
+        "islev": "köprü: önce mali felaketi anlamak"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 66,
+    "acik_soru_sn": 66,
+    "ilk_cevap_sn": 690,
+    "tam_cevap_sn": 1470,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 121,
+      "tur": "arka-plan",
+      "ozet": "savaşın mali felaketi: borç, açık, müttefik finansmanı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 270,
+      "tur": "katman",
+      "ozet": "J.P. Morgan bağımlılığı ve domino zinciri",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 390,
+      "tur": "anlati",
+      "ozet": "Wilson kredi musluğunu kısıyor, temerrüt eşiği",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 493,
+      "tur": "kopru",
+      "ozet": "Siyonistler sahneye çıkıyor",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 505,
+      "tur": "arka-plan",
+      "ozet": "Edmond de Rothschild'in yerleşim finansmanı",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 630,
+      "tur": "katman",
+      "ozet": "1917 görüşmeleri, taslak Rothschild'e, finansman umudu",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 720,
+      "tur": "katman",
+      "ozet": "stratejik bulmaca: ABD, Rusya, Süveyş",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 815,
+      "tur": "katman",
+      "ozet": "Weizmann'ın asetonu ve kabineye erişimi",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 990,
+      "tur": "katman",
+      "ozet": "aynı toprak için üç çelişkili vaat",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1194,
+      "tur": "katman",
+      "ozet": "savaş sonrası: alacaklıdan borçluya",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1260,
+      "tur": "akibet",
+      "ozet": "manda, Arap isyanı, 1948",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1396,
+      "tur": "karsi-tez",
+      "ozet": "komplo çerçevesine çekince: satış değildi",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1470,
+      "tur": "hukum",
+      "ozet": "çok nedenli özet, finans omurga",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1506,
+      "tur": "ders",
+      "ozet": "çaresiz imparatorluk herkese vaat eder",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1540,
+      "tur": "bugun",
+      "ozet": "67 kelimenin süren sonuçları",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1570,
+      "tur": "kapanis",
+      "ozet": "son ironi ve hesap defterleri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1617,
+      "tur": "cta",
+      "ozet": "sterlin işareti yorumu ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    66,
+    495,
+    690,
+    1440,
+    1560
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 12,
+      "odeme_sn": 1595,
+      "ne": "kredi imparatorluğu, hesap defterleri"
+    },
+    {
+      "tohum_sn": 70,
+      "odeme_sn": 1540,
+      "ne": "67 kelimelik mektup"
+    },
+    {
+      "tohum_sn": 121,
+      "odeme_sn": 1560,
+      "ne": "sahibi olmadığı toprağı vaat"
+    },
+    {
+      "tohum_sn": 815,
+      "odeme_sn": 1380,
+      "ne": "Weizmann, ilk cumhurbaşkanı"
+    },
+    {
+      "tohum_sn": null,
+      "odeme_sn": 1420,
+      "ne": "Rothschild kollarının muhalefeti (tohumu yok)"
+    }
+  ],
+  "doruk_sn": 690,
+  "karsi_tez_sn": [
+    1396
+  ],
+  "ahlaki_cekince_sn": [
+    1150,
+    1396,
+    1525
+  ],
+  "bugune_bag_sn": [
+    75,
+    1540
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 30,
+      "basamak": 4
+    },
+    {
+      "sn": 125,
+      "basamak": 5
+    },
+    {
+      "sn": 270,
+      "basamak": 3
+    },
+    {
+      "sn": 1320,
+      "basamak": 2
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 50,
+      "kisi": "Woodrow Wilson"
+    },
+    {
+      "sn": 345,
+      "kisi": "Niall Ferguson"
+    },
+    {
+      "sn": 510,
+      "kisi": "Edmond de Rothschild"
+    },
+    {
+      "sn": 635,
+      "kisi": "Mark Sykes"
+    },
+    {
+      "sn": 650,
+      "kisi": "Arthur Balfour"
+    },
+    {
+      "sn": 650,
+      "kisi": "Lord Rothschild"
+    },
+    {
+      "sn": 815,
+      "kisi": "Chaim Weizmann"
+    },
+    {
+      "sn": 870,
+      "kisi": "Winston Churchill"
+    },
+    {
+      "sn": 945,
+      "kisi": "Lloyd George"
+    },
+    {
+      "sn": 1010,
+      "kisi": "Henry McMahon / Şerif Hüseyin"
+    },
+    {
+      "sn": 1050,
+      "kisi": "T.E. Lawrence"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1617,
+    "sure_sn": 14,
+    "tur": "emoji-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Başlığın iddiası 1396'da kanalın kendisince yumuşatılıyor. 1420'deki 'konuştuğumuz gibi' göndermesinin tohumu metinde yok."
+}

@@ -1,0 +1,325 @@
+{
+  "id": "NV_nbtMbiMw",
+  "sure_sn": 1639,
+  "kanca": {
+    "bitis_sn": 94,
+    "tur": "belge",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "belge: 67 kelimelik mektup, sayı küçültülüyor"
+      },
+      {
+        "sn": 12,
+        "islev": "ölçek: yüzyıllık çözülmemiş çatışma"
+      },
+      {
+        "sn": 26,
+        "islev": "muhatap Rothschild, mektuptan bir cümle"
+      },
+      {
+        "sn": 38,
+        "islev": "standart hikâyenin adil özeti"
+      },
+      {
+        "sn": 52,
+        "islev": "kısmen doğru; altta daha soğuk katman"
+      },
+      {
+        "sn": 62,
+        "islev": "merak listesi: borç, sözler, kimya, kabine, bankalar"
+      },
+      {
+        "sn": 78,
+        "islev": "tez: iflas eden imparatorluğun hayatta kalma anlaşması"
+      },
+      {
+        "sn": 92,
+        "islev": "işte bu hikâye; 1914'e sıçrama"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 26,
+    "acik_soru_sn": null,
+    "ilk_cevap_sn": 150,
+    "tam_cevap_sn": 990,
+    "baslik_okunus_sn": [
+      80,
+      1555
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 94,
+      "tur": "arka-plan",
+      "ozet": "Britanya savaşa giriyor, savaşın maliyeti",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 150,
+      "tur": "arka-plan",
+      "ozet": "borç merdiveni, Morgan açığı, Wilson'ın para kozu",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 240,
+      "tur": "arka-plan",
+      "ozet": "Filistin nüfusu ve Balfour'un 1919 notu",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 330,
+      "tur": "anlati",
+      "ozet": "Weizmann'ın tanıtımı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 375,
+      "tur": "anlati",
+      "ozet": "aseton krizi ve Weizmann'ın fermantasyonu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 470,
+      "tur": "karsi-tez",
+      "ozet": "'tek dileğim yurt' efsanesi düşürülüyor",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 505,
+      "tur": "anlati",
+      "ozet": "Weizmann'ın kabine üzerindeki etkisi ve iddiaları",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 570,
+      "tur": "karsi-tez",
+      "ozet": "iddialar abartılıydı; Bolşevik devrimi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 620,
+      "tur": "katman",
+      "ozet": "31 Ekim tutanağı: deklarasyon propaganda varlığı",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 655,
+      "tur": "katman",
+      "ozet": "üç çelişkili söz: McMahon ve Sykes-Picot",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 805,
+      "tur": "akibet",
+      "ozet": "Sykes-Picot ifşası, Lawrence'ın utancı",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 840,
+      "tur": "katman",
+      "ozet": "mali boyut: Rothschild'ler ve yerleşim yatırımı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 925,
+      "tur": "karsi-tez",
+      "ozet": "belgelenmiş işlem yok çekincesi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 960,
+      "tur": "katman",
+      "ozet": "neden Rothschild'e hitap, arşivdeki mali beklenti",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1020,
+      "tur": "katman",
+      "ozet": "emperyal hesap: Süveyş, 'Yahudi Ulster'ı'",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1140,
+      "tur": "hukum",
+      "ozet": "kabinenin aynı anda yaptığı beş şey",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1200,
+      "tur": "katman",
+      "ozet": "metin çözümlemesi: national home, civil rights",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1240,
+      "tur": "karsi-tez",
+      "ozet": "kabinedeki tek karşı ses: Montagu",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1280,
+      "tur": "akibet",
+      "ozet": "manda, 1936–39 isyanı, 1948 Nakba",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1430,
+      "tur": "karsi-tez",
+      "ozet": "iyi niyetler gerçekti ama sonuç aynı",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1475,
+      "tur": "hukum",
+      "ozet": "rehin metaforu, başlık tezinin yeniden kuruluşu",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1560,
+      "tur": "kapanis",
+      "ozet": "Keynes alıntısı, hiç sönmeyen ateş",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1584,
+      "tur": "cta",
+      "ozet": "yorum, abone, Rothschild videosuna yönlendirme",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    78,
+    640,
+    1140,
+    1505,
+    1555
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 1205,
+      "ne": "67 kelime: metin çözümlemesi"
+    },
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 1410,
+      "ne": "67 kelimeden akan kesintisiz çizgi"
+    },
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 1530,
+      "ne": "67 kelimenin yüzyılı aşan sonucu"
+    },
+    {
+      "tohum_sn": 26,
+      "odeme_sn": 965,
+      "ne": "mektubun Rothschild'e yazılması"
+    },
+    {
+      "tohum_sn": 62,
+      "odeme_sn": 380,
+      "ne": "patlayıcı kimyası: aseton"
+    },
+    {
+      "tohum_sn": 62,
+      "odeme_sn": 845,
+      "ne": "başta çekilen ip: mali boyut"
+    },
+    {
+      "tohum_sn": 300,
+      "odeme_sn": 1215,
+      "ne": "alt cümlecikte anılan yerli nüfus"
+    }
+  ],
+  "doruk_sn": 990,
+  "karsi_tez_sn": [
+    38,
+    470,
+    1430
+  ],
+  "ahlaki_cekince_sn": [
+    570,
+    930,
+    1170
+  ],
+  "bugune_bag_sn": [
+    12,
+    1410,
+    1525
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 150,
+      "basamak": 3
+    },
+    {
+      "sn": 185,
+      "basamak": 2
+    },
+    {
+      "sn": 270,
+      "basamak": 3
+    },
+    {
+      "sn": 450,
+      "basamak": 3
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 26,
+      "kisi": "Walter Rothschild"
+    },
+    {
+      "sn": 205,
+      "kisi": "Woodrow Wilson"
+    },
+    {
+      "sn": 330,
+      "kisi": "Chaim Weizmann"
+    },
+    {
+      "sn": 420,
+      "kisi": "Winston Churchill"
+    },
+    {
+      "sn": 515,
+      "kisi": "Lloyd George, Herbert Samuel"
+    },
+    {
+      "sn": 685,
+      "kisi": "Henry McMahon, Hussein bin Ali"
+    },
+    {
+      "sn": 745,
+      "kisi": "Mark Sykes, François Georges-Picot"
+    },
+    {
+      "sn": 830,
+      "kisi": "T. E. Lawrence"
+    },
+    {
+      "sn": 865,
+      "kisi": "Edmond de Rothschild"
+    },
+    {
+      "sn": 1240,
+      "kisi": "Edwin Montagu"
+    },
+    {
+      "sn": 1565,
+      "kisi": "John Maynard Keynes"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1584,
+    "sure_sn": 37,
+    "tur": "uzun"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Başlıktaki takas iddiası %57'de çekinceyle yumuşatılıyor (belge yok). '67 kelime' çapası dört kez dönüyor."
+}

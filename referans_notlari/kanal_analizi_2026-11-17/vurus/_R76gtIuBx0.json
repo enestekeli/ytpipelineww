@@ -1,0 +1,305 @@
+{
+  "id": "_R76gtIuBx0",
+  "sure_sn": 1709,
+  "kanca": {
+    "bitis_sn": 106,
+    "tur": "belge",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "belge: 1851 Kristal Saray fotoğrafı ve ölçek"
+      },
+      {
+        "sn": 35,
+        "islev": "zirve: dünyanın atölyesi"
+      },
+      {
+        "sn": 45,
+        "islev": "karşıtlık: bugün %8, 11. sıra"
+      },
+      {
+        "sn": 65,
+        "islev": "icat listesi, üretmeyi bıraktı"
+      },
+      {
+        "sn": 75,
+        "islev": "açık soru ve üç çöküş imgesi"
+      },
+      {
+        "sn": 85,
+        "islev": "tez: seçimlerin hikâyesi"
+      },
+      {
+        "sn": 106,
+        "islev": "köprü: neden başladığını anlamak"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 45,
+    "acik_soru_sn": 75,
+    "ilk_cevap_sn": 345,
+    "tam_cevap_sn": 1188,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 106,
+      "tur": "arka-plan",
+      "ozet": "sanayi devriminin malzemeleri: kömür, finans, kurcalama",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 240,
+      "tur": "anlati",
+      "ozet": "icat zinciri ve ilk fabrika",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 300,
+      "tur": "anlati",
+      "ozet": "1851 sergisi, güven zirvesi",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 360,
+      "tur": "katman",
+      "ozet": "rakiplerin yükselişi, ilk olmanın laneti",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 450,
+      "tur": "katman",
+      "ozet": "elitin imalatı küçümsemesi, sermaye City'ye",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 503,
+      "tur": "katman",
+      "ozet": "iki savaş, savunma yükü, sömürgelerin kaybı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 585,
+      "tur": "anlati",
+      "ozet": "savaş sonrası zirve ve 70'lerin krizi",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 690,
+      "tur": "katman",
+      "ozet": "Thatcher: sıkı para, sübvansiyon kesintisi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 810,
+      "tur": "bedel",
+      "ozet": "maden, çelik, tersane, tekstil çöküşü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 930,
+      "tur": "karsi-tez",
+      "ozet": "'fazla işçi' savı rakamla çürütülüyor",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 990,
+      "tur": "katman",
+      "ozet": "Big Bang: finans sanayinin yerine",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1095,
+      "tur": "katman",
+      "ozet": "küreselleşme ve Çin",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1140,
+      "tur": "karsi-tez",
+      "ozet": "'doğal geçiş' itirazı ve İngiltere farkı",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1188,
+      "tur": "hukum",
+      "ozet": "bir seçimdi; yatırımsızlık kısır döngüsü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1282,
+      "tur": "bedel",
+      "ozet": "kuzey–güney uçurumu, sağlık, Brexit",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1325,
+      "tur": "karsi-tez",
+      "ozet": "hâlâ üretiyor: güçlü sektörler",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1395,
+      "tur": "katman",
+      "ozet": "kültürel boyut; maske ve 2008 ironileri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1505,
+      "tur": "bugun",
+      "ozet": "bugünün jeopolitiği, yeniden sanayileşme",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1605,
+      "tur": "kapanis",
+      "ozet": "değer seçimi, iki bakış, saray yangını",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1696,
+      "tur": "cta",
+      "ozet": "beğeni ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    85,
+    1050,
+    1188,
+    1620
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 1676,
+      "ne": "Kristal Saray, 1936 yangını"
+    },
+    {
+      "tohum_sn": 85,
+      "odeme_sn": 1188,
+      "ne": "seçimler"
+    },
+    {
+      "tohum_sn": 85,
+      "odeme_sn": 1610,
+      "ne": "toplum neye değer veriyor"
+    },
+    {
+      "tohum_sn": 35,
+      "odeme_sn": 1450,
+      "ne": "dünyanın yarısını üretmek, maske üretememek"
+    },
+    {
+      "tohum_sn": 450,
+      "odeme_sn": 990,
+      "ne": "sermaye City'ye, Big Bang"
+    }
+  ],
+  "doruk_sn": 960,
+  "karsi_tez_sn": [
+    935,
+    1140,
+    1325
+  ],
+  "ahlaki_cekince_sn": [
+    705,
+    1325
+  ],
+  "bugune_bag_sn": [
+    40,
+    1505,
+    1530
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 0,
+      "basamak": 4
+    },
+    {
+      "sn": 40,
+      "basamak": 2
+    },
+    {
+      "sn": 270,
+      "basamak": 3
+    },
+    {
+      "sn": 650,
+      "basamak": 2
+    },
+    {
+      "sn": 720,
+      "basamak": 3
+    },
+    {
+      "sn": 810,
+      "basamak": 4
+    },
+    {
+      "sn": 1060,
+      "basamak": 4
+    },
+    {
+      "sn": 1330,
+      "basamak": 5
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 30,
+      "kisi": "Kraliçe Victoria"
+    },
+    {
+      "sn": 170,
+      "kisi": "William of Orange"
+    },
+    {
+      "sn": 240,
+      "kisi": "John Kay"
+    },
+    {
+      "sn": 245,
+      "kisi": "James Hargreaves"
+    },
+    {
+      "sn": 250,
+      "kisi": "Richard Arkwright"
+    },
+    {
+      "sn": 270,
+      "kisi": "James Watt"
+    },
+    {
+      "sn": 305,
+      "kisi": "Prens Albert"
+    },
+    {
+      "sn": 330,
+      "kisi": "Peter Mathias"
+    },
+    {
+      "sn": 695,
+      "kisi": "Margaret Thatcher"
+    },
+    {
+      "sn": 1050,
+      "kisi": "Andrew Marr"
+    }
+  ],
+  "canlandirma_sn": [
+    45,
+    1645
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    1640
+  ],
+  "cta": {
+    "bas_sn": 1696,
+    "sure_sn": 12,
+    "tur": "sadece-abone"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Üç karşı-tez bloğu var; en güçlü kanıt 960'taki istihdam–üretim karşılaştırması. Kapanış açık soruyla bitiyor."
+}

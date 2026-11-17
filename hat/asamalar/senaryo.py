@@ -332,6 +332,9 @@ def sablon_denetimi(p, s):
         hatalar += [f"Şablon: {h}" for h in sd["hatalar"]]
     if kati and sd["iddia"] and os.environ.get("HAT_IDDIA_GEC") != "1":
         hatalar += [f"İddia: {h}" for h in sd["iddia"]["hatalar"]]
+    if kati and os.environ.get("HAT_SABLON_GEC") != "1":         # vuruş planı (stil_rehberi §4c, hat/matematik.py)
+        import matematik
+        hatalar += [f"Vuruş: {h}" for h in matematik.vurus_alan_hatalari(s)]
     if hatalar:
         kisa = hatalar[:25] + ([f"… ve {len(hatalar) - 25} satır daha"] if len(hatalar) > 25 else [])
         raise SystemExit("Seslendirme öncesi denetim — senaryo seslendirilmedi:\n  - " + "\n  - ".join(kisa)
@@ -379,8 +382,13 @@ def calistir(p):
     idd = sd.get("iddia")
     if idd:
         uyarilar += [f"İddia: {x}" for x in idd["hatalar"] + idd["uyarilar"]]
+    import matematik
+    mat, mat_uyari = matematik.senaryo_denetimi(s, ogeler, toplam, p.dil)
+    uyarilar += [f"Matematik: {x}" for x in mat_uyari]
     satirlar[3:3] = ["", "## Şablon denetimi (YPP: tekrar eden içerik)", *[f"- {d}" for d in sd["satirlar"]], "",
                      *(["## İddia tablosu (iddialar.json)", *[f"- {d}" for d in idd["satirlar"]], ""] if idd else []),
+                     "## Senaryo matematiği (36 referans videonun formülü; referans_notlari/kanal_analizi_2026-11-17/"
+                     "MATEMATIK.md)", *[f"- {d}" for d in mat], "",
                      "## Stil rehberi denetimi", *[f"- {d}" for d in denetim], "",
                      "## Plan ritmi denetimi", "Montaj dışı en kısa plan: film 1,2 sn, fotoğraf 1,5 sn (sahne sonu dahil); "
                      "2 sn'den kısa en çok 2 plan art arda; 1 sn altı yalnız `\"sayim\": true` sahnede. ⚠ satırlarını "

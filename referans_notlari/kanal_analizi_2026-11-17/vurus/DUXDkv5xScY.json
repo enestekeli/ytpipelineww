@@ -1,0 +1,307 @@
+{
+  "id": "DUXDkv5xScY",
+  "sure_sn": 1722,
+  "kanca": {
+    "bitis_sn": 75,
+    "tur": "canlandirma",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "canlandırma: açlıkla boğuşan başbakan"
+      },
+      {
+        "sn": 17,
+        "islev": "vurgu: eskiden senin olan üç liman"
+      },
+      {
+        "sn": 30,
+        "islev": "tarafsız ülkenin reddi"
+      },
+      {
+        "sn": 41,
+        "islev": "tez: Churchill öfkesini yuttu"
+      },
+      {
+        "sn": 50,
+        "islev": "üçlü fiil, tetiği çekmedi"
+      },
+      {
+        "sn": 61,
+        "islev": "açık döngü: nedenler derin"
+      },
+      {
+        "sn": 65,
+        "islev": "sahne tohumu: 1938'de inen bayrak"
+      },
+      {
+        "sn": 75,
+        "islev": "köprü: hikâye 1921'de başlar"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 30,
+    "acik_soru_sn": 782,
+    "ilk_cevap_sn": 788,
+    "tam_cevap_sn": 1662,
+    "baslik_okunus_sn": []
+  },
+  "bolumler": [
+    {
+      "bas_sn": 75,
+      "tur": "arka-plan",
+      "ozet": "1921 antlaşması ve üç liman",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 150,
+      "tur": "katman",
+      "ozet": "limanların stratejik değeri, Churchill'in deyimi",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 185,
+      "tur": "anlati",
+      "ozet": "de Valera, 1921 düzenini söküyor",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 249,
+      "tur": "anlati",
+      "ozet": "1938 devri, Chamberlain'in nedenleri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 355,
+      "tur": "anlati",
+      "ozet": "Churchill'in itirazı, devir töreni",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 415,
+      "tur": "anlati",
+      "ozet": "savaş, tarafsızlık, ısrar savaş demek",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 480,
+      "tur": "katman",
+      "ozet": "de Valera'nın hesabı: iç barış",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 530,
+      "tur": "anlati",
+      "ozet": "Fransa düşer, U-boat mutlu zamanı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 630,
+      "tur": "katman",
+      "ozet": "limanların askerî değeri",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 665,
+      "tur": "anlati",
+      "ozet": "tehditler, işgal planları, konuşmalar",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 782,
+      "tur": "katman",
+      "ozet": "neden 1: Amerika",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 870,
+      "tur": "katman",
+      "ozet": "neden 2: IRA ve Alman tepkisi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 955,
+      "tur": "katman",
+      "ozet": "neden 3: gizli İrlanda işbirliği",
+      "bitis": "ozet"
+    },
+    {
+      "bas_sn": 1130,
+      "tur": "katman",
+      "ozet": "neden 4: alternatif üsler, teknoloji",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 1220,
+      "tur": "katman",
+      "ozet": "bölünmeyi bitirme teklifi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1345,
+      "tur": "akibet",
+      "ozet": "Atlantik zaferi, radyo düellosu",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1485,
+      "tur": "hukum",
+      "ozet": "Churchill neden durdu: özet",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1545,
+      "tur": "bedel",
+      "ozet": "kim kazandı, kim ödedi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1605,
+      "tur": "bugun",
+      "ozet": "bugünkü boş kaleler",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1650,
+      "tur": "kapanis",
+      "ozet": "asıl cevap: vazgeçmek strateji",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1703,
+      "tur": "cta",
+      "ozet": "yonca emojisi ve abone",
+      "bitis": "duz"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    55,
+    782,
+    1080,
+    1500,
+    1662,
+    1695
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 65,
+      "odeme_sn": 390,
+      "ne": "inen bayrak"
+    },
+    {
+      "tohum_sn": 160,
+      "odeme_sn": 360,
+      "ne": "'sentinel towers' deyimi"
+    },
+    {
+      "tohum_sn": 55,
+      "odeme_sn": 700,
+      "ne": "işgal haritaları, Montgomery"
+    },
+    {
+      "tohum_sn": 55,
+      "odeme_sn": 1685,
+      "ne": "haritalar kapanışta"
+    },
+    {
+      "tohum_sn": 90,
+      "odeme_sn": 1220,
+      "ne": "bölünme, teklif"
+    },
+    {
+      "tohum_sn": 90,
+      "odeme_sn": 1560,
+      "ne": "bölünme bitmedi"
+    }
+  ],
+  "doruk_sn": 965,
+  "karsi_tez_sn": [
+    960,
+    1185
+  ],
+  "ahlaki_cekince_sn": [
+    1185,
+    1320
+  ],
+  "bugune_bag_sn": [
+    1605
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 450,
+      "basamak": 2
+    },
+    {
+      "sn": 570,
+      "basamak": 4
+    },
+    {
+      "sn": 1040,
+      "basamak": 3
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 40,
+      "kisi": "Winston Churchill"
+    },
+    {
+      "sn": 185,
+      "kisi": "Éamon de Valera"
+    },
+    {
+      "sn": 205,
+      "kisi": "Michael Collins"
+    },
+    {
+      "sn": 260,
+      "kisi": "Neville Chamberlain"
+    },
+    {
+      "sn": 425,
+      "kisi": "John Maffey"
+    },
+    {
+      "sn": 595,
+      "kisi": "Karl Dönitz"
+    },
+    {
+      "sn": 690,
+      "kisi": "John Dulanty"
+    },
+    {
+      "sn": 705,
+      "kisi": "Bernard Montgomery"
+    },
+    {
+      "sn": 785,
+      "kisi": "Franklin Roosevelt"
+    },
+    {
+      "sn": 830,
+      "kisi": "David Gray"
+    },
+    {
+      "sn": 1185,
+      "kisi": "Bryce Evans"
+    },
+    {
+      "sn": 1225,
+      "kisi": "Malcolm MacDonald"
+    }
+  ],
+  "canlandirma_sn": [
+    0
+  ],
+  "dogrudan_hitap_yogun_sn": [
+    0,
+    450
+  ],
+  "cta": {
+    "bas_sn": 1703,
+    "sure_sn": 16,
+    "tur": "emoji-yorum"
+  },
+  "ortada_cta_sn": [],
+  "notlar": "Açık soru tam ortada (%45), dört numaralı neden ve sona saklanan beşinci iplik. 1185'te kendi tezini zayıflatan kanıt veriliyor."
+}

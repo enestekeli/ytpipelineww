@@ -1,0 +1,302 @@
+{
+ "id": "36J1tL9ulGA",
+ "sure_sn": 1853,
+ "kanca": {
+  "bitis_sn": 104,
+  "tur": "paradoks-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "paradoks ilanı, konu adı yok"
+   },
+   {
+    "sn": 3,
+    "islev": "süpürme listesi: düşen ülkeler, ordular Paris'te"
+   },
+   {
+    "sn": 20,
+    "islev": "harita imgesi: ortada açıklanamaz delik"
+   },
+   {
+    "sn": 27,
+    "islev": "ölçek çapası: nüfus, ABD eyaletinden küçük, kuşatma"
+   },
+   {
+    "sn": 37,
+    "islev": "konu adı + düşmanlık kanıtları"
+   },
+   {
+    "sn": 57,
+    "islev": "staccato: planlar, kod adları vardı"
+   },
+   {
+    "sn": 65,
+    "islev": "kırılma: ve yine de altı yıl tek asker yok"
+   },
+   {
+    "sn": 73,
+    "islev": "üç yaygın açıklama sayılır, tek cümlede düşer"
+   },
+   {
+    "sn": 85,
+    "islev": "başlık okunuşu + üçlü 'çok daha' vaadi"
+   },
+   {
+    "sn": 96,
+    "islev": "çift vaat: kahramanlık + rahatsız edici anlaşma"
+   },
+   {
+    "sn": 100,
+    "islev": "köprü: önce neden ezmek istediğini anla"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 0,
+  "acik_soru_sn": 1410,
+  "ilk_cevap_sn": 565,
+  "tam_cevap_sn": 1188,
+  "baslik_okunus_sn": [
+   88,
+   1188,
+   1665,
+   1795
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 104,
+   "tur": "arka-plan",
+   "ozet": "Nazi ideolojisinin İsviçre nefreti, parçalama planı",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 210,
+   "tur": "arka-plan",
+   "ozet": "Guisan'ın generalliğe seçilmesi, ordudaki Nazi yanlıları",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 305,
+   "tur": "anlati",
+   "ozet": "1940 baharı: kuşatmanın tamamlanması",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 335,
+   "tur": "arka-plan",
+   "ozet": "1938'den beri planlar, istihbarat, savunma bütçesi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 430,
+   "tur": "anlati",
+   "ozet": "Tannenbaum planı, tümen sayısı tırmanır",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 540,
+   "tur": "kopru",
+   "ozet": "emir gelmedi: üç acımasız gerçeklik vaadi",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 565,
+   "tur": "katman",
+   "ozet": "Rütli toplantısı ve Alp kalesi stratejisi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 690,
+   "tur": "katman",
+   "ozet": "savaşma iradesi: hava çatışmaları, seferberlik oranı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 780,
+   "tur": "katman",
+   "ozet": "tüneller: rehine stratejisi, kalkan ve kılıç",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 935,
+   "tur": "katman",
+   "ozet": "en karanlık katman: altın, silah, rulman, kliring",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1190,
+   "tur": "katman",
+   "ozet": "Uluslararası Ödemeler Bankası",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1290,
+   "tur": "katman",
+   "ozet": "soğuk uzlaşma, ticaret baskısına boyun eğme",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1360,
+   "tur": "bedel",
+   "ozet": "mültecilerin geri çevrilmesi, J damgası",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1410,
+   "tur": "hukum",
+   "ozet": "tek soru + üçlü sayılı özet, ertelenen işgal",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1520,
+   "tur": "vaka",
+   "ozet": "epilog sahnesi: tünel imha emri ve kurtarılması",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1605,
+   "tur": "karsi-tez",
+   "ozet": "cesur küçük ülke efsanesi vs tam resim",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1680,
+   "tur": "ders",
+   "ozet": "küçük ülkeler büyüklerin yanında nasıl yaşar",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1715,
+   "tur": "bugun",
+   "ozet": "savaş dönemi bankacılık alışkanlıkları bugün",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1750,
+   "tur": "kapanis",
+   "ozet": "haritadaki deliğe dönüş, iki parçalı son vuruş",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1831,
+   "tur": "cta",
+   "ozet": "beğeni, abone, yorumda konu önerisi",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  100,
+  1188,
+  1455,
+  1652,
+  1668,
+  1798
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 20,
+   "odeme_sn": 1752,
+   "ne": "haritadaki delik"
+  },
+  {
+   "tohum_sn": 40,
+   "odeme_sn": 1490,
+   "ne": "Hitler'in aşağılayıcı benzetmesi"
+  },
+  {
+   "tohum_sn": 58,
+   "odeme_sn": 435,
+   "ne": "kod adlı işgal planları"
+  },
+  {
+   "tohum_sn": 100,
+   "odeme_sn": 1652,
+   "ne": "rahatsız edici anlaşma → soğuk pazarlık"
+  },
+  {
+   "tohum_sn": 210,
+   "odeme_sn": 565,
+   "ne": "Guisan önden tanıtılır"
+  },
+  {
+   "tohum_sn": 690,
+   "odeme_sn": 1180,
+   "ne": "son fişeğe kadar direnme emri"
+  },
+  {
+   "tohum_sn": 780,
+   "odeme_sn": 1530,
+   "ne": "tünel tehdidi → tünelin kurtarılması"
+  }
+ ],
+ "doruk_sn": 1000,
+ "karsi_tez_sn": [
+  73,
+  1605
+ ],
+ "ahlaki_cekince_sn": [],
+ "bugune_bag_sn": [
+  1265,
+  1715,
+  1805
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 415,
+   "basamak": 3
+  },
+  {
+   "sn": 470,
+   "basamak": 3
+  },
+  {
+   "sn": 985,
+   "basamak": 2
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 42,
+   "kisi": "Joseph Goebbels"
+  },
+  {
+   "sn": 212,
+   "kisi": "Henri Guisan"
+  },
+  {
+   "sn": 400,
+   "kisi": "Rudolf Minger"
+  },
+  {
+   "sn": 455,
+   "kisi": "Wilhelm Ritter von Leeb"
+  },
+  {
+   "sn": 485,
+   "kisi": "Franz Halder"
+  },
+  {
+   "sn": 725,
+   "kisi": "Hermann Göring"
+  },
+  {
+   "sn": 865,
+   "kisi": "Gottlieb Duttweiler"
+  }
+ ],
+ "canlandirma_sn": [
+  20,
+  750
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  1750
+ ],
+ "cta": {
+  "bas_sn": 1831,
+  "sure_sn": 22,
+  "tur": "uzun"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Tek açık soru hüküm açılışında; kancada merak bildirim cümleleriyle. 'Üç gerçeklik' denip dört katman anlatılıyor."
+}

@@ -1,0 +1,249 @@
+{
+ "id": "ubnWDj2dKhI",
+ "sure_sn": 1411,
+ "kanca": {
+  "bitis_sn": 115,
+  "tur": "kiyas-vinyet",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "1986 Ohio: AVM'ye gitmek isteyen genç"
+   },
+   {
+    "sn": 25,
+    "islev": "AVM kasaba meydanıydı"
+   },
+   {
+    "sn": 35,
+    "islev": "bugüne atlama: harabe imgesi"
+   },
+   {
+    "sn": 58,
+    "islev": "rakam merdiveni: 2.500'den 700'e"
+   },
+   {
+    "sn": 90,
+    "islev": "başlık sorusu"
+   },
+   {
+    "sn": 95,
+    "islev": "yaygın açıklama düzeltmesi: sadece internet değil"
+   },
+   {
+    "sn": 100,
+    "islev": "altı sebep listesi"
+   },
+   {
+    "sn": 110,
+    "islev": "doğuşa dönüş: 1956"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 35,
+  "acik_soru_sn": 90,
+  "ilk_cevap_sn": 470,
+  "tam_cevap_sn": 885,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 115,
+   "tur": "arka-plan",
+   "ozet": "Banliyö göçü ve GI Bill",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 165,
+   "tur": "anlati",
+   "ozet": "Victor Gruen ve Southdale 1956",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 270,
+   "tur": "katman",
+   "ozet": "Gruen transferi: yön kaybı psikolojisi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 325,
+   "tur": "anlati",
+   "ozet": "Çoğalma; Amerika'nın oturma odası",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 390,
+   "tur": "katman",
+   "ozet": "Aşırı inşaat ve banliyö ölüm sarmalı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 505,
+   "tur": "anlati",
+   "ozet": "Pop kültür zirvesi, Mall of America",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 545,
+   "tur": "katman",
+   "ozet": "Çapa mağazaların ölümü, eş-kiracılık",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 720,
+   "tur": "katman",
+   "ozet": "E-ticaret: Amazon",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 810,
+   "tur": "katman",
+   "ozet": "Pandemi hızlandırıcısı",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 870,
+   "tur": "hukum",
+   "ozet": "Kök neden: aşırı inşaat, vergi teşviki",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1005,
+   "tur": "akibet",
+   "ozet": "İkiye ayrılma: A sınıfı ve zombi AVM",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1110,
+   "tur": "akibet",
+   "ozet": "Ölü AVM'lerin dönüşümü, Amazon ironisi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1200,
+   "tur": "bedel",
+   "ozet": "Kültürel kayıp: yalnızlık",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1245,
+   "tur": "akibet",
+   "ozet": "Gruen'ün eserini reddetmesi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1290,
+   "tur": "kapanis",
+   "ozet": "Yanlış varsayımlar, ayna, Gruen ironisi",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1398,
+   "tur": "cta",
+   "ozet": "Emoji yorumu ve abone",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  95,
+  480,
+  990,
+  1295,
+  1320
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1210,
+   "ne": "gençlerin AVM'deki ilk sosyal hayatı"
+  },
+  {
+   "tohum_sn": 95,
+   "odeme_sn": 990,
+   "ne": "internet değil hükmü"
+  },
+  {
+   "tohum_sn": 200,
+   "odeme_sn": 1350,
+   "ne": "Gruen'ün ilk vizyonu geri döner"
+  },
+  {
+   "tohum_sn": 420,
+   "odeme_sn": 900,
+   "ne": "kişi başı 24 ft² yeniden"
+  },
+  {
+   "tohum_sn": 60,
+   "odeme_sn": 1160,
+   "ne": "Amazon katil binaya taşınır"
+  }
+ ],
+ "doruk_sn": 990,
+ "karsi_tez_sn": [
+  95,
+  990
+ ],
+ "ahlaki_cekince_sn": [
+  1230,
+  1330
+ ],
+ "bugune_bag_sn": [
+  35,
+  60,
+  1005,
+  1110,
+  1380
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 60,
+   "basamak": 5
+  },
+  {
+   "sn": 420,
+   "basamak": 4
+  },
+  {
+   "sn": 900,
+   "basamak": 6
+  },
+  {
+   "sn": 1030,
+   "basamak": 4
+  },
+  {
+   "sn": 1150,
+   "basamak": 5
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 170,
+   "kisi": "Victor Gruen"
+  },
+  {
+   "sn": 235,
+   "kisi": "Dayton ailesi"
+  },
+  {
+   "sn": 725,
+   "kisi": "Jeff Bezos"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  35
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  365,
+  1385
+ ],
+ "cta": {
+  "bas_sn": 1398,
+  "sure_sn": 13,
+  "tur": "emoji-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Yükseliş-düşüş + gerçek sebep hükmü: hızlandırıcılar ile kök neden ayrılıyor. Kurucu karakter (Gruen) başta tanıtılıp sonda iki kez geri dönüyor."
+}

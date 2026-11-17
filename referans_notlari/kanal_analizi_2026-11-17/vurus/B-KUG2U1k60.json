@@ -1,0 +1,288 @@
+{
+ "id": "B-KUG2U1k60",
+ "sure_sn": 1916,
+ "kanca": {
+  "bitis_sn": 55,
+  "tur": "mit-once",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "herkes nedenini bildiğini sanır"
+   },
+   {
+    "sn": 3,
+    "islev": "yaygın cevap izleyicinin ağzından"
+   },
+   {
+    "sn": 8,
+    "islev": "kısmen doğru ama resmin tamamı değil"
+   },
+   {
+    "sn": 14,
+    "islev": "zamanı genişletme: on yıllara yayılan hikâye"
+   },
+   {
+    "sn": 20,
+    "islev": "gerçek nedenler listesi: petrol, aşağılanma, ırk"
+   },
+   {
+    "sn": 33,
+    "islev": "yeniden çerçeve: delilik değil umutsuzluk"
+   },
+   {
+    "sn": 42,
+    "islev": "ön-gösterim: planlayan bile başarısızlığa inanıyordu"
+   },
+   {
+    "sn": 47,
+    "islev": "vaat: zinciri görünce bakış değişecek"
+   },
+   {
+    "sn": 53,
+    "islev": "köprü: önce eski Japonya'yı anla"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 0,
+  "acik_soru_sn": 1507,
+  "ilk_cevap_sn": 300,
+  "tam_cevap_sn": 1525,
+  "baslik_okunus_sn": [
+   1872
+  ]
+ },
+ "bolumler": [
+  {
+   "bas_sn": 55,
+   "tur": "arka-plan",
+   "ozet": "kapalı Japonya ve zorla açılmanın aşağılaması",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 147,
+   "tur": "arka-plan",
+   "ozet": "Meiji dönüşümü: sömürge olmak ya da sömürgeci",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 203,
+   "tur": "anlati",
+   "ozet": "Çin ve Rusya'ya karşı zaferler, baskın provası",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 270,
+   "tur": "katman",
+   "ozet": "ırk eşitliği maddesinin reddi, kızgınlık",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 365,
+   "tur": "arka-plan",
+   "ozet": "Buhran, ordunun siyasi gücü, Mançurya",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 480,
+   "tur": "anlati",
+   "ozet": "Çin savaşı ve Nanking",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 545,
+   "tur": "katman",
+   "ozet": "ABD'nin kademeli ekonomik sıkıştırması",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 690,
+   "tur": "katman",
+   "ozet": "varlık dondurma ve petrolün kesilmesi",
+   "bitis": "ucurum"
+  },
+  {
+   "bas_sn": 800,
+   "tur": "anlati",
+   "ozet": "iç hizipler ve Yamamoto'nun kaygısı",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 900,
+   "tur": "anlati",
+   "ozet": "saldırı planının doğuşu ve iç muhalefet",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1012,
+   "tur": "anlati",
+   "ozet": "son diplomasi, iki gözden ültimatom notası",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1170,
+   "tur": "anlati",
+   "ozet": "son konferans; filo zaten yolda",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1205,
+   "tur": "anlati",
+   "ozet": "saldırı saat saat",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1355,
+   "tur": "anlati",
+   "ozet": "kaçırılan hedefler, stratejik hata, ABD uyanır",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1507,
+   "tur": "hukum",
+   "ozet": "soru çifti + dört numaralı neden",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1680,
+   "tur": "ders",
+   "ozet": "ekonomik savaşın istenmeyen sonucu + denge notu",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1782,
+   "tur": "akibet",
+   "ozet": "Midway'den teslime, plancının ölümü",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1838,
+   "tur": "kapanis",
+   "ozet": "üçlü olumsuzlama, başlık mührü, açık ahlaki soru",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1902,
+   "tur": "cta",
+   "ozet": "videodan bir kelimeyi yoruma yaz, abone",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  35,
+  1690,
+  1862,
+  1874
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 42,
+   "odeme_sn": 865,
+   "ne": "plancının başarısızlık inancı → altı ay sözü"
+  },
+  {
+   "tohum_sn": 105,
+   "odeme_sn": 1160,
+   "ne": "zorla açılma aşağılaması → notada daha büyük aşağılama"
+  },
+  {
+   "tohum_sn": 220,
+   "odeme_sn": 1250,
+   "ne": "1904 baskını provası → saldırı"
+  },
+  {
+   "tohum_sn": 660,
+   "odeme_sn": 722,
+   "ne": "ambargo henüz petrolü kapsamıyor → kesilir"
+  },
+  {
+   "tohum_sn": 35,
+   "odeme_sn": 1862,
+   "ne": "delilik değil umutsuzluk"
+  },
+  {
+   "tohum_sn": 1450,
+   "odeme_sn": 1902,
+   "ne": "tarihî söz → CTA kelimesi"
+  }
+ ],
+ "doruk_sn": 775,
+ "karsi_tez_sn": [
+  8,
+  755,
+  1722
+ ],
+ "ahlaki_cekince_sn": [
+  1722
+ ],
+ "bugune_bag_sn": [
+  1890
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 520,
+   "basamak": 2
+  },
+  {
+   "sn": 760,
+   "basamak": 3
+  },
+  {
+   "sn": 1325,
+   "basamak": 4
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 95,
+   "kisi": "Matthew Perry"
+  },
+  {
+   "sn": 310,
+   "kisi": "Woodrow Wilson"
+  },
+  {
+   "sn": 570,
+   "kisi": "Franklin Roosevelt"
+  },
+  {
+   "sn": 680,
+   "kisi": "Joseph Grew"
+  },
+  {
+   "sn": 820,
+   "kisi": "Isoroku Yamamoto"
+  },
+  {
+   "sn": 865,
+   "kisi": "Fumimaro Konoe"
+  },
+  {
+   "sn": 1028,
+   "kisi": "Cordell Hull"
+  },
+  {
+   "sn": 1172,
+   "kisi": "Hideki Tojo"
+  },
+  {
+   "sn": 1240,
+   "kisi": "Mitsuo Fuchida"
+  },
+  {
+   "sn": 1415,
+   "kisi": "Chester Nimitz"
+  }
+ ],
+ "canlandirma_sn": [],
+ "dogrudan_hitap_yogun_sn": [
+  1890
+ ],
+ "cta": {
+  "bas_sn": 1902,
+  "sure_sn": 14,
+  "tur": "emoji-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Mit çürütmeden çok kronolojik zincir; katmanlar sonda numaralı dört nedenle etiketleniyor. CTA yorumu emoji değil videodan bir anahtar kelime."
+}

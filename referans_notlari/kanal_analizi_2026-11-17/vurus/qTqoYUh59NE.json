@@ -1,0 +1,266 @@
+{
+ "id": "qTqoYUh59NE",
+ "sure_sn": 1753,
+ "kanca": {
+  "bitis_sn": 75,
+  "tur": "canlandirma",
+  "adimlar": [
+   {
+    "sn": 0,
+    "islev": "izleyici 1898 eczanesinde tentür alıyor"
+   },
+   {
+    "sn": 30,
+    "islev": "normalleştirme: sıradan ilaç"
+   },
+   {
+    "sn": 45,
+    "islev": "başlık sorusu: ne oldu"
+   },
+   {
+    "sn": 58,
+    "islev": "vaat: karanlık ve karışık"
+   },
+   {
+    "sn": 62,
+    "islev": "beş öğeli adsız oyuncu listesi"
+   },
+   {
+    "sn": 70,
+    "islev": "tez ipucu: halk sağlığı değil"
+   },
+   {
+    "sn": 75,
+    "islev": "1839 Kalküta'ya dönüş"
+   }
+  ]
+ },
+ "vaat": {
+  "ilk_ima_sn": 30,
+  "acik_soru_sn": 45,
+  "ilk_cevap_sn": 400,
+  "tam_cevap_sn": 1200,
+  "baslik_okunus_sn": []
+ },
+ "bolumler": [
+  {
+   "bas_sn": 75,
+   "tur": "arka-plan",
+   "ozet": "O'Shaughnessy ve Farmakope girişi",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 220,
+   "tur": "anlati",
+   "ozet": "İlaç sanayii dönemi: Lilly, Parke-Davis",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 400,
+   "tur": "katman",
+   "ozet": "1. dalga: kimya ve rakip ilaçlar",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 490,
+   "tur": "katman",
+   "ozet": "2. dalga: düzenleme ve eyalet yasakları",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 615,
+   "tur": "katman",
+   "ozet": "Meksika göçü ve ırkçı basın",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 730,
+   "tur": "katman",
+   "ozet": "Anslinger ve Reefer Madness",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 870,
+   "tur": "karsi-tez",
+   "ozet": "Hearst komplo teorisinin sınanması",
+   "bitis": "ozet"
+  },
+  {
+   "bas_sn": 1045,
+   "tur": "anlati",
+   "ozet": "1937 oturumları ve Dr. Woodward",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1170,
+   "tur": "hukum",
+   "ozet": "Vergi hilesi: fiilen yasak",
+   "bitis": "pivot"
+  },
+  {
+   "bas_sn": 1250,
+   "tur": "akibet",
+   "ozet": "Farmakope'den çıkış, FDA tuzağı",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1320,
+   "tur": "bedel",
+   "ozet": "Kazananlar ve kaybedenler",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1430,
+   "tur": "akibet",
+   "ozet": "Miras: Boggs, Nixon, CSA",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1505,
+   "tur": "katman",
+   "ozet": "Görmezden gelinen bilim: LaGuardia, Shafer",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1570,
+   "tur": "bugun",
+   "ozet": "Bugün geri dönüş: 41 eyalet",
+   "bitis": "duz"
+  },
+  {
+   "bas_sn": 1620,
+   "tur": "kapanis",
+   "ozet": "Kayıp yüzyıl, dispanser çemberi",
+   "bitis": "soru"
+  },
+  {
+   "bas_sn": 1735,
+   "tur": "cta",
+   "ozet": "Emoji yorumu ve abone",
+   "bitis": "duz"
+  }
+ ],
+ "tez_tekrarlari_sn": [
+  70,
+  1040,
+  1225,
+  1650,
+  1725
+ ],
+ "tohum_odeme": [
+  {
+   "tohum_sn": 0,
+   "odeme_sn": 1695,
+   "ne": "kahverengi cam şişe çemberi"
+  },
+  {
+   "tohum_sn": 62,
+   "odeme_sn": 730,
+   "ne": "düşman arayan bürokrat"
+  },
+  {
+   "tohum_sn": 62,
+   "odeme_sn": 870,
+   "ne": "korkudan kâr eden gazete"
+  },
+  {
+   "tohum_sn": 62,
+   "odeme_sn": 1170,
+   "ne": "ilacı bitiren vergi"
+  },
+  {
+   "tohum_sn": 15,
+   "odeme_sn": 1270,
+   "ne": "Parke-Davis'in çekilişi"
+  }
+ ],
+ "doruk_sn": 1195,
+ "karsi_tez_sn": [
+  930
+ ],
+ "ahlaki_cekince_sn": [
+  935,
+  1565
+ ],
+ "bugune_bag_sn": [
+  1440,
+  1500,
+  1570,
+  1680
+ ],
+ "rakam_merdivenleri": [
+  {
+   "sn": 325,
+   "basamak": 2
+  },
+  {
+   "sn": 550,
+   "basamak": 6
+  },
+  {
+   "sn": 1170,
+   "basamak": 3
+  }
+ ],
+ "kisi_tanitimlari": [
+  {
+   "sn": 80,
+   "kisi": "William Brooke O'Shaughnessy"
+  },
+  {
+   "sn": 185,
+   "kisi": "John Russell Reynolds"
+  },
+  {
+   "sn": 340,
+   "kisi": "Eli Lilly (torun)"
+  },
+  {
+   "sn": 745,
+   "kisi": "Harry Anslinger"
+  },
+  {
+   "sn": 875,
+   "kisi": "William Randolph Hearst"
+  },
+  {
+   "sn": 935,
+   "kisi": "Jack Herer"
+  },
+  {
+   "sn": 990,
+   "kisi": "Dale Gieringer"
+  },
+  {
+   "sn": 1100,
+   "kisi": "William C. Woodward"
+  },
+  {
+   "sn": 1140,
+   "kisi": "Fred Vinson"
+  },
+  {
+   "sn": 1515,
+   "kisi": "Fiorello LaGuardia"
+  },
+  {
+   "sn": 1560,
+   "kisi": "John Ehrlichman"
+  }
+ ],
+ "canlandirma_sn": [
+  0,
+  1680
+ ],
+ "dogrudan_hitap_yogun_sn": [
+  0,
+  1680
+ ],
+ "cta": {
+  "bas_sn": 1735,
+  "sure_sn": 18,
+  "tur": "emoji-yorum"
+ },
+ "ortada_cta_sn": [],
+ "notlar": "Yükseliş-düşüş; düşüş sayılı dalgalarla. Kancadaki beş adsız öğe sırayla ödeniyor; komplo teorisi adil sunulup çürütülüyor."
+}

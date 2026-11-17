@@ -1,0 +1,279 @@
+{
+  "id": "tCJvylJeDAc",
+  "sure_sn": 1686,
+  "kanca": {
+    "bitis_sn": 95,
+    "tur": "belge",
+    "adimlar": [
+      {
+        "sn": 0,
+        "islev": "kesin sahne: tarih, yer, ajan, tek bavul"
+      },
+      {
+        "sn": 25,
+        "islev": "sorgu raporundan inkâr"
+      },
+      {
+        "sn": 35,
+        "islev": "gecikmeli isim"
+      },
+      {
+        "sn": 40,
+        "islev": "gizli sır: ötanazi doktoruyla nişan"
+      },
+      {
+        "sn": 50,
+        "islev": "tohum: kurbanlar arasında akraba"
+      },
+      {
+        "sn": 60,
+        "islev": "iki seçenekli açık soru"
+      },
+      {
+        "sn": 70,
+        "islev": "kısmi cevap: muhtemelen ikisi de"
+      },
+      {
+        "sn": 75,
+        "islev": "ileri sarma: miras, röportaj, ölüm"
+      },
+      {
+        "sn": 85,
+        "islev": "kaynak listesi"
+      },
+      {
+        "sn": 88,
+        "islev": "başlığın aynen okunuşu"
+      },
+      {
+        "sn": 92,
+        "islev": "köprü: doğduğu köye dönüş"
+      }
+    ]
+  },
+  "vaat": {
+    "ilk_ima_sn": 35,
+    "acik_soru_sn": 60,
+    "ilk_cevap_sn": 70,
+    "tam_cevap_sn": 1615,
+    "baslik_okunus_sn": [
+      88
+    ]
+  },
+  "bolumler": [
+    {
+      "bas_sn": 95,
+      "tur": "arka-plan",
+      "ozet": "doğum, yetimlik, yetim maaşı, tokat günlüğü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 195,
+      "tur": "anlati",
+      "ozet": "işten atılma, harçlık, takma ad, teyze olayı",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 360,
+      "tur": "cta",
+      "ozet": "ortada abone ve düzeltme çağrısı",
+      "bitis": "pivot"
+    },
+    {
+      "bas_sn": 380,
+      "tur": "arka-plan",
+      "ozet": "psikiyatri hastanesi, T4, çocuk kliniği, doktor",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 512,
+      "tur": "vaka",
+      "ozet": "akraba kuzenin gaz odasında ölümü",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 600,
+      "tur": "anlati",
+      "ozet": "nişan, Hitler'in yasağı, yorum-kanıt ayrımı",
+      "bitis": "ucurum"
+    },
+    {
+      "bas_sn": 690,
+      "tur": "anlati",
+      "ozet": "SS'in onu götürmesi, vasiyet ironisi",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 810,
+      "tur": "akibet",
+      "ozet": "gözaltı, sorgular, ajanın inanmaması",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 965,
+      "tur": "akibet",
+      "ozet": "Viyana dükkânı; üvey abla ve yeğenin akıbeti",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1050,
+      "tur": "akibet",
+      "ozet": "miras davası, 16 m² oda, ölüm tarihi davaları",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1220,
+      "tur": "akibet",
+      "ozet": "1959 tek filmli röportaj",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1325,
+      "tur": "akibet",
+      "ozet": "ölüm, mirasın aylar önce gelmesi, mezar",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1405,
+      "tur": "akibet",
+      "ozet": "nişanlı doktorun akıbeti, eşitsiz adalet",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1460,
+      "tur": "hukum",
+      "ozet": "iki kefe: savunma ve iddia",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1560,
+      "tur": "hukum",
+      "ozet": "kanıtın sınırları",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1590,
+      "tur": "bedel",
+      "ozet": "son söz kurban kuzene",
+      "bitis": "duz"
+    },
+    {
+      "bas_sn": 1615,
+      "tur": "hukum",
+      "ozet": "anlatıcının kendi hükmü, üç seçenek",
+      "bitis": "soru"
+    },
+    {
+      "bas_sn": 1633,
+      "tur": "cta",
+      "ozet": "ahlaki soru, abone, içerik köprüsü",
+      "bitis": "soru"
+    }
+  ],
+  "tez_tekrarlari_sn": [
+    70,
+    1560,
+    1615
+  ],
+  "tohum_odeme": [
+    {
+      "tohum_sn": 0,
+      "odeme_sn": 870,
+      "ne": "1946 sorgu sahnesi"
+    },
+    {
+      "tohum_sn": 40,
+      "odeme_sn": 495,
+      "ne": "ötanazi doktoruyla nişan"
+    },
+    {
+      "tohum_sn": 50,
+      "odeme_sn": 520,
+      "ne": "kurban kuzen"
+    },
+    {
+      "tohum_sn": 50,
+      "odeme_sn": 1595,
+      "ne": "kurban kuzen (kapanış)"
+    },
+    {
+      "tohum_sn": 660,
+      "odeme_sn": 1550,
+      "ne": "tarihçinin hükmü"
+    },
+    {
+      "tohum_sn": 290,
+      "odeme_sn": 840,
+      "ne": "evli kadın kamuflajı"
+    },
+    {
+      "tohum_sn": 770,
+      "odeme_sn": 1060,
+      "ne": "vasiyetteki mütevazı hayat"
+    },
+    {
+      "tohum_sn": 75,
+      "odeme_sn": 1345,
+      "ne": "mirasın aylar önce gelmesi"
+    }
+  ],
+  "doruk_sn": 505,
+  "karsi_tez_sn": [
+    1470
+  ],
+  "ahlaki_cekince_sn": [
+    660,
+    1040,
+    1565
+  ],
+  "bugune_bag_sn": [
+    1040
+  ],
+  "rakam_merdivenleri": [
+    {
+      "sn": 395,
+      "basamak": 5
+    }
+  ],
+  "kisi_tanitimlari": [
+    {
+      "sn": 35,
+      "kisi": "Paula Hitler"
+    },
+    {
+      "sn": 165,
+      "kisi": "Timothy Ryback"
+    },
+    {
+      "sn": 470,
+      "kisi": "Erwin Jekelius"
+    },
+    {
+      "sn": 515,
+      "kisi": "Aloisia Veit"
+    },
+    {
+      "sn": 970,
+      "kisi": "Angela Hitler"
+    },
+    {
+      "sn": 1010,
+      "kisi": "Geli Raubal"
+    },
+    {
+      "sn": 1230,
+      "kisi": "Peter Morley"
+    }
+  ],
+  "canlandirma_sn": [],
+  "dogrudan_hitap_yogun_sn": [],
+  "cta": {
+    "bas_sn": 1633,
+    "sure_sn": 53,
+    "tur": "soru-yorum"
+  },
+  "ortada_cta_sn": [
+    360
+  ],
+  "notlar": "'After the war' %41'de başlıyor; kanca sahnesi %51'de ödeniyor. Hüküm iki kefe + kurbana dönüş."
+}

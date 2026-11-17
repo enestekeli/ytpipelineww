@@ -24,3 +24,6 @@ projeler/*/*
 !projeler/*/proje.json
 !projeler/*/iddialar.json
 !projeler/*/kaynaklar.md
+
+# Referans: ikinci altyazı kopyası (en-orig yeterli; kelimeler.json ondan üretilir)
+referans_metinler/*/*.en.json3

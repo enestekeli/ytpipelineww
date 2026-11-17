@@ -123,7 +123,8 @@ Seslendirme (kullanıcı kararı 2026-11-16): `SES_SAGLAYICI = "chatterbox"` —
 Chatterbox (kendi `.venv`'i; EN Turbo `erkek_tok`, ES `erkek_es`). `hat/seslendirme.py` → `chatterbox_ses_uret`: tam metin
 yolu, 20.000 karakterlik gruplar, her grup bir `speak.py` çağrısı (model yükleme ~30 sn), sonra hattın Whisper
 hizalaması. Kredi yok. GPU tek: diğer YouTube Pipeline'la ortak kilit `tts\.ytp-kilit` (meşgulse bekler). Ayarlar
-`ayarlar.CHATTERBOX_*`. Deneme: 144 karakter → 8 sn ses, Whisper eşleşme %96.
+`ayarlar.CHATTERBOX_*`. Deneme: 144 karakter → 8 sn ses, Whisper eşleşme %96. **Kullanıcı ses kalitesini dinleyip
+onayladı (2026-11-17).**
 İnternet (2026-11-16): Claude'un Bash aracı korumalı alanda çalışıyor ve çoğu siteye çıkamıyor (google, NASA "bağlantı"
 hatası verdi). İndirme yapan `vid.py` komutlarını (haritalar, devam, görsel aşaması) PowerShell aracıyla çalıştır.
 Konum: önerilen `C:\dev\video-hatti` (Türkçe karakter ve OneDrive dışı; OpenCV ve ffmpeg için). Kod yolları göreli; projeyi
@@ -178,9 +179,13 @@ başlat ya da kullanıcıdan "Video Hattı" kısayolunu açmasını iste.
    etiketi zemine göre renk alır (koyu zeminde krem, bej karada mürekkep).
 7. **Yapı çeşidi ve şablon denetimi (KURAL, 2026-11-17; diğer kanalın YPP "tekrar eden içerik" reddi dersi):**
    yazmaya başlamadan önceki videoların `senaryo.json → yapi` alanlarına bak ve bu video için farklı bir
-   `{"kanca", "iskelet", "kapanis"}` seç (stil_rehberi.md §4b); senaryoya `"yapi"` olarak yaz. Yazınca
-   `python hat/vid.py sablon <slug>` çalıştır (seslendirmeden önce, saniyeler sürer): ⛔ satırları (yasak kalıp, eksik
-   `yapi`) senaryo aşamasını durdurur; ⚠ satırlarındaki ortak parçaları ve kanal kalıplarını yeniden kur, sınırlı
+   `{"kanca", "iskelet", "kapanis"}` seç (stil_rehberi.md §4b); senaryoya `"yapi"` olarak yaz. **Vuruş planı (KURAL,
+   2026-11-17):** yazmadan önce §4c'deki zaman çizelgesine göre planla (niş medyanı hedeftir: kanca ~95 sn, ilk kısmi cevap %18, doruk %57,
+   asıl cevap %79, ~90 sn'lik bölümler, 5 tez tekrarı, ≥4 tohum–ödeme, açılış imgesi kapanışta, gövdede dakikada ~6 yeni
+   özel ad ve ~4,7 rakam; denetimin sınırları daha geniştir, bkz. §4c) ve senaryoya `"vurus"` alanı olarak yaz (hangi sahne ne). Yazınca
+   `python hat/vid.py sablon <slug>` çalıştır (seslendirmeden önce, saniyeler sürer; şablon denetimi + tahmini zamanla
+   senaryo matematiği): ⛔ satırları (yasak kalıp, eksik `yapi`, eksik/bozuk `vurus`) senaryo aşamasını durdurur;
+   matematik ⚠ satırlarını vuruşları kaydırarak ya da bilgi yoğunluğunu artırarak düzelt; ⚠ satırlarındaki ortak parçaları ve kanal kalıplarını yeniden kur, sınırlı
    kalıpları azalt. Denetimi geçmek için cümleyi bir kelime değiştirmek yetmez: yapıyı değiştir. `HAT_SABLON_GEC=1`
    yalnız kullanıcı açıkça isterse. Metin ver projesinde denetim yalnız uyarır (kullanıcının kelimeleri); deneme
    projesi (`proje.json → "deneme": true`) karşılaştırmaya girmez.
@@ -753,7 +758,9 @@ saklanır. Görsel aşaması önce kütüphanede arar; kullanılan öğeler `pro
 (+ panelin yazdığı `ayarlar_kullanici.json`) · `hat/panel/` (sunucu + statik arayüz) · `hat/sablon.py` (şablon
 içerik denetimi, stil_rehberi §4b; eşikler 12 referans transkriptiyle ayarlandı, dosyanın başında) · `hat/iddia.py`
 (Konu ver iddia tablosu: eşitleme + seslendirme öncesi kapı) · kökte `telaffuz.json` (kanal geneli okunuş sözlüğü,
-`seslendirme.telaffuz_uygula`).
+`seslendirme.telaffuz_uygula`) · `hat/matematik.py` (senaryo matematiği: referans ölçümü `ref`/`ozet`/`vurus`, bizim
+senaryonun vuruş planı ve dil denetimi `senaryo_denetimi`; hedefler `HEDEF` / `DIL_HEDEF`, kaynak
+`referans_notlari/kanal_analizi_2026-11-17/MATEMATIK.md`; yeni referans kanal eklenince yeniden ölç, hedefleri güncelle).
 **Git ve testler (2026-11-17):** klasör git deposudur (`.gitignore`: `.venv`, büyük kütüphane dosyaları, `araclar/`,
 projelerin ses/kare/render dosyaları ve e-posta içeren `ayarlar_kullanici.json` dışarıda). Testler `tests/`
 (unittest, ek paket gerekmez): `.venv\Scripts\python.exe -m unittest discover -s tests` — kod değişikliğinden sonra

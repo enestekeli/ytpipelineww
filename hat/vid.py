@@ -138,9 +138,16 @@ def main():
     elif g.komut == "sablon":
         import json, sablon
         p = Proje(g.proje)
-        sd = sablon.denetle(json.loads(p.yol("senaryo.json").read_text("utf-8")), PROJELER, slug=p.slug)
-        print("\n".join(sd["satirlar"]))
-        if sd["hatalar"]:
+        s = json.loads(p.yol("senaryo.json").read_text("utf-8"))
+        sd = sablon.denetle(s, PROJELER, slug=p.slug)
+        print("## Şablon denetimi\n" + "\n".join(sd["satirlar"]))
+        # vuruş planı + dil matematiği, seslendirme olmadan tahmini zamanlarla (hedef hızın ortası)
+        import matematik
+        from asamalar.hazirlik import tahmini_ogeler
+        ogeler, toplam = tahmini_ogeler(s, p.dil)
+        mat, _ = matematik.senaryo_denetimi(s, ogeler, toplam, p.dil)
+        print(f"\n## Senaryo matematiği (tahmini zaman: {int(toplam // 60)}:{int(toplam % 60):02d})\n" + "\n".join(mat))
+        if sd["hatalar"] or matematik.vurus_alan_hatalari(s):
             sys.exit(1)
     elif g.komut == "iddialar":
         import json, iddia
