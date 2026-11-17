@@ -574,9 +574,11 @@ def ornek_kareler(a):
     from motor import sahneler as SS
     p = _proje(a.slug); S = _yukle(p, "senaryo.json")
     og, top = zaman.zaman_cizelgesi(p, S)
-    tipler = set(a.tip.split(",")) if a.tip else {"harita", "grafik", "cizelge", "belge", "alinti", "rakam", "tez", "son"}
+    tipler = set(a.tip.split(",")) if a.tip else {"harita", "grafik", "cizelge", "belge", "alinti", "rakam", "tez", "son",
+                                                  "dosya", "baslik"}
     sec = [o for o in og if o["sahne"]["tip"] in tipler and (not o["sahne"].get("medya") or o["sahne"]["tip"] == "alinti")]
-    har, uy = render.hazirla(p, [o for o in sec if o["sahne"]["tip"] == "harita"], {})
+    # bütün sahneler verilir: haritasız sahnelerin "zemin: harita" eşleşmesi de kurulsun (fotoğraf yuvası yok: cozum boş)
+    har, uy = render.hazirla(p, [o for o in og if o["sahne"]["tip"] == "harita" or not o["sahne"].get("medya")], {})
     SS.CTX.update(dict(cozum={}, harita=har, dil=p.dil, kunye=kaynakca.kunye({}, p.dil)))
     d = _klasor(p, "ornek")
     for f in d.glob("*.jpg"):

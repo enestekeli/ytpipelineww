@@ -16,6 +16,7 @@ TIPLER = {
     "baslik":  dict(medya=(0, 1), alan=["satir1"]),
     "tez":     dict(medya=(0, 1), alan=["satir1"]),
     "cizelge": dict(medya=(0, 0), alan=["notlar"]),
+    "dosya":   dict(medya=(0, 0), alan=["dosya", "tarih", "yer"]),   # açılış dosya etiketi (2026-11-17)
 }
 
 SABLON = {
@@ -484,6 +485,12 @@ def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
         (not uzun_video or cta_sonda, "CTA son sahnede" if cta_sonda else "Son sahnede CTA yok (yorum + abone çağrısı son 20–35 sn'de olmalı)"),
         (not cta_ortada, "Ortada CTA yok" if not cta_ortada else f"Ortada CTA var: {', '.join(cta_ortada)} (rehber: yalnızca sonda)"),
     ]
+    acilis = A.KIMLIKLER.get(A.KIMLIK, {}).get("acilis")
+    if acilis:
+        ilk = next((sh for sh in s["sahneler"]), {})
+        kontroller.append((ilk.get("tip") == acilis,
+                           f"Açılış: ilk sahne `{acilis}`" if ilk.get("tip") == acilis else
+                           f"Açılış ritüeli yok: ilk sahne `{acilis}` olmalı (kanal_kimligi/KIMLIK.md; dosya no, tarih, yer)"))
     if dil == "en":
         co = cift_okunus(s)
         kontroller.append((not co, "Çift okunuşlu kelime yok" if not co else

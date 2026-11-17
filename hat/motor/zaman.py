@@ -90,7 +90,10 @@ def zaman_cizelgesi(p, s):
             o = dict(sahne=sh, bas=t, sure=sure, ses_bas=t + once, ses_sure=m["sure"], kelimeler=m["kelimeler"],
                      pad=once)
         else:
-            o = dict(sahne=sh, bas=t, sure=float(sh.get("sure", A.BASLIK_SURE)), ses_bas=None, ses_sure=0, kelimeler=[])
+            o = dict(sahne=sh, bas=t, sure=float(sh.get("sure", A.DOSYA_SURE if sh["tip"] == "dosya" else A.BASLIK_SURE)),
+                     ses_bas=None, ses_sure=0, kelimeler=[])
+        if sh["tip"] == "baslik":                     # bölüm numarası (ızgara düzenli bölüm kartı, 2026-11-17)
+            o["baslik_no"] = 1 + sum(1 for x in ogeler if x["sahne"]["tip"] == "baslik")
         if sh["tip"] == "arsiv":
             sayim = sh.get("sayim")
             o["planlar"] = planlar(o, 0 if sayim else kisa)

@@ -253,6 +253,8 @@ def _zemin_dizi(tur):
     karartılmış). Koyu ahşap ve yeşil çuha denendi, reddedildi."""
     if tur.startswith("harita:"):
         return _harita_zemini(tur[7:])
+    if tur == "koyu" and KIMLIK.get("koyu_zemin"):
+        return _radyal_zemin(**KIMLIK["koyu_zemin"])
     ox, oy = ui(80), ui(45)
     a = np.ascontiguousarray(doku(tur)[oy:oy + H, ox:ox + W])
     if tur != "koyu":
@@ -266,12 +268,28 @@ def _zemin_vinyet():
     return np.clip(1 - np.hypot((xx - W / 2) / (W * 0.75), (yy - H / 2) / (H * 0.75)) ** 2.2 * 0.55, 0, 1)[..., None]
 
 
+def _radyal_zemin(ic, dis, gren=3.5, odak=(0.42, 0.45), yay=0.85):
+    """Kimliğin koyu zemini (2026-11-17, C: "derin petrol"): merkezden kenara renk geçişi + ince sabit gren."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.clip(np.hypot((xx / W - odak[0]) / yay, (yy / H - odak[1]) / (yay * 0.75)), 0, 1)[..., None]
+    a = np.array(ic, np.float32) * (1 - d) + np.array(dis, np.float32) * d
+    a += np.random.default_rng(1).normal(0, gren, (H, W))[..., None]
+    return np.clip(a, 0, 255).astype(np.uint8)
+
+
 def _harita_zemini(yol):
     im = Image.open(yol).convert("RGB")
     w, h = im.size
     cw = min(w, h * W / H) * 0.45; ch = cw * H / W        # kırpımın ortası (rotanın çevresi)
     im = im.crop((int(w / 2 - cw / 2), int(h / 2 - ch / 2), int(w / 2 + cw / 2), int(h / 2 + ch / 2))).resize((W, H), Image.LANCZOS)
     a = cv2.GaussianBlur(np.asarray(im), (0, 0), u(5)).astype(np.float32)
+    ton = KIMLIK.get("harita_zemin_ton")
+    if ton:                                                # kimliğin iki tonu (C: petrol "soluk harita", 2026-11-17)
+        g = a.mean(-1, keepdims=True) / 255
+        a = np.array(ton[0], np.float32) + g * (np.array(ton[1], np.float32) - np.array(ton[0], np.float32))
+        a *= 0.40 + 0.60 * _zemin_vinyet()
+        a += np.random.default_rng(2).normal(0, 2.5, (H, W))[..., None]
+        return np.clip(a, 0, 255).astype(np.uint8)
     a = a.mean(-1, keepdims=True) * 0.55 + a * 0.45       # soluk
     return np.clip(a * 0.42 * (0.55 + 0.45 * _zemin_vinyet()), 0, 255).astype(np.uint8)
 
@@ -281,7 +299,8 @@ def zemin_turu(oge, krem_olur=False):
     koyu. Açık renk yazı taşıyan sahnelerde (arşiv kart planı, kişi) krem kullanılmaz. "harita" yalnız videoda harita
     sahnesi varsa (en son haritanın altlığı; render.hazirla → CTX["harita"]["_zemin"]), yoksa koyu."""
     sh = oge["sahne"]
-    z = sh.get("zemin") or ("krem" if sh["tip"] == "rakam" and krem_olur else "koyu")
+    # kimlik varsayılanı (C, 2026-11-17: "harita" — videoda harita varsa koyu kartların arkası soluk petrol harita)
+    z = sh.get("zemin") or ("krem" if sh["tip"] == "rakam" and krem_olur else KIMLIK.get("varsayilan_zemin", "koyu"))
     if z == "harita":
         yol = (CTX.get("harita") or {}).get("_zemin", {}).get(sh["id"])
         return "harita:" + yol if yol else "koyu"
@@ -1443,6 +1462,11 @@ def harita(oge, t):
     # çizilen etiket kutuları (çakışma önleme); rota işaretçileri de engeldir (HENDAYE işaretçisi SAN SEBASTIÁN
     # etiketinin üstüne geliyordu, 2026-10-31)
     kutular = [(x - u(8), y - u(8), x + u(8), y + u(8)) for x, y in pts]
+    if parsomen and KIMLIK.get("harita_topo"):           # kutusuz italik ad rota çizgisine binmesin: çizgi de engel
+        for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+            n_ = max(1, int(math.hypot(xb - xa, yb - ya) // u(18)))
+            kutular += [(xa + (xb - xa) * j / n_ - u(5), ya + (yb - ya) * j / n_ - u(5),
+                         xa + (xb - xa) * j / n_ + u(5), ya + (yb - ya) * j / n_ + u(5)) for j in range(1, n_)]
     for vi, v in enumerate(sh.get("vurgu", [])):
         v0 = (ipucu_zamani(oge, v["ipucu"], 2.2) - 0.3) if v.get("ipucu") else 2.2
         ta = k01((t - v0) / 1.0)
@@ -1453,6 +1477,10 @@ def harita(oge, t):
         if v.get("nokta"):                                # şehir: nokta işareti + koyu kutulu etiket (rota etiketi gibi)
             d.ellipse((tx - u(5), ty - u(5), tx + u(5), ty + u(5)), fill=(*rota_renk, int(255 * ta)),
                       outline=(245, 245, 240, int(255 * ta)), width=ui(2))
+            if parsomen and KIMLIK.get("harita_topo"):
+                kutular.append((tx - u(8), ty - u(8), tx + u(8), ty + u(8)))
+                _topo_ad(d, gorus, kutular, v["metin"], tx, ty, ta)
+                continue
             tw = yazi_g(s, lf, 2); bw, bh = tw + u(14), u(26)
             kutular.append((tx - u(8), ty - u(8), tx + u(8), ty + u(8)))
             kutu = kutu_yerlestir((tx + u(12), ty - u(14), tx + u(12) + bw, ty - u(14) + bh), kutular,
@@ -1495,10 +1523,15 @@ def harita(oge, t):
         else:
             r = ilerle / L if L else 0
             cizili.append((a[0] + (b[0] - a[0]) * r, a[1] + (b[1] - a[1]) * r)); break
+    topo = parsomen and KIMLIK.get("harita_topo")       # 2026-11-17 (atlas 15): kesikli rota, italik yer adı, koordinat
     if t > 0.6 and len(cizili) > 1:
         # rota çizgisi 2026-11-11'de kalınlaştı (3 → 4,5 birim; 1080p'de ince kalıyordu); `"ok": true` → ucunda ok başı
-        d.line(cizili, fill=hale, width=ui(11), joint="curve")
-        d.line(cizili, fill=(*rota_renk, 255), width=ui(4.5), joint="curve")
+        if topo:
+            kesikli_cizgi(d, cizili, hale, ui(10), u(16), u(9))
+            kesikli_cizgi(d, cizili, (*rota_renk, 255), ui(4.5), u(16), u(9))
+        else:
+            d.line(cizili, fill=hale, width=ui(11), joint="curve")
+            d.line(cizili, fill=(*rota_renk, 255), width=ui(4.5), joint="curve")
         # ok başı yalnız adsız uçta ya da rota ilerlerken: adlı varış noktasında işaretçinin üstüne biniyordu
         if sh.get("ok") and math.dist(cizili[-1], cizili[-2]) > 1 and (ulasilan < len(rota) or not rota[-1][0]):
             _ok_ucu(d, cizili[-1], cizili[-2], (*rota_renk, 255), u(24))
@@ -1508,6 +1541,9 @@ def harita(oge, t):
         x, y = pts[i]
         d.ellipse((x - u(6), y - u(6), x + u(6), y + u(6)), fill=(245, 245, 240, 255), outline=(*rota_renk, 255),
                   width=ui(3))
+        if topo:                                          # italik yer adı, kutusuz, açık hale
+            _topo_ad(d, gorus, kutular, r[0], x, y, 1.0)
+            continue
         s = buyuk(r[0]); tw = yazi_g(s, lf, 2); bw, bh = tw + u(14), u(26)
         # etiket önce sağda; çakışırsa solda, altta, üstte denenir (GIBRALTAR/ORAN, HENDAYE/SAN SEBASTIÁN çakışıyordu)
         kutu = kutu_yerlestir((x + u(12), y - u(14), x + u(12) + bw, y - u(14) + bh), kutular,
@@ -1542,7 +1578,42 @@ def harita(oge, t):
         yaz(d, (u(60) + dx, u(66) + dy), sh.get("baslik", ""), font(SERIF, 32, KALIN), (0, 0, 0, int(140 * a)))
     yaz(d, (u(60), u(42)), buyuk(sh.get("yil", "")), font(SANS_KALIN, 23), (*ACIK_VURGU, int(255 * a)), 3)
     yaz(d, (u(60), u(66)), sh.get("baslik", ""), font(SERIF, 32, KALIN), (245, 242, 235, int(255 * a)))
+    if parsomen and KIMLIK.get("harita_topo"):            # merkez koordinatı, sağ alt köşe (atlas 15)
+        ham = harita_kapsam(sh)
+        mlon = (max(p_[0] for p_ in ham) + min(p_[0] for p_ in ham)) / 2
+        mlat = (max(p_[1] for p_ in ham) + min(p_[1] for p_ in ham)) / 2
+        ks = f"{_dms(mlat, 'NS')}   {_dms(mlon, 'EW')}"
+        fk = font(SANS, 20); kx, ky = W - u(40) - yazi_g(ks, fk, 2), H - u(44)
+        yaz(d, (kx + u(1), ky + u(1)), ks, fk, (236, 226, 200, int(150 * a)), 2)
+        yaz(d, (kx, ky), ks, fk, (*PARSOMEN_KIYI_CIZGI, int(235 * a)), 2)
     return cikis
+
+
+def _dms(x, yon):
+    h = yon[0] if x >= 0 else yon[1]
+    x = abs(x); g = int(x); dk = int(round((x - g) * 60))
+    if dk == 60:
+        g, dk = g + 1, 0
+    return f"{g}°{dk:02d}' {h}"
+
+
+def _topo_ad(d, gorus, kutular, ad, x, y, ta):
+    """Topografya dili yer adı (2026-11-17): italik serif, kutusuz, yazıldığı gibi (büyük harfe çevrilmez); zemine göre
+    koyu mürekkep + açık hale ya da krem + koyu gölge. Çakışırsa sağ/sol/alt/üst denenir."""
+    f = font(ITALIK, 30, 500)
+    tw, th = yazi_g(ad, f), u(38)
+    kutu = kutu_yerlestir((x + u(12), y - th / 2 - u(2), x + u(12) + tw, y + th / 2), kutular,
+                          [(0, 0), (-tw - u(24), 0), (-tw / 2 - u(12), th / 2 + u(10)), (-tw / 2 - u(12), -th / 2 - u(10) - th)],
+                          alan=gorus.size)
+    kutular.append(kutu)
+    alt = np.asarray(gorus.crop(tuple(int(v) for v in kutu)).convert("L"))
+    if alt.size and alt.mean() < 150:
+        yaz(d, (kutu[0] + u(2), kutu[1] + u(2)), ad, f, (20, 24, 26, int(160 * ta)))
+        yaz(d, (kutu[0], kutu[1]), ad, f, (246, 240, 226, int(250 * ta)))
+    else:
+        for dx, dy in ((u(1), u(1)), (-u(1), -u(1)), (u(1), -u(1)), (-u(1), u(1))):
+            yaz(d, (kutu[0] + dx, kutu[1] + dy), ad, f, (236, 230, 214, int(150 * ta)))
+        yaz(d, (kutu[0], kutu[1]), ad, f, (*PARSOMEN_ROTA, int(245 * ta)))
 
 
 # --- grafik
@@ -1792,6 +1863,8 @@ def _baslik_zemini(yol, yuzler):
 
 
 def baslik(oge, t):
+    if KIMLIK.get("baslik_duzen") == "izgara":
+        return _baslik_izgara(oge, t)
     sh = oge["sahne"]
     tuval = kamera(_baslik_arka(oge, t), 1.06 + 0.04 * t / oge["sure"]).convert("RGBA")
     if t > 0.35:
@@ -1810,11 +1883,140 @@ def baslik(oge, t):
     return tuval
 
 
+def _baslik_izgara(oge, t):
+    """Bölüm kartı, İsviçre ızgarası (Motion Stil Atlası 03, kullanıcı seçimi 2026-11-17): 8 kolonluk soluk ızgara, solda
+    vurgu renginde numara bloğu (soldan kayarak gelir), sağında sola yaslı başlık maskenin içinden çıkar, sert duruş;
+    kamera ve dönme yok. satir1 = küçük etiket ("PART ONE"), satir2 = başlık (yazıldığı gibi; büyük harfe çevrilmez),
+    alt = italik alt satır, no = numara (yoksa videodaki sırası)."""
+    sh = oge["sahne"]
+    tuval = _baslik_arka(oge, t).convert("RGBA")
+    ust = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ust)
+    a = k01(t / 0.3)
+    for k in range(1, 8):                                    # ızgara
+        x = ui(1280 * k / 8)
+        d.line((x, 0, x, H), fill=(255, 255, 255, int(18 * a)), width=max(1, ui(1)))
+    baslik_ = sh.get("satir2") or sh.get("satir1") or ""
+    etiket = sh.get("satir1") if sh.get("satir2") else None
+    no = str(sh.get("no") or f"{oge.get('baslik_no', 1):02d}")
+    y0, y1 = 300, 410                                        # tasarım birimi: numara bloğu
+    p1 = yumusak_cik((t - 0.15) / 0.45)
+    if p1 > 0:
+        blok = Image.new("RGBA", (ui(320), ui(y1 - y0)), (*KIRMIZI, 255)); bd = ImageDraw.Draw(blok)
+        fn = font(SANS_KALIN, 100)
+        yaz(bd, (u(24), _orta(fn, no, u(y1 - y0))), no, fn, (*VURGU_YAZI, 255))
+        ust.alpha_composite(blok, (int(-ui(320) * (1 - p1)), ui(y0)))
+    p2 = yumusak_cik((t - 0.35) / 0.45)
+    if p2 > 0 and baslik_:
+        boy = 64
+        while boy > 34 and yazi_g(baslik_, font(SERIF, boy, KALIN)) > u(880):
+            boy -= 2
+        fb = font(SERIF, boy, KALIN)
+        kat = Image.new("RGBA", (W, H), (0, 0, 0, 0)); kd = ImageDraw.Draw(kat)
+        dy = u(70) * (1 - p2)
+        yaz(kd, (u(345), u(y0 - 6) + dy), baslik_, fb, (245, 242, 235, 255))
+        if sh.get("alt"):
+            yaz(kd, (u(347), u(y0 + 74) + dy * 1.4), sh["alt"], font(ITALIK, 28, 400), (*ACIK_VURGU, 255))
+        maske = np.zeros((H, W), np.uint8); maske[ui(y0 - 14):ui(y1 + 4), :] = 255   # maskeden çıkan yazı
+        al = np.asarray(kat.getchannel("A"), np.float32) * (maske / 255)
+        kat.putalpha(Image.fromarray(al.astype(np.uint8)))
+        ust.alpha_composite(kat)
+    if etiket:
+        p3 = k01((t - 0.55) / 0.3)
+        yaz(d, (u(347), u(y0 - 40)), buyuk(etiket), font(SANS_KALIN, 22), (*ACIK_VURGU, int(255 * p3)), 3)
+    tuval.alpha_composite(ust)
+    return tuval
+
+
+# --- açılış dosya etiketi (Motion Stil Atlası 06 split-flap; kullanıcı seçimi 2026-11-17: zemin "soluk harita", haritasız
+# konuda fildişi dosya kâğıdı; hücre yazısı Lora Bold). Harfler soldan sağa sırayla, saniyede 17 rastgele çevirmeyle oturur.
+DOSYA_ETIKET = {"en": ("FILE", "DATE", "PLACE"), "tr": ("DOSYA", "TARİH", "YER"), "de": ("AKTE", "DATUM", "ORT")}
+FLAP_HARF = "ABCDEFGHIJKLMNOPRSTUVWXYZ0123456789"
+FLAP_W, FLAP_H, FLAP_ARA = 48, 68, 5                          # tasarım birimi
+
+
+@lru_cache(256)
+def _flap_hucre(ch, kagit=False, olcek=1.0):
+    cw, chh = ui(FLAP_W * olcek), ui(FLAP_H * olcek)
+    pad = max(2, cw // 8)
+    im = Image.new("RGBA", (cw + 2 * pad, chh + 2 * pad), (0, 0, 0, 0))
+    gol = Image.new("L", im.size, 0)
+    ImageDraw.Draw(gol).rounded_rectangle((pad, pad + chh // 12, pad + cw, pad + chh + chh // 12), max(2, cw // 10),
+                                          fill=110 if kagit else 150)
+    im.paste((0, 0, 0, 255), (0, 0), gol.filter(ImageFilter.GaussianBlur(max(1, cw // 12))))
+    ust_r, alt_r = (30, 34, 38), (24, 27, 31)
+    k = Image.new("RGB", (cw, chh), ust_r); kd = ImageDraw.Draw(k)
+    kd.rectangle((0, chh // 2, cw, chh), fill=alt_r)
+    for i in range(max(1, chh // 11)):
+        kd.line((0, i, cw, i), fill=tuple(min(255, c + 12 - 2 * i) for c in ust_r))
+    if ch.strip():
+        f = font(SERIF, 44 * olcek, KALIN)
+        bb = f.getbbox(ch)
+        kd.text(((cw - (bb[2] - bb[0])) / 2 - bb[0], (chh - (bb[3] - bb[1])) / 2 - bb[1]), ch, font=f, fill=(240, 236, 226))
+        a = np.asarray(k).astype(np.float32); a[chh // 2:] *= 0.88               # alt kanat gölgesi
+        k = Image.fromarray(a.astype(np.uint8)); kd = ImageDraw.Draw(k)
+    kd.line((0, chh // 2, cw, chh // 2), fill=(6, 7, 8), width=max(1, ui(2 * olcek)))
+    kd.line((0, chh // 2 + max(1, ui(2 * olcek)), cw, chh // 2 + max(1, ui(2 * olcek))), fill=(52, 56, 60), width=1)
+    for x in (max(1, cw // 16), cw - max(2, cw // 16)):
+        kd.rectangle((x - 1, chh // 2 - 2, x, chh // 2 + 2), fill=(62, 66, 70))
+    mask = Image.new("L", (cw, chh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, cw - 1, chh - 1), max(2, cw // 10), fill=255)
+    im.paste(k, (pad, pad), mask)
+    return im
+
+
+def dosya_zamanlari(oge):
+    """Her hücrenin oturma anı (sahne içi sn), yerleşim sırasıyla."""
+    sh = oge["sahne"]
+    n = len(str(sh.get("dosya", ""))) + len(str(sh.get("tarih", ""))) + len(str(sh.get("yer", "")))
+    adim = min(0.055, 1.6 / max(1, n))
+    return [0.35 + adim * g for g in range(n)]
+
+
+def dosya(oge, t):
+    sh = oge["sahne"]
+    zt = zemin_turu(oge)
+    kagit = not zt.startswith("harita:")                     # haritasız konuda fildişi dosya kâğıdı
+    tuval = zemin("krem" if kagit else zt).convert("RGBA")
+    d = ImageDraw.Draw(tuval)
+    et = DOSYA_ETIKET.get(CTX.get("dil", "en"), DOSYA_ETIKET["en"])
+    satirlar = [[(et[0], buyuk(str(sh.get("dosya", "")))), (et[1], buyuk(str(sh.get("tarih", ""))))],
+                [(et[2], buyuk(str(sh.get("yer", ""))))]]
+    adim = FLAP_W + FLAP_ARA
+    genis = [sum(len(m) for _, m in s) * adim + (len(s) - 1) * 2 * adim for s in satirlar]
+    olcek = min(1.0, 1120 / max(genis + [1]))
+    adim *= olcek
+    x0 = (1280 - max(genis) * olcek) / 2
+    ts = dosya_zamanlari(oge)
+    renk_et = (KIRMIZI if kagit else ACIK_VURGU)
+    a = k01(t / 0.25)
+    g, ys = 0, (262, 412)                                   # blok dikeyde ortalı (tasarım birimi)
+    for si, satir in enumerate(satirlar):
+        x = x0
+        for ad, metin in satir:
+            if metin:
+                yaz(d, (u(x + 2), u(ys[si] - 34)), ad, font(SANS, 20), (*renk_et, int(255 * a)), 2)
+            for ch in metin:
+                if t < 0.15:
+                    goster = " "
+                elif t < ts[g]:
+                    goster = FLAP_HARF[(g * 7 + int(t * 17) * 13) % len(FLAP_HARF)]
+                else:
+                    goster = ch
+                tuval.alpha_composite(_flap_hucre(goster, kagit, round(olcek, 3)), (int(u(x)), int(u(ys[si]))))
+                x += adim; g += 1
+            x += 2 * adim
+    if sh.get("alt"):
+        p = k01((t - (ts[-1] if ts else 0.5) - 0.2) / 0.4)
+        f = font(ITALIK, 30, 400)
+        yaz(d, (u(x0), u(530)), sh["alt"], f, ((40, 44, 48) if kagit else (240, 236, 226)) + (int(255 * p),))
+    return tuval
+
+
 def _baslik_arka(oge, t):
     """Başlık / tez kartının zemini: varsa bulanık, karartılmış görsel (film ya da fotoğraf), yoksa koyu kâğıt."""
     sh = oge["sahne"]
     if not sh.get("medya"):
-        return zemin("koyu", oge["bas"] + t)
+        return zemin(zemin_turu(oge), oge["bas"] + t)
     m = medya(oge, 0)
     if m["tur"] == "klip":
         k = klip_karesi(m["hazir"], t, m.get("hazir_w"), m.get("renkli"))
@@ -1963,7 +2165,7 @@ def cizelge(oge, t):
     xs, ys, _ = _cizelge_yerleri(len(notlar))
     cx, s = cizelge_kamera(oge, t)
     ekran = lambda x, y: (u(640 + (x - cx) * s), u(360 + (y - 360) * s))
-    tuval = zemin("koyu").convert("RGBA")
+    tuval = zemin(zemin_turu(oge)).convert("RGBA")
     ip = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ip)
     rng = random.Random(sh["id"])
     acilar = [rng.uniform(-2.2, 2.2) for _ in notlar]
@@ -2032,7 +2234,7 @@ def _alinti_satirlari(soz, gen):
 
 def alinti(oge, t):
     sh = oge["sahne"]
-    tuval = zemin("koyu").convert("RGBA")
+    tuval = zemin(zemin_turu(oge)).convert("RGBA")
     fotolu = bool(sh.get("medya")) and f"{sh['id']}.0" in CTX.get("cozum", {})
     x0 = 500 if fotolu else 200
     gen = 1280 - x0 - 130
@@ -2116,7 +2318,7 @@ def belge_zamanlari(oge):
 
 def belge(oge, t):
     sh = oge["sahne"]
-    tuval = zemin("koyu").convert("RGBA")
+    tuval = zemin(zemin_turu(oge)).convert("RGBA")
     w, h = ui(BELGE_W), ui(BELGE_H)
     kag = _belge_kagit(zlib.crc32(sh["id"].encode()) & 0xFFFF).copy()
     d = ImageDraw.Draw(kag)
@@ -2252,7 +2454,7 @@ def _cizgi_grafik(oge, t):
 
 
 def son(oge, t):
-    tuval = zemin("koyu", oge["bas"] + t).convert("RGBA")
+    tuval = zemin(zemin_turu(oge), oge["bas"] + t).convert("RGBA")
     d = ImageDraw.Draw(tuval)
     a = int(255 * k01(t / 0.8))
     dil = CTX.get("dil", "tr")
@@ -2278,4 +2480,4 @@ SON_KART_ETIKET = {"en": ("WATCH NEXT", "SUBSCRIBE"), "de": ("ALS NÄCHSTES", "A
 
 
 SAHNELER = dict(arsiv=arsiv, kartlar=kartlar, harita=harita, grafik=grafik, rakam=rakam, kisi=kisi, alinti=alinti, belge=belge,
-                baslik=baslik, tez=tez, cizelge=cizelge, son=son)
+                baslik=baslik, tez=tez, cizelge=cizelge, son=son, dosya=dosya)

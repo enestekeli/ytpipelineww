@@ -80,6 +80,7 @@ HIZALAMA_CIHAZ = "cpu"           # "cpu" | "cuda" (cuDNN kuruluysa)
 
 # Zamanlama (sn)
 PAD_ONCE, PAD_SONRA = 0.25, 0.25
+DOSYA_SURE = 3.6                # açılış dosya etiketi (sessizse); harfler ~2 sn'de oturur
 BASLIK_SURE, SON_SURE, GECIS = 2.8, 8.0, 0.4   # SON_SURE 3.0 → 8.0 (2026-11-11, V9 denetimi: künye kartı okunmuyordu, YouTube bitiş ekranına süre)
 # Referans karşılaştırması (2026-10-26, referans_notlari/karsilastirma_*.md): kesme kelimeden önce gelir, zoom
 # plan süresinden bağımsız sabit hızdadır, planlar 1 sn altından 15 sn üstüne kadar değişir.
@@ -127,7 +128,13 @@ KIMLIKLER = {
                           deniz_acik=(106, 134, 150), kiyi_cizgi=(58, 62, 66), bolge=(60, 130, 140), rota=(24, 64, 74)),
               ton=dict(golge=(14, 15, 17), isik=(236, 236, 232), gama=(1.0, 1.0, 1.0)), denge=(0.95, 0.97, 1.0),
               koyu=(0.92, 0.98, 1.08), krem=(0.98, 0.98, 0.94),
-              grafik=dict(taban=(10, 13, 16), artis=(24, 31, 40), izgara=(235, 245, 255))),
+              grafik=dict(taban=(10, 13, 16), artis=(24, 31, 40), izgara=(235, 245, 255)),
+              # 2026-11-17 kullanıcı seçimi (açılış etiketi zemin denemesi "D"): gri gürültü yerine petrol
+              koyu_zemin=dict(ic=(22, 58, 64), dis=(6, 16, 19), gren=3.5),
+              harita_zemin_ton=((8, 22, 26), (36, 62, 66)), varsayilan_zemin="harita",
+              # 2026-11-17 kullanıcı seçimi (Motion Stil Atlası uyarlaması): açılış dosya etiketi (06 split-flap, Lora Bold),
+              # bölüm kartı İsviçre ızgarası (03), harita topografya dili (15: kesikli rota, italik yer adı, koordinat)
+              acilis="dosya", baslik_duzen="izgara", harita_topo=True),
     "D": dict(ad="Crimson Pro · kiremit · kum atlas · koyu kahve ton", serif="CrimsonPro[wght].ttf",
               italik="CrimsonPro-Italic[wght].ttf", ince=500, kalin=700, vurgu=(174, 78, 46), vurgu_yazi=(246, 238, 226),
               harita=dict(kara=(226, 208, 180), kabartma=(160, 128, 96), deniz_kiyi=(140, 160, 166),

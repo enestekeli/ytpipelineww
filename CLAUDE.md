@@ -375,7 +375,8 @@ yazı sağına; sığmayan yazı küçülür. Bir sahnede tek katman türü (eti
 | `grafik` | – | `ust`, `baslik`, `cubuklar`: [["ETİKET", sayı], …], `birim`, `ondalik`. **Çizgi grafik:** `"tur": "cizgi"`, `"noktalar": [["1940", 95.5], ["1945", 47.3], …]` (zaman içinde değişen tek seri, 3+ nokta; çizgi her noktaya değer söylendiği anda varır) |
 | `rakam` | 0–2 foto | `buyuk` (büyük serif yazı), `alt`, `kaynak`, `ipucu` |
 | `kisi` | 1 foto | `isim` (el yazısı etiket), `unvan` |
-| `baslik` | 0–1 (bulanık arka plan) | `satir1`, `satir2` (kırmızı kutu) |
+| `baslik` | 0–1 (bulanık arka plan) | `satir1`, `satir2` (kırmızı kutu). **Kimlik C (ızgara düzeni, 2026-11-17):** `satir1` küçük etiket ("PART ONE"), `satir2` başlık — **yazıldığı gibi** (büyük harfe çevrilmez; normal büyük/küçük harf yaz), `alt` italik alt satır, `no` numara (yoksa videodaki sırası: 01, 02 …); numara bloğu soldan kayar, başlık maskeden çıkar |
+| `dosya` | – | **Açılış dosya etiketi (kanal ritüeli, kimlik C; 2026-11-17): her videonun İLK sahnesi.** `dosya` (dosya no, ör. "017" — kanalın sıradaki numarası), `tarih` ("22.06.1941" ya da "06.1498"), `yer` ("BREST-LITOVSK"; büyük harfe çevrilir), isteğe bağlı `alt` (italik tek satır). Split-flap tabela: harfler soldan sağa sırayla, rastgele çevrilerek oturur (Lora Bold). Zemin: videoda harita varsa soluk petrol harita, yoksa fildişi kâğıt. Sessizse `sure` (varsayılan 3,6 sn); `metin` verilirse kancanın ilk cümleleri üstünde okunur |
 | `tez` | 0–1 (bulanık, karartılmış arka plan; yoksa koyu kâğıt) | `satir1` (büyük serif büyük harf, krem), `satir2` (vurgu kutusunda, soldan sağa açılır); her satır anlatımda söylendiği anda gelir. Bölüm sonu hükmü / kapanış tezi için (referans Qb3h9aacNC0: "THE FINNS HAD WON THE ADMIRATION OF THE WORLD. / THEY HAD NOT WON THE WAR."); metin anlatımdan birebir |
 | `alinti` | 0–1 foto (portre, solda kart) | `soz` (anlatımdan birebir; söylendikçe kelime kelime gelir), `kim`, `kaynak` ("recorded by Felix Chuev, Moscow, 1981"). Sahnenin tamamı ya da çoğu alıntıysa kullan; alıntıdan sonra uzun anlatım süren sahnede arşiv + `satirlar` daha iyi (2026-11-11) |
 | `belge` | – | `ust` ("Moscow, August 7, 1946"), `baslik`, `satirlar`: [{"metin", "ipucu", "vurgu": true}] (daktilo; satır söylendiği anda yazılır, `vurgu` satırının altı çizilir), `dipnot`. **Tıpkıbasım değil özet:** `dipnot` bunu söyler ("Summary of the note's five proposals"); uydurma alıntı/antet yazılmaz, yalnız kaynağı doğrulanmış içerik (2026-11-11) |
@@ -384,6 +385,9 @@ yazı sağına; sığmayan yazı küçülür. Bir sahnede tek katman türü (eti
 Arşiv sahnelerinde planlar ortalama ~5 sn olmalı: 15 sn'lik bir anlatıma 3 medya ver (bkz. stil_rehberi.md).
 
 **Harita öğeleri (2026-11-11, V10 görsel incelemesi; önce/sonra kareleri kullanıcıya gösterildi):**
+- **Topografya dili (kimlik C, 2026-11-17; Motion Stil Atlası 15):** parşömende rota kesikli çizgi, rota ve `nokta` yer adları
+  kutusuz **italik** (yazıldığı gibi; rota çizgisi de etiket engeli), sağ alt köşede merkez koordinatı. Rota adlarını
+  normal büyük/küçük harfle yaz ("Venice", "Alexandria").
 - **Bölge:** `"bolge": [{"ad": "Bulgaria"}, {"ad": "Soviet Union", "alfa": 105}, {"noktalar": [[lon, lat], …], "renk":
   [122, 36, 28], "alfa": 150, "ipucu": "kelime"}]`. `ad` Natural Earth ülkesi ya da **bileşik ad** (`sahneler.BILESIK_BOLGE`:
   `Soviet Union` [1945–1991 sınırı; 1939 öncesi için kullanma], `Yugoslavia`, `Czechoslovakia`); `noktalar` serbest

@@ -443,10 +443,12 @@ def hazirla(p, ogeler, cozum):
             if not (ilk and son):
                 yer = " ve ".join(x for x, ok in (("ilk", ilk), ("son", son)) if not ok)
                 uyarilar.append(f"{yuva} (foto): zoom'un {yer} karesinde yüz kutusu kadrajın tamamen içinde değil")
-    # `"zemin": "harita"` sahneleri: en son harita sahnesinin altlığı (öncesinde harita yoksa videonun ilk haritası)
+    # `"zemin": "harita"` sahneleri (ya da kimliğin varsayılanı "harita" ise zemini yazılmamış her sahne, 2026-11-17):
+    # en son harita sahnesinin altlığı (öncesinde harita yoksa videonun ilk haritası)
     h_yol = [(i, harita[o["sahne"]["id"]]["yol"]) for i, o in enumerate(ogeler) if o["sahne"]["tip"] == "harita"]
     harita["_zemin"] = {o["sahne"]["id"]: ([y for j, y in h_yol if j < i] or [h_yol[0][1]])[-1]
-                        for i, o in enumerate(ogeler) if o["sahne"].get("zemin") == "harita" and h_yol}
+                        for i, o in enumerate(ogeler)
+                        if (o["sahne"].get("zemin") or S.KIMLIK.get("varsayilan_zemin")) == "harita" and h_yol}
     kirpma_yol.write_text(json.dumps(kirpma), "utf-8")
     rapor += ["", f"Uyarı: {len(uyarilar)}"] + [f"- {u}" for u in uyarilar]
     (d / "yuz_kontrol.md").write_text("\n".join(rapor), "utf-8")
