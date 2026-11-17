@@ -476,6 +476,32 @@ def zamir_sayimi(metin):
     return ben, sen
 
 
+# Bölüm adı "hesap kalemi" (kimlik C, 2026-11-18): satir1 = kalem etiketi (FUEL, GRAIN …), satir2 = somut başlık ≤ 40.
+KALEM_BOS_AD = r"^(?:the )?(?:rise|fall|beginning|end|problem|introduction|conclusion|aftermath|background)\b|\bproblems?$"
+KALEM_BASLIK_EN_COK = 40
+
+
+def kalem_hatalari(s):
+    """[(sahne id, sorun)] — bölüm kartlarının hesap kalemi biçimine uymayan yerleri."""
+    import re
+    sorun = []
+    for sh in s.get("sahneler", []):
+        if sh.get("tip") != "baslik":
+            continue
+        sid, k, b = sh.get("id", "?"), (sh.get("satir1") or "").strip(), (sh.get("satir2") or "").strip()
+        if not k or not b:
+            sorun.append((sid, "kalem etiketi (satir1) ve başlık (satir2) ikisi de gerekli")); continue
+        if re.match(r"^(?:PART|CHAPTER|SECTION)\b", k, re.I):
+            sorun.append((sid, f"“{k}” — bölüm numarası etiketi değil, kalem (FUEL, GRAIN …)"))
+        elif len(k.split()) > 2 or k != k.upper():
+            sorun.append((sid, f"“{k}” — kalem etiketi tek ya da iki kelime, büyük harf"))
+        if len(b) > KALEM_BASLIK_EN_COK:
+            sorun.append((sid, f"başlık {len(b)} karakter (≤ {KALEM_BASLIK_EN_COK})"))
+        if re.search(KALEM_BOS_AD, b, re.I):
+            sorun.append((sid, f"“{b}” — boş ad; somut nesne, mümkünse rakam ya da tarih"))
+    return sorun
+
+
 def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
     """stil_rehberi.md §3–§9'daki ölçülebilir hedefleri kontrol eder. (satırlar, uyarılar) döndürür."""
     k = DENETIM_DIL.get(dil, DENETIM_DIL["tr"])
@@ -538,6 +564,10 @@ def rehber_denetimi(s, ogeler, toplam, wpm, dil="tr"):
                            "“we” + araştırmacı, uydurma kişisel deneyim yok (KIMLIK.md)"))
         kontroller.append((dk_sen <= SEN_SINIR, f"“you” {dk_sen:.1f}/dk (sınır {SEN_SINIR:g})" if dk_sen <= SEN_SINIR else
                            f"“you” {dk_sen:.1f}/dk — sınır {SEN_SINIR:g}; yalnız belgeyi / ekranı işaret ederken (KIMLIK.md)"))
+    if A.KIMLIKLER.get(A.KIMLIK, {}).get("bolum_adi") == "kalem" and any(sh.get("tip") == "baslik" for sh in s["sahneler"]):
+        ks = kalem_hatalari(s)
+        kontroller.append((not ks, "Bölüm adları hesap kalemi biçiminde" if not ks else
+                           "Bölüm adı biçimi (KIMLIK.md → hesap kalemi): " + "; ".join(f"{i}: {m}" for i, m in ks[:5])))
     kapanis = A.KIMLIKLER.get(A.KIMLIK, {}).get("kapanis")
     if kapanis:
         sonlar = [sh.get("tip") for sh in s["sahneler"][-3:]]

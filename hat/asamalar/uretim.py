@@ -286,7 +286,9 @@ def uret(p, onizleme):
     ad = "onizleme.mp4" if onizleme else "final.mp4"
     ses.sesi_bas(sessiz, ses_hazir, p.yol(ad))
     kaynakca.yaz(p, s, ogeler, cozum, p.yol("kaynaklar.md"))
-    dosyalar = [ad, "kaynaklar.md"]
+    from motor import bolumler
+    bolum_uyari = [f"Bölüm listesi: {u}" for u in bolumler.yaz(p, s, ogeler, p.yol("bolumler.txt"))]
+    dosyalar = [ad, "kaynaklar.md", "bolumler.txt"]
     dusen = [f"{o['sahne']['id']}.{i} gösterilmedi (ritim güvenlik ağı: {neden})" for o in ogeler
              for i, _, neden in o.get("dusen", [])]
     degisim, tekrar = degisim_denetimi(ogeler, cozum), tekrar_denetimi(ogeler, cozum)
@@ -295,7 +297,7 @@ def uret(p, onizleme):
     yazi = yazi_orani(ogeler, cozum)
     if not A.YAZILI_KARE_HEDEF[0] <= yazi <= A.YAZILI_KARE_HEDEF[1]:
         denetim.append(f"Yazılı kare %{yazi:g} (hedef %{A.YAZILI_KARE_HEDEF[0]}–{A.YAZILI_KARE_HEDEF[1]})")
-    ozet = dict(toplam_sure=round(toplam, 1), uyarilar=dusen + yuz_uyarilari + denetim,
+    ozet = dict(toplam_sure=round(toplam, 1), uyarilar=dusen + yuz_uyarilari + denetim + bolum_uyari,
                 sure_rapor=f"Görüntü: {sn // 60} dk {sn % 60:02d} sn — {rb['cizilen']}/{rb['birim']} plan birimi çizildi, "
                            f"{rb['onbellekten']} önbellekten; yazılı kare %{yazi:g}")
     if not onizleme:

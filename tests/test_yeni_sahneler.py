@@ -130,6 +130,32 @@ class YeniSahneler(unittest.TestCase):
         r = python_calistir(kod, env={"HAT_KIMLIK": "C"})
         self.assertEqual(r.stdout.split(), ["True", "True"], r.stderr)
 
+    def test_bolum_listesi(self):
+        from motor.bolumler import bolum_listesi, zaman
+        s = {"sahneler": [{"id": "s00", "tip": "dosya", "dosya": "017"}]}
+        og = [dict(sahne=dict(id="s00", tip="dosya", dosya="017"), bas=0.0),
+              dict(sahne=dict(id="s05", tip="baslik", satir1="FUEL", satir2="Forty days of diesel"), bas=134.2),
+              dict(sahne=dict(id="s06", tip="baslik", satir1="RED ARMY", satir2="Too close"), bas=139.0),
+              dict(sahne=dict(id="s20", tip="baslik", satir1="GRAIN", satir2="What the farms could give"), bas=965.0),
+              dict(sahne=dict(id="s40", tip="muhur", odeyen="the farmers of Ukraine"), bas=3700.0)]
+        b, uy = bolum_listesi(s, og, "en")
+        self.assertEqual([(zaman(t), ad) for t, ad in b],
+                         [("00:00", "Entry 017"), ("02:14", "Fuel — Forty days of diesel"),
+                          ("16:05", "Grain — What the farms could give"), ("1:01:40", "Paid by the farmers of Ukraine")])
+        self.assertEqual(len(uy), 1)                        # 5 sn sonraki bölüm alınmadı (YouTube ≥ 10 sn)
+
+    def test_kalem_hatalari(self):
+        from asamalar.senaryo import kalem_hatalari
+        s = {"sahneler": [
+            {"id": "s01", "tip": "baslik", "satir1": "FUEL", "satir2": "Forty days of diesel"},
+            {"id": "s02", "tip": "baslik", "satir1": "PART TWO", "satir2": "The rail problem"},
+            {"id": "s03", "tip": "baslik", "satir1": "Grain", "satir2": "x" * 41},
+            {"id": "s04", "tip": "baslik", "satir1": "GOLD"}]}
+        sorun = kalem_hatalari(s)
+        self.assertEqual(sorted({i for i, _ in sorun}), ["s02", "s03", "s04"])
+        self.assertEqual(sum(i == "s02" for i, _ in sorun), 2)   # PART etiketi + boş ad
+        self.assertEqual(sum(i == "s03" for i, _ in sorun), 2)   # küçük harf + 41 karakter
+
     def test_kapanis_denetimi(self):
         r = python_calistir("from asamalar import senaryo as SEN\n"
                             "s = {'sahneler': [{'id': 's01', 'tip': 'tez', 'satir1': 'X', 'metin': 'One two.'}]}\n"
