@@ -1,0 +1,2053 @@
+{
+ "iddialar": [
+  {
+   "id": "i001",
+   "sahne": "s01",
+   "cumle": "Three weeks after Pearl Harbor, a government bulletin in Washington printed a short list of who could still buy a new tire.",
+   "alintilar": [
+    "Three weeks"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "About three weeks after Pearl Harbor, an official government bulletin published the short list of vehicle users (e.g. physicians) still eligible to buy new tires.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-6869e95d140d58f26bf8052358d66716/html/GOVPUB-PR32_400-6869e95d140d58f26bf8052358d66716.htm",
+   "kaynak_baslik": "Victory (OEM official weekly bulletin), Vol. 2 No. 52, December 30, 1941",
+   "durum": "dogru",
+   "not_": "The Dec 30, 1941 issue (23 days after Pearl Harbor) prints the OPA eligibility list: physicians, surgeons, visiting nurses, veterinarians, ambulances, fire/police/sanitation/mail vehicles, buses, certain trucks, farm tractors. Rationing was announced Dec 27, 1941 (newspapers ran the list ~Dec 27-29). 'Three weeks' is fine."
+  },
+  {
+   "id": "i002",
+   "sahne": "s02",
+   "cumle": "On January 5, 1942, tires became the first thing Americans were rationed in the war.",
+   "alintilar": [
+    "January 5, 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Tire rationing began on January 5, 1942, and tires were the first item rationed in the U.S. during the war.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: 'rationing began January 5, 1942' and 'Tires were the first item rationed'. The National WWII Museum also says tires were the first product rationed (January 1942)."
+  },
+  {
+   "id": "i003",
+   "sahne": "s02",
+   "cumle": "By the end of that year the national speed limit was 35 miles an hour, and gasoline was rationed in every state.",
+   "alintilar": [
+    "35 miles"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "By the end of 1942 a national 35 mph speed limit was in force and gasoline rationing covered every state.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: 'Nation-wide gasoline rationing began in December of 1942' and mentions the 35 mph 'Victory Speed'. The ODT national 35 mph limit took effect October 1, 1942 (OWI Victory bulletin Vol. 3 No. 39, https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-fb0c66da6deb20336a278fe7feec9070/html/GOVPUB-PR32_5000-fb0c66da6deb20336a278fe7feec9070.htm, seen in search results). Field (Business History Review 2025) also says the famine led to a 35-mph limit and nationwide gas rationing. Enforcement was left to the states."
+  },
+  {
+   "id": "i004",
+   "sahne": "s04",
+   "cumle": "By the summer of 1942 Roosevelt put the loss at 92 percent of the normal supply, and the government stockpile would not cover a single year of the country's appetite.",
+   "alintilar": [
+    "1942",
+    "92 percent"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "In mid-1942 Roosevelt said 92 percent of the normal US rubber supply had been cut off, and the government stockpile was smaller than one year's consumption.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/radio-address-the-scrap-rubber-campaign",
+   "kaynak_baslik": "American Presidency Project - FDR, Radio Address on the Scrap Rubber Campaign, June 12, 1942",
+   "durum": "dogru",
+   "not_": "FDR, June 12, 1942: '92 percent of our normal supply of rubber has been cut off by the Japanese.' The address says the stockpile is not enough but gives no duration. The 'not a single year' part comes from the Baruch report (https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm): 578,000 tons on hand July 1, 1942, against 775,000 tons used in 1941. June 12 is strictly late spring; 'by the summer of 1942' is acceptable."
+  },
+  {
+   "id": "i005",
+   "sahne": "s05",
+   "cumle": "A windshield sticker worth 2,880 miles a year.",
+   "alintilar": [
+    "2,880"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The basic 'A' gasoline ration sticker allowed about 2,880 miles of driving a year.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-a79143496e2bf11111b1cc5a208086f3/html/GOVPUB-PR32_5000-a79143496e2bf11111b1cc5a208086f3.htm",
+   "kaynak_baslik": "Victory (OWI weekly bulletin), October 6, 1942",
+   "durum": "dogru",
+   "not_": "NPS: the basic ration was 'designed to provide an average of 240 miles per month' (240 x 12 = 2,880; the yearly figure is arithmetic, not a source quote). NPS also gives the A sticker as 2-4 gallons a week, which varied by period and region. Better to frame it as an average design figure. | Birincil kaynakta birebir: 'enough gas for 2,880 miles of family necessary and occupational use for a year' (elle doğrulandı 2026-11-18)."
+  },
+  {
+   "id": "i006",
+   "sahne": "s05",
+   "cumle": "A bill of 700 million dollars.",
+   "alintilar": [
+    "700 million"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Building the synthetic rubber program cost about 700 million dollars.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field: 'building 51 plants at a cost of about $700,000,000', plus about $2 million a day to run them. The figure covers plant construction only, not operating costs; the script's context should make clear what the bill was for."
+  },
+  {
+   "id": "i007",
+   "sahne": "s05",
+   "cumle": "And a price limit of 18.5 cents a pound that, one economic historian argues, left the country's stockpile too small.",
+   "alintilar": [
+    "18.5"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The maximum price of 18.5 cents a pound (that the Rubber Reserve Company would pay) is argued by an economic historian to have left the US rubber stockpile too small.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (Santa Clara University working paper, May 2025), fn. 21",
+   "durum": "dogru",
+   "not_": "Field (fn. 21): greater flexibility in the maximum price the RRC would pay (18.5 cents per pound) would almost certainly have resulted in a larger peak stock in April 1942. Note: it was a purchase-price limit set by Jesse Jones's RRC, not a general OPA price ceiling. 'Price limit' is a fair wording."
+  },
+  {
+   "id": "i008",
+   "sahne": "s07",
+   "cumle": "Plantations in British Malaya and Britain's other Asian colonies, and in the Netherlands East Indies, supplied roughly 90 percent of America's imports, tapped by hand from trees that take six or seven years to mature.",
+   "alintilar": [
+    "roughly 90 percent",
+    "seven years"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Plantations in British and Dutch Asian colonies supplied roughly 90 percent of US rubber imports, and hevea trees take six to seven years to mature.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee (Baruch report), September 10, 1942",
+   "durum": "dogru",
+   "not_": "Baruch report: 'Having lost to Japan 90 percent of our pre-war source of natural rubber.' A Time article seen in search results (https://content.time.com/time/magazine/article/0,9171,772869,00.html) gives about 50% from the British East and 40% from the Dutch Indies. Field (n. 39) says the trees 'took 6-7 years to reach maturity.' Caveat: Ceylon was a British colony that was not lost, and the Baruch 90% (lost to Japan) also includes Thailand and Indochina, so the two framings differ slightly."
+  },
+  {
+   "id": "i009",
+   "sahne": "s08",
+   "cumle": "In December 1941 Washington's own bulletin said the country ordinarily imported nearly 98 percent of its crude rubber from the Far East.",
+   "alintilar": [
+    "December 1941",
+    "nearly 98 percent"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "A December 1941 federal bulletin said the US ordinarily imported nearly 98 percent of its crude rubber from the Far East.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-6869e95d140d58f26bf8052358d66716/pdf/GOVPUB-PR32_400-6869e95d140d58f26bf8052358d66716.pdf",
+   "kaynak_baslik": "Victory (OEM weekly bulletin), Vol. 2, No. 52, December 30, 1941",
+   "durum": "dogru",
+   "not_": "Text: 'rubber-growing areas in the Far East from which the United States ordinarily imports close to 98 percent of its crude rubber.' 'nearly' = 'close to'; the date is right."
+  },
+  {
+   "id": "i010",
+   "sahne": "s08a",
+   "cumle": "The country used about 592,000 long tons in 1939.",
+   "alintilar": [
+    "about 592,000",
+    "1939"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "The US consumed about 592,000 long tons of rubber in 1939.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "R. A. Solo, Synthetic Rubber: A Case Study in Technological Development under Government Direction (Senate Judiciary Committee print, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: '592,000 tons in 1939'. Field gives 591,000 LT of natural rubber, so 'about' is appropriate. The figure is crude (natural) rubber only; with reclaim the 1939 total was higher."
+  },
+  {
+   "id": "i011",
+   "sahne": "s08a",
+   "cumle": "In 1941 it used at least 775,000, more than any other nation.",
+   "alintilar": [
+    "1941",
+    "at least 775,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "In 1941 the US used at least 775,000 long tons of rubber, more than any other nation.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee (Baruch report), September 10, 1942",
+   "durum": "dogru",
+   "not_": "Baruch: 'The largest previous year's use of rubber goods in the United States was 775,000 tons of crude rubber in 1941.' Solo also gives 775,000; Field gives 781,259 LT, so 'at least' holds. On 'more than any other nation': Streb (Essays in Economic and Business History, 2003) says the US was by far the largest consumer, with 53% of world consumption in 1939. No exact 1941 ranking was found, but the claim is consistent."
+  },
+  {
+   "id": "i012",
+   "sahne": "s08b",
+   "cumle": "Germany, by comparison, fought the war on less than 100,000 tons of rubber a year, roughly 70,000 to 98,000.",
+   "alintilar": [
+    "less than 100,000",
+    "roughly 70,000",
+    "98,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Germany used less than 100,000 metric tons of rubber a year in 1940–43, roughly 68,000–98,000.",
+   "kaynak": "https://www.ebhsoc.org/journal/index.php/ebhs/article/download/112/93/225",
+   "kaynak_baslik": "Jochen Streb, Can Politicians Speed Up Long-Term Technological Change? (Essays in Economic and Business History, 2003), Table 1",
+   "durum": "dogru",
+   "not_": "Olgu denetçisinin (tur 3) önerdiği ifade; tablo 1940–43 yıllarını kapsar (68,004–97,584 t). Doğal + sentetik, reklam hariç."
+  },
+  {
+   "id": "i013",
+   "sahne": "s09",
+   "cumle": "Japanese troops landed in northern Malaya on December 8, 1941.",
+   "alintilar": [
+    "December 8, 1941"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Japanese troops landed in northern Malaya (Kota Bharu) on December 8, 1941.",
+   "kaynak": "https://www.iwm.org.uk/collections/item/object/205193327",
+   "kaynak_baslik": "Imperial War Museums, The Second World War 1939-1945: The War in the Far East 1941-1945",
+   "durum": "dogru",
+   "not_": "IWM: Percival surrendered on 15 February 1942 after a Japanese campaign in Malaya lasting nearly 70 days, which puts the start on December 8, 1941. Multiple sources say Kota Bharu, just after midnight on 8 December local time (about an hour before Pearl Harbor; still December 7 in Hawaii)."
+  },
+  {
+   "id": "i014",
+   "sahne": "s09",
+   "cumle": "Singapore surrendered on February 15, 1942, and the Allied forces on Java gave up three weeks later.",
+   "alintilar": [
+    "February 15, 1942",
+    "three weeks"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Singapore surrendered on February 15, 1942, and the Allied forces on Java surrendered about three weeks later.",
+   "kaynak": "https://www.iwm.org.uk/history/why-did-singapore-fall",
+   "kaynak_baslik": "Imperial War Museums, Why Did Singapore Fall?",
+   "durum": "dogru",
+   "not_": "IWM: Percival signed the surrender on 15 February 1942. Java: the Dutch-led Allied command capitulated at Kalijati on March 8, 1942, announced and effective March 9 (History.com, https://www.history.com/this-day-in-history/dutch-surrender-on-java). That is 21-22 days later, so 'three weeks' is correct."
+  },
+  {
+   "id": "i015",
+   "sahne": "s09",
+   "cumle": "In about three months the plantations that fed American factories had changed hands.",
+   "alintilar": [
+    "about three months"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Within about three months of the December 8, 1941 landings in Malaya, the plantations supplying American factories were in Japanese hands.",
+   "kaynak": "https://britannica.com/topic/Pacific-War/From-Pearl-Harbor-to-Midway",
+   "kaynak_baslik": "Britannica - Pacific War: From Pearl Harbor to Midway",
+   "durum": "dogru",
+   "not_": "Britannica: landings in Malaya began December 8; Malaya was occupied by the end of January 1942, and Singapore fell in February. The Dutch on Java surrendered March 8-9, 1942 (History.com, 'Dutch surrender on Java'; formal Bandung signing March 12). December 8 to March 8-9 is about three months."
+  },
+  {
+   "id": "i016",
+   "sahne": "s09a",
+   "cumle": "In the weeks between Pearl Harbor and the fall of Singapore, about 114,000 tons of raw rubber, everything that could be found in the Far East, were loaded for the United States.",
+   "alintilar": [
+    "about 114,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Between Pearl Harbor and the fall of Singapore, about 114,000 tons of raw rubber, all that was available in the Far East, were shipped to the United States.",
+   "kaynak": "https://webarchive.library.unt.edu/web/20121029185837/http://www.loc.gov/rr/scitech/trs/trschemical_rubber.html",
+   "kaynak_baslik": "Library of Congress, Technical Reports and Standards: Synthetic Rubber Project (archived page)",
+   "durum": "dogru",
+   "not_": "LOC: between December 7, 1941 and the fall of Singapore, all available raw rubber in the Far East, 114,000 tons, was sent to the U.S. (from search snippet; the archived page did not render on fetch). This is the only source found, and the LOC page itself misdates the fall of Singapore as February 3. The figure is from a single source but an authoritative one."
+  },
+  {
+   "id": "i017",
+   "sahne": "s10",
+   "cumle": "The national stockpile peaked at about 634,000 long tons in April 1942.",
+   "alintilar": [
+    "about 634,000",
+    "April 1942"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "The U.S. natural rubber stockpile peaked at about 634,000 long tons in April 1942.",
+   "kaynak": "https://www.cambridge.org/core/product/624C7C8F548C6A1F583A395A7C2BAEC0/core-reader",
+   "kaynak_baslik": "Alexander J. Field, 'The World War II US Rubber Famine', Business History Review 99 (2025)",
+   "durum": "dogru",
+   "not_": "Field: the stockpile rose from 125,800 LT in 1939 to its peak in April 1942 (634,152 LT)."
+  },
+  {
+   "id": "i018",
+   "sahne": "s10",
+   "cumle": "Then the war drew it down, to about 140,000 tons by the end of 1943.",
+   "alintilar": [
+    "about 140,000",
+    "1943"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "The national rubber stockpile was drawn down to about 140,000 long tons by the end of 1943.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-P32_4800-9e92e30522a253276362395c30ab5450/html/GOVPUB-P32_4800-9e92e30522a253276362395c30ab5450.htm",
+   "kaynak_baslik": "War Production Board, War Production in 1944",
+   "durum": "dogru",
+   "not_": "WPB: 'By the beginning of 1944 the stockpile had fallen from its 1942 peak of 633,000 long tons to 140,000 long tons', and to 96,000 by the end of 1944. Field gives the peak as 634,152 LT."
+  },
+  {
+   "id": "i019",
+   "sahne": "s10a",
+   "cumle": "On June 28, 1940, the Reconstruction Finance Corporation created the Rubber Reserve Company with 5 million dollars of capital, at first to buy a reserve of about 150,000 tons.",
+   "alintilar": [
+    "June 28, 1940",
+    "5 million",
+    "about 150,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "The RFC created the Rubber Reserve Company on June 28, 1940, with $5 million capital, initially to buy a reserve of about 150,000 tons.",
+   "kaynak": "https://store.astm.org/stp47884s.html",
+   "kaynak_baslik": "W. R. Hucks (Office of Rubber Reserve, RFC), 'Functions of Rubber Reserve: Past, Present, and Projected', ASTM STP (1947)",
+   "durum": "dogru",
+   "not_": "Hucks: Rubber Reserve Company established June 28, 1940 by the RFC. Capital and tonnage: FRUS 1940 vol. II doc. 367 (https://history.state.gov/historicaldocuments/frus1940v02/d367; seen in search results, fetch returned 403) says the Rubber Reserve and Metals Reserve companies each had $5,000,000 capital and the company would buy a reserve stock of 150,000 tons over a period of months. July 1940 press reports gave a 100,000-150,000 ton range, so 'about 150,000' as the upper target is fine."
+  },
+  {
+   "id": "i020",
+   "sahne": "s10a",
+   "cumle": "Over 1940 and 1941 it contracted for 800,000 tons, but at the end of 1941 only about 503,000 were in the warehouses, with another 100,000 still at sea.",
+   "alintilar": [
+    "1940",
+    "1941",
+    "800,000",
+    "1941",
+    "about 503,000",
+    "100,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "During 1940-41 Rubber Reserve contracted for 800,000 tons, but at the end of 1941 only about 503,000 tons were in storage, with 100,000 more afloat.",
+   "kaynak": "https://store.astm.org/stp47884s.html",
+   "kaynak_baslik": "W. R. Hucks, 'Functions of Rubber Reserve: Past, Present, and Projected', ASTM STP (1947)",
+   "durum": "dogru",
+   "not_": "Hucks: contracted to buy 800,000 long tons of natural rubber in 1940-1941. At end of 1941 the stockpile was 503,000 long tons, with 100,000 long tons additional afloat."
+  },
+  {
+   "id": "i021",
+   "sahne": "s11",
+   "cumle": "Under Jesse Jones, Rubber Reserve would pay no more than 18.5 cents a pound, while the world price sat near 20 cents.",
+   "alintilar": [
+    "more than 18.5",
+    "20"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Under Jesse Jones, Rubber Reserve capped its purchase price at 18.5 cents a pound while the world price was around 20 cents.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, 'The U.S. Rubber Famine during World War II', SCU working paper (2025), fn. 21",
+   "durum": "dogru",
+   "not_": "Field: 'the maximum price the RRC would pay (18.5 cents per pound)'. The BHR version says the world price 'remained at or below 20 cents/pound' before U.S. entry. 'Near 20 cents' is acceptable; 'at or below 20 cents' would be more exact."
+  },
+  {
+   "id": "i022",
+   "sahne": "s11",
+   "cumle": "The economic historian Alexander Field argues that a little more flexibility on price would almost certainly have bought a larger pile by April 1942.",
+   "alintilar": [
+    "April 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Alexander Field argues that more flexibility on the purchase price would almost certainly have produced a larger stockpile by April 1942.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field, n. 21: 'A willingness to offer greater flexibility in the maximum price the RRC would pay (18.5 cents per pound) would almost certainly have resulted in a larger peak stock in April 1942.' Field says 'greater', not 'a little more', but he also notes that Jones feared raising the price 'by even a few cents', so the wording fits."
+  },
+  {
+   "id": "i023",
+   "sahne": "s12",
+   "cumle": "In October 1941 a government rubber warehouse in Fall River, Massachusetts, burned with at least 15,000 tons inside.",
+   "alintilar": [
+    "October 1941",
+    "at least 15,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "In October 1941 a government rubber warehouse in Fall River, Massachusetts, burned with at least 15,000 tons inside.",
+   "kaynak": "https://www.cambridge.org/core/product/624C7C8F548C6A1F583A395A7C2BAEC0/core-reader",
+   "kaynak_baslik": "Alexander J. Field, 'The World War II US Rubber Famine', Business History Review 99 (2025)",
+   "durum": "dogru",
+   "not_": "Field: warehouse burned October 12, 1941. The working paper says 'at least 15,000LT' and the BHR says 'more than 15,000 LT' (citing NYT, Oct 13, 1941). Note for the next sentence: the Jones quote reads 'Good thing we have it insured' in the working paper but 'Good thing we had it insured' in the published BHR version."
+  },
+  {
+   "id": "i024",
+   "sahne": "s13",
+   "cumle": "In 1930 an Army major named Dwight Eisenhower toured rubber experiments in California, Texas and Mexico, and reported that if the sea lanes to Southeast Asia were ever cut, a shortage would rapidly become acute.",
+   "alintilar": [
+    "1930"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In 1930 Army major Dwight Eisenhower toured guayule rubber operations in California, Texas and Mexico and reported that if sea communications to Southeast Asia were cut, a rubber shortage would rapidly become acute.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field: in spring 1930 the Army sent 'an obscure major named Dwight D. Eisenhower to visit IRC operations in California, Texas, and Mexico.' The 1930 report quote: 'Should our sea communications with [Southeast Asia] be cut in an emergency, shortage of rubber in the United States would rapidly become acute' (Holt & Leyerzapf, eds., p. 126)."
+  },
+  {
+   "id": "i025",
+   "sahne": "s13",
+   "cumle": "Twelve years later that report looked like a forecast.",
+   "alintilar": [
+    "Twelve years"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Twelve years after the 1930 report (1942), its warning came true.",
+   "kaynak": "",
+   "kaynak_baslik": "",
+   "durum": "iddia_degil",
+   "not_": "Narrative link. 1930 + 12 = 1942 is arithmetically correct, and the 1930 date is verified in i024."
+  },
+  {
+   "id": "i026",
+   "sahne": "s14",
+   "cumle": "It had lost the rubber, and a pile bought at no more than 18.5 cents a pound could not carry the war alone.",
+   "alintilar": [
+    "more than 18.5"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The rubber stockpile, bought at no more than 18.5 cents a pound, was too small to carry the war by itself.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field: RRC maximum price 18.5 cents a pound; the stockpile peaked at 634,152 LT in April 1942 and 'remained woefully inadequate'. The Baruch report likewise says stocks would be exhausted during 1943 without synthetic rubber."
+  },
+  {
+   "id": "i027",
+   "sahne": "s16",
+   "cumle": "In mid-December 1941 the government stopped tire sales altogether.",
+   "alintilar": [
+    "December 1941"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In mid-December 1941 the government halted sales of new tires.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: 'The government stopped the sale of tires in mid-December 1941'. Victory, Dec 23, 1941 (https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-d5f4cef1f515c638ac797f55d78a1a92/html/GOVPUB-PR32_400-d5f4cef1f515c638ac797f55d78a1a92.htm): on Dec 11 a ban on new tire sales except to buyers with A-3 or higher priority ratings, extended through Jan 4. 'Altogether' slightly overstates it because priority buyers were exempt. Next sentence verified: on Dec 24, 1941 Nelson barred delivery of new cars with more than four new tires (Victory, Dec 30, 1941)."
+  },
+  {
+   "id": "i028",
+   "sahne": "s17",
+   "cumle": "From January 5, 1942, a new tire required a certificate from a local rationing board.",
+   "alintilar": [
+    "January 5, 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "From January 5, 1942, buying a new tire required a certificate from a local rationing board.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: rationing began January 5, 1942. Replacement tires were available only through application to local rationing boards, which issued certificates."
+  },
+  {
+   "id": "i029",
+   "sahne": "s17",
+   "cumle": "By the end of the war about 5,600 local boards were run by more than 100,000 volunteers, deciding whose truck mattered and whose car could wait.",
+   "alintilar": [
+    "about 5,600",
+    "more than 100,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "By war's end about 5,600 local rationing boards were run by more than 100,000 volunteers.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: 'By the end of the war, over 100,000 citizen volunteers were managing the program organized into about 5,600 local boards.'"
+  },
+  {
+   "id": "i030",
+   "sahne": "s18a",
+   "cumle": "Orders issued on January 1, 1942, froze dealers' stocks of new passenger cars, every 1942 model and older ones driven under 1,000 miles.",
+   "alintilar": [
+    "January 1, 1942",
+    "1942",
+    "1,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Orders issued January 1, 1942 froze sales of new passenger cars: all 1942 models and older models driven less than 1,000 miles.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-263bbfa577b5aa92d0d4a90bf17fc253/html/GOVPUB-PR32_5000-263bbfa577b5aa92d0d4a90bf17fc253.htm",
+   "kaynak_baslik": "Victory (OEM official weekly bulletin), Vol. 3 No. 2, January 13, 1942",
+   "durum": "dogru",
+   "not_": "Bulletin: orders issued January 1, 1942 by Donald Nelson (L-2-f) covered all 1942 model passenger cars and trucks regardless of mileage, and earlier models run less than 1,000 miles. Temporary freeze to Jan 15. Next sentence verified: January quota of 204,848 cars, 51 percent below January 1941."
+  },
+  {
+   "id": "i031",
+   "sahne": "s18a",
+   "cumle": "Detroit's quota for January was 204,848 cars, 51 percent below a year earlier.",
+   "alintilar": [
+    "204,848",
+    "51 percent"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The January 1942 passenger-car production quota was 204,848 cars, 51 percent below January 1941 output.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-263bbfa577b5aa92d0d4a90bf17fc253/html/GOVPUB-PR32_5000-263bbfa577b5aa92d0d4a90bf17fc253.htm",
+   "kaynak_baslik": "Victory: Official Weekly Bulletin of the Agencies in the Office for Emergency Management, V. 3, No. 2 (Jan. 13, 1942)",
+   "durum": "dogru",
+   "not_": "The OEM bulletin says manufacturers may produce a maximum of 204,848 cars in January, 51 percent below January 1941 output (Henderson, announced Jan. 5). It was the October 15 quota, restored after a wartime cut so that already-made parts could be used up."
+  },
+  {
+   "id": "i032",
+   "sahne": "s19",
+   "cumle": "Detroit built its last civilian cars of the war in February 1942, and the factories turned to tanks, trucks and aircraft engines.",
+   "alintilar": [
+    "February 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Detroit built its last civilian cars of the war in February 1942, and the plants switched to military production.",
+   "kaynak": "https://www.thehenryford.org/collections/explore/artifact/204093",
+   "kaynak_baslik": "The Henry Ford: Workers Celebrate Last Ford V-8 Car Made for the Duration of World War II, February 10, 1942",
+   "durum": "dogru",
+   "not_": "Ford's last civilian car was built Feb. 10, 1942; other makers stopped in early-to-mid February (Hudson Feb. 5, Packard Feb. 9, Pontiac Feb. 10 per secondary sources). The conversion to tanks, trucks and aircraft engines is general and well documented."
+  },
+  {
+   "id": "i033",
+   "sahne": "s19",
+   "cumle": "New cars already built went into rationing too, from February 1942 until October 1945.",
+   "alintilar": [
+    "February 1942",
+    "October 1945"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "New cars were rationed from February 1942 to October 1945.",
+   "kaynak": "https://govinfo.gov/content/pkg/GOVPUB-PR32_4200-1047d95249033e6e95c00c064115000e/html/GOVPUB-PR32_4200-1047d95249033e6e95c00c064115000e.htm",
+   "kaynak_baslik": "Rationing in World War II (OPA, govinfo)",
+   "durum": "dogru",
+   "not_": "The OPA table gives 'Automobiles ... February 1942-October 1945'. Caveat: 1942-model cars were freed from rationing on July 18, 1945, and sales had been frozen since January 1, 1942."
+  },
+  {
+   "id": "i034",
+   "sahne": "s20",
+   "cumle": "About 88 percent of American households had a car in 1941.",
+   "alintilar": [
+    "About 88 percent",
+    "1941"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "About 88 percent of US households had a car in 1941.",
+   "kaynak": "https://www.nationalww2museum.org/war/articles/automobile-rationing-world-war-ii",
+   "kaynak_baslik": "National WWII Museum: Making Automobiles Last During World War II",
+   "durum": "dogru",
+   "not_": ""
+  },
+  {
+   "id": "i035",
+   "sahne": "s20",
+   "cumle": "By 1945 it was about 73 percent.",
+   "alintilar": [
+    "1945",
+    "about 73 percent"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "By 1945, household car ownership had fallen to about 73 percent.",
+   "kaynak": "https://www.nationalww2museum.org/war/articles/automobile-rationing-world-war-ii",
+   "kaynak_baslik": "National WWII Museum: Making Automobiles Last During World War II",
+   "durum": "dogru",
+   "not_": "The museum says 'around 73 percent'."
+  },
+  {
+   "id": "i036",
+   "sahne": "s21",
+   "cumle": "That is a fall of 15 points in four years, in a country that had built its towns around the automobile.",
+   "alintilar": [
+    "15",
+    "four years"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Household car ownership fell 15 percentage points between 1941 and 1945.",
+   "kaynak": "https://www.nationalww2museum.org/war/articles/automobile-rationing-world-war-ii",
+   "kaynak_baslik": "National WWII Museum: Making Automobiles Last During World War II",
+   "durum": "dogru",
+   "not_": "This is arithmetic from 88% minus 73% over 1941 to 1945. Both figures are approximate ('about'), so the 15 points are approximate too."
+  },
+  {
+   "id": "i037",
+   "sahne": "s21",
+   "cumle": "In June 1942 it asked the public for something stranger.",
+   "alintilar": [
+    "June 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In June 1942 the government asked the public to turn in scrap rubber.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/radio-address-the-scrap-rubber-campaign",
+   "kaynak_baslik": "American Presidency Project - FDR, Radio Address on the Scrap Rubber Campaign, June 12, 1942",
+   "durum": "dogru",
+   "not_": "FDR's June 12, 1942 radio address launched the scrap rubber drive, which ran June 15-30 (NPS: 'the last two weeks of June 1942') and was then extended by about 10 days."
+  },
+  {
+   "id": "i038",
+   "sahne": "s23",
+   "cumle": "On June 12, 1942, Roosevelt went on the radio.",
+   "alintilar": [
+    "June 12, 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Roosevelt gave a radio address on rubber on June 12, 1942.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/radio-address-the-scrap-rubber-campaign",
+   "kaynak_baslik": "American Presidency Project: Radio Address on the Scrap Rubber Campaign, June 12, 1942",
+   "durum": "dogru",
+   "not_": "The opening sentence quoted in the next line matches the transcript word for word."
+  },
+  {
+   "id": "i039",
+   "sahne": "s25",
+   "cumle": "For two weeks, from June 15 to June 30, anyone could bring old rubber to a filling station.",
+   "alintilar": [
+    "two weeks",
+    "June 15",
+    "June 30"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "The scrap rubber drive ran for two weeks, June 15 to June 30, 1942, with filling stations as collection points.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/radio-address-the-scrap-rubber-campaign",
+   "kaynak_baslik": "American Presidency Project: Radio Address on the Scrap Rubber Campaign, June 12, 1942",
+   "durum": "dogru",
+   "not_": "FDR: 'the two-weeks period ... from 12:01 A.M., June 15, to 12:00 midnight, June 30'; filling stations would pay 'the standard rate of a penny a pound'. Note: the drive was later extended by about ten days (a Commercial & Financial Chronicle headline of July 2, 1942: 'FDR Extends Scrap Rubber Drive'). The sentence describes the plan, so it is not wrong."
+  },
+  {
+   "id": "i040",
+   "sahne": "s27",
+   "cumle": "Near the end of the drive Ickes reported 334,293 tons.",
+   "alintilar": [
+    "334,293"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Near the end of the scrap rubber drive, Ickes reported collections of 334,293 tons.",
+   "kaynak": "https://content.time.com/time/magazine/article/0,9171,884515,00.html",
+   "kaynak_baslik": "Time magazine, 1942 (article on the rubber drive)",
+   "durum": "dogru",
+   "not_": "Time: Ickes told Roosevelt that collections to date totaled 334,293 tons, 'with four days to go.' The text was seen in search-result excerpts; fetching the page directly returned 404, so the article date is unconfirmed."
+  },
+  {
+   "id": "i041",
+   "sahne": "s27",
+   "cumle": "That came to only 5.07 pounds per person, and Time magazine reported that he saw the result as a disappointment.",
+   "alintilar": [
+    "5.07 pounds"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The 334,293 tons came to only 5.07 pounds per person, and Time reported that Ickes saw the drive as a disappointment.",
+   "kaynak": "https://content.time.com/time/magazine/article/0,9171,884515,00.html",
+   "kaynak_baslik": "Time magazine, 1942 (article on the rubber drive)",
+   "durum": "dogru",
+   "not_": "Time: 'Harold Ickes made no bones about it: the Administration's rubber drive was a disappointing failure', and 'only 5.07 lb. for each of 131,669,000 U.S. patriots'. As with i040, this was verified from search excerpts only; the page returned 404."
+  },
+  {
+   "id": "i042",
+   "sahne": "s27a",
+   "cumle": "Ickes's figure came four days before the end.",
+   "alintilar": [
+    "four days"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Ickes's figure was reported four days before the drive ended.",
+   "kaynak": "https://content.time.com/time/magazine/article/0,9171,884515,00.html",
+   "kaynak_baslik": "TIME magazine, 1942 (rubber drive article)",
+   "durum": "dogru",
+   "not_": "TIME: 'with just four days to go'. The end date meant was probably the extended deadline (early July), not June 30."
+  },
+  {
+   "id": "i043",
+   "sahne": "s27a",
+   "cumle": "A presidential committee later gave about 400,000 tons in one place and a reported 450,000 in another, and warned that double reporting had inflated the totals.",
+   "alintilar": [
+    "about 400,000",
+    "450,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The Baruch Rubber Survey Committee report gives about 400,000 tons of collected scrap in one place and a reported 450,000 tons in another, and warns that double reporting inflated the totals.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee (Baruch report), September 10, 1942",
+   "durum": "dogru",
+   "not_": "First part of the report: 'About 400,000 tons of scrap rubber were collected in the drive inaugurated by the President last June.' Section 11: 'A reported 450,000 tons of scrap rubber were collected...' It also says the actual amount is considerably below that figure because collections were reported more than once. The yield of about 300,000 tons of reclaim in the next sentence also matches the report."
+  },
+  {
+   "id": "i044",
+   "sahne": "s27a",
+   "cumle": "Whatever the total, that committee expected it to yield only about 300,000 tons of reclaimed rubber.",
+   "alintilar": [
+    "about 300,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The committee expected the scrap collected to yield only about 300,000 tons of reclaimed rubber.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee (Baruch report), September 10, 1942",
+   "durum": "dogru",
+   "not_": "Digest: 'This gathered scrap will yield about 300,000 tons of reclaimed rubber.' Full report: 'Probably only about 300,000 tons of reclaimed will be netted.'"
+  },
+  {
+   "id": "i045",
+   "sahne": "s29",
+   "cumle": "It could not buy the one thing an army needed, which was new rubber, in hundreds of thousands of tons, every year.",
+   "alintilar": [
+    "hundreds of",
+    "thousands of"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Military needs called for hundreds of thousands of tons of new rubber per year.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, Sept. 10, 1942",
+   "durum": "dogru",
+   "not_": "Baruch: military and essential demand of 842,000 tons for July 1942 to Jan 1944 (18 months), about 560,000 tons a year. 'Hundreds of thousands' fits."
+  },
+  {
+   "id": "i046",
+   "sahne": "s31",
+   "cumle": "Henry Ford had bet on it since the late 1920s, clearing jungle along the Tapajós River for a company town called Fordlândia.",
+   "alintilar": [
+    "1920s"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Henry Ford had invested in rubber since the late 1920s, building Fordlândia on the Tapajós River.",
+   "kaynak": "https://ophelia.sdsu.edu:8443/henryford_org/03-23-2014/research/rubberPlantations.aspx.html",
+   "kaynak_baslik": "The Henry Ford: Ford Rubber Plantations in Brazil (archived copy of henryford.org research page)",
+   "durum": "dogru",
+   "not_": "Land concession along the Tapajós in 1927; the expedition left in August 1928. Wikipedia also gives 1928 as the founding year."
+  },
+  {
+   "id": "i047",
+   "sahne": "s32",
+   "cumle": "Ford put about 20 million dollars into his Brazilian plantations.",
+   "alintilar": [
+    "about 20 million"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Ford invested about 20 million dollars in his Brazilian plantations.",
+   "kaynak": "https://ophelia.sdsu.edu:8443/henryford_org/03-23-2014/research/rubberPlantations.aspx.html",
+   "kaynak_baslik": "The Henry Ford: Ford Rubber Plantations in Brazil (archived copy)",
+   "durum": "dogru",
+   "not_": "'the total investment had been 20 million dollars' (Quick Facts). Wikipedia/NYT describe the 1945 sale as a 'loss of over US$20 million'."
+  },
+  {
+   "id": "i048",
+   "sahne": "s32",
+   "cumle": "Pests and disease ruined the trees, and when the land was sold back to Brazil in 1945 he recovered only about 250,000 dollars.",
+   "alintilar": [
+    "1945",
+    "about 250,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Pests and disease ruined Ford's Brazilian rubber trees, and when the land was sold back to Brazil in 1945 Ford recovered only about 250,000 dollars.",
+   "kaynak": "https://www.aljazeera.com/features/longform/2024/2/27/brazils-fordlandia-tracing-the-roots-of-amazon-deforestation",
+   "kaynak_baslik": "Al Jazeera - Brazil's Fordlandia: Tracing the roots of Amazon deforestation (2024)",
+   "durum": "dogru",
+   "not_": "Al Jazeera and Deseret give $244,200; other outlets give $250,000, so 'about 250,000' is fine. Seen in search-result excerpts. Field (SCU paper) gives the 1945 sale, a loss of about $20 million, and leaf blight (Microcyclus ulei); Wikipedia (citing The Henry Ford) lists blight, ants, lace bugs and other pests. Henry Ford II sold the land (the Ford company); in the script 'he' refers to Ford, which is acceptable in context."
+  },
+  {
+   "id": "i049",
+   "sahne": "s33",
+   "cumle": "With American money, Brazil recruited tens of thousands of workers to tap rubber deep in the forest.",
+   "alintilar": [
+    "thousands of"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "With American funding, Brazil recruited tens of thousands of workers to tap wild rubber in the Amazon.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field, n. 42 (citing Neeleman & Neeleman, Rubber Soldiers): 'the 50,000 recruited to increase the wild rubber harvest'. Field also describes the 1942 US purchase agreements with Latin American governments."
+  },
+  {
+   "id": "i050",
+   "sahne": "s33",
+   "cumle": "Wartime forecasts ran from about 50,000 to 120,000 tons a year.",
+   "alintilar": [
+    "about 50,000",
+    "120,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Wartime forecasts of Latin American / Western Hemisphere wild rubber output ranged from about 50,000 to 120,000 tons a year.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (2025), pp. 13-14 and fn. 36",
+   "durum": "dogru",
+   "not_": "Field cites Whaley (1944): about 50,000 LT potential wild hevea yield; Caldwell: 100,000 LT; earlier confident predictions: 75,000-100,000 LT for 1942, 60,000 LT for 1943 and 120,000 LT for 1944. The low end (50,000) is Whaley's potential-yield estimate, not an official delivery forecast; the official predictions alone ran 60,000-120,000. Units are long tons. The range is defensible."
+  },
+  {
+   "id": "i051",
+   "sahne": "s33",
+   "cumle": "Actual deliveries from all of Latin America were about 26,000 tons in 1943 and about 33,000 in 1944, a small fraction of one year's American use.",
+   "alintilar": [
+    "about 26,000",
+    "1943",
+    "about 33,000",
+    "1944"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Rubber deliveries from all of Latin America were about 26,000 tons in 1943 and about 33,000 tons in 1944, a small fraction of annual US consumption.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (2025), p. 14",
+   "durum": "dogru",
+   "not_": "Field: Latin America provided 26,200 LT in 1943 (5.4 percent of US consumption of 488,535 LT) and 32,800 LT in 1944 (4.6 percent of 710,783 LT). Long tons."
+  },
+  {
+   "id": "i052",
+   "sahne": "s34",
+   "cumle": "The Emergency Rubber Act of March 5, 1942, gave the Forest Service a crash program run from Salinas, California, with about 1,000 scientists, and Congress later raised the acreage it could plant to 500,000.",
+   "alintilar": [
+    "March 5, 1942",
+    "about 1,000",
+    "500,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "The Emergency Rubber Act of March 5, 1942 started a guayule program run from Salinas with about 1,000 scientists, and Congress later raised the plantable acreage to 500,000.",
+   "kaynak": "https://www.law.cornell.edu/uscode/text/7/171",
+   "kaynak_baslik": "7 U.S. Code § 171 (LII, Cornell): Mar. 5, 1942, ch. 140; Oct. 20, 1942 amendment",
+   "durum": "dogru",
+   "not_": "Source credit: Mar. 5, 1942, ch. 140, 56 Stat. 126. The Oct. 20, 1942 act 'increased acreage from 75,000 to 500,000'. Salinas and 'about 1,000' specialists: Science History Institute, Distillations (https://www.sciencehistory.org/stories/magazine/behind-the-barbed-wire-of-manzanar-guayule-and-the-search-for-natural-rubber/). The act authorized the Secretary of Agriculture, who gave the project to the Forest Service (OAC finding aid). Note: the 1,000 includes many disciplines (chemists, agronomists, foresters, engineers)."
+  },
+  {
+   "id": "i053",
+   "sahne": "s36",
+   "cumle": "Even a Soviet dandelion, kok-saghyz, got a trial: Soviet seed arrived in 1942, and test plots were planted across the country.",
+   "alintilar": [
+    "1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The US obtained Soviet kok-saghyz (Russian dandelion) seed in 1942 and planted test plots across the country.",
+   "kaynak": "https://www.sciencenews.org/?p=14757",
+   "kaynak_baslik": "Science News - On the Rebound (August 2013)",
+   "durum": "dogru",
+   "not_": "Science News: 'The U.S. government negotiated in 1942 with the Soviet Union for kok-saghyz seeds'; 'planting test plots in 41 U.S. states and Canada.' The UVM special collections blog says USDA ran field-scale work 1942-1944 at 23 test sites. A USDA GRIN accession record seen in search results lists kok-saghyz seed received in 1942 from a Soviet donor, but the page could not be opened (certificate error). Site counts differ by definition, but 'across the country' holds."
+  },
+  {
+   "id": "i054",
+   "sahne": "s36",
+   "cumle": "By the end of the war the guayule program had produced just over 3 million pounds of rubber.",
+   "alintilar": [
+    "just over 3 million"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The wartime guayule program produced just over 3 million pounds of rubber.",
+   "kaynak": "https://sbar.arizona.edu/sites/default/files/guayule_history_fact_sheet_final.pdf",
+   "kaynak_baslik": "University of Arizona SBAR, History of Guayule fact sheet",
+   "durum": "dogru",
+   "not_": "Tur 1 denetçisinin doğruladığı cümle; yalnız 'project' → 'program' (çift okunuş) değişti."
+  },
+  {
+   "id": "i055",
+   "sahne": "s38",
+   "cumle": "On August 6, 1942, Roosevelt vetoed it, and the same day asked Bernard Baruch to investigate the whole program.",
+   "alintilar": [
+    "August 6, 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "On August 6, 1942, Roosevelt vetoed the grain-alcohol rubber bill and the same day asked Baruch to survey the rubber program.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/letter-bernard-m-baruch-requesting-survey-the-rubber-situation",
+   "kaynak_baslik": "American Presidency Project: Letter to Bernard M. Baruch Requesting a Survey of the Rubber Situation, Aug. 6, 1942",
+   "durum": "dogru",
+   "not_": "Letter dated Aug. 6, 1942: 'I have just vetoed the bill passed by the Congress setting up a new agency'. The bill was S. 2600 (Rubber Supply Agency, rubber from alcohol from agricultural products)."
+  },
+  {
+   "id": "i056",
+   "sahne": "s39",
+   "cumle": "Baruch, the financier who had run war production in 1918, was given two university presidents to serve with him, James Conant of Harvard and Karl Compton of MIT.",
+   "alintilar": [
+    "1918"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Baruch, who headed war production (War Industries Board) in 1918, served on the 1942 rubber committee with Harvard president James Conant and MIT president Karl Compton.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, September 10, 1942 (govinfo)",
+   "durum": "dogru",
+   "not_": "Report: 'B. M. Baruch, Chairman, Dr. J. B. Conant, President of Harvard University, Dr. Karl T. Compton, President of Massachusetts Institute of Technology'. 1918: Wilson's letter of March 4, 1918 asking Baruch to chair the War Industries Board, https://www.presidency.ucsb.edu/documents/letter-bernard-m-baruch-requesting-acceptance-nomination-chair-the-war-industries-board (seen in search results; Britannica bio also says he chaired the WIB in 1918)."
+  },
+  {
+   "id": "i057",
+   "sahne": "s39",
+   "cumle": "They had five weeks.",
+   "alintilar": [
+    "five weeks"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The committee had about five weeks (Aug. 6 to Sept. 10, 1942).",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, Sept. 10, 1942",
+   "durum": "dogru",
+   "not_": "The committee was appointed Aug. 6 and the report is dated Sept. 10: 35 days, exactly five weeks."
+  },
+  {
+   "id": "i058",
+   "sahne": "s40",
+   "cumle": "Their report reached Congress on September 10, 1942, and the first page softened nothing.",
+   "alintilar": [
+    "September 10, 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The report went to Congress on September 10, 1942 and warned of military and civilian collapse.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, Sept. 10, 1942",
+   "durum": "dogru",
+   "not_": "FDR's message 'To the Congress of the United States' sending the digest and report is dated 'The White House, September 10, 1942'. The committee's letter to the President is also dated Sept. 10. The 'military and a civilian collapse' sentence is in the report."
+  },
+  {
+   "id": "i059",
+   "sahne": "s42",
+   "cumle": "Stocks on July 1, 1942: 578,000 tons.",
+   "alintilar": [
+    "July 1, 1942",
+    "578,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Crude rubber stocks on July 1, 1942 were 578,000 tons.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, Sept. 10, 1942",
+   "durum": "dogru",
+   "not_": "The report's figures are in long tons."
+  },
+  {
+   "id": "i060",
+   "sahne": "s42",
+   "cumle": "Imports expected before 1944: just 53,000.",
+   "alintilar": [
+    "1944",
+    "53,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Imports expected before January 1, 1944 were 53,000 tons.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, Sept. 10, 1942",
+   "durum": "dogru",
+   "not_": "'Estimated imports July 1, 1942, to Jan. 1, 1944: 53,000 tons'."
+  },
+  {
+   "id": "i061",
+   "sahne": "s42",
+   "cumle": "Military and essential demand over the same months: 842,000.",
+   "alintilar": [
+    "842,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Military and other essential demand over the same period was 842,000 tons.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, Sept. 10, 1942",
+   "durum": "dogru",
+   "not_": "842,000 tons with no allowance for passenger-car tires. The deficit of 211,000 tons in the next sentence is also confirmed (631,000 total supply vs 842,000)."
+  },
+  {
+   "id": "i062",
+   "sahne": "s42",
+   "cumle": "The gap, 211,000 tons, had to come from factories that did not yet exist.",
+   "alintilar": [
+    "211,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The Baruch committee calculated a 211,000-ton deficit (demand 842,000 vs. stock + 53,000 imports) that had to be met by synthetic production before 1944.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, September 10, 1942 (GPO)",
+   "durum": "dogru",
+   "not_": "Report table: imports 53,000 t, military/essential demand July 1942-Jan 1944 842,000 t, 'deficit that must be met by production of synthetic rubber' 211,000 t. Note the deficit is net of a 578,000-ton stockpile."
+  },
+  {
+   "id": "i063",
+   "sahne": "s44",
+   "cumle": "On September 17 an executive order created a Rubber Director with power over other agencies.",
+   "alintilar": [
+    "September 17"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "An executive order of September 17, 1942 created a Rubber Director with authority over other agencies.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/executive-order-9246-providing-for-the-coordination-and-control-the-rubber-program",
+   "kaynak_baslik": "Executive Order 9246, Providing for the Coordination and Control of the Rubber Program (American Presidency Project)",
+   "durum": "dogru",
+   "not_": "EO 9246 is dated September 17, 1942. It created the Rubber Director inside the WPB, with authority over agencies such as the Rubber Reserve Company and the Petroleum Coordinator's rubber work. That Jeffers held the post is confirmed by OWI Victory bulletin V.3 No.39 (Sept 29, 1942)."
+  },
+  {
+   "id": "i064",
+   "sahne": "s43",
+   "cumle": "Nationwide gasoline rationing was ordered on September 25. The speed limit dropped to 35 miles an hour on October 1. And on December 1, the rationing reached every state.",
+   "alintilar": [
+    "September 25",
+    "35 miles",
+    "October 1",
+    "December 1"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Nationwide gasoline rationing was ordered on September 25, 1942; a 35 mph speed limit took effect October 1; nationwide rationing began December 1, 1942.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-fb0c66da6deb20336a278fe7feec9070/html/GOVPUB-PR32_5000-fb0c66da6deb20336a278fe7feec9070.htm",
+   "kaynak_baslik": "Victory: Official Weekly Bulletin of the OWI, V.3 No.39 (September 29, 1942)",
+   "durum": "dogru",
+   "not_": "Bulletin: nationwide gasoline rationing 'was ordered September 25 by Rubber Director William M. Jeffers'; ODT ordered the 35 mph limit 'effective October 1' (governors were asked to put it into effect, so enforcement came from the states). December 1 start: Field 2025 working paper timeline ('effective 1 December'), https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf; NPS says only 'December of 1942'."
+  },
+  {
+   "id": "i065",
+   "sahne": "s43a",
+   "cumle": "War workers got a “B”, about 8 to 10 gallons.",
+   "alintilar": [
+    "about 8",
+    "10"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The B sticker (for war workers/long commuters) allowed about 8 to 10 gallons a week.",
+   "kaynak": "https://home.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "Rationing of Non-Food Items on the World War II Home Front (National Park Service)",
+   "durum": "dogru",
+   "not_": "NPS: B stickers 'allowed 8-10 gallons per week for those who commuted long distances to work'. Other sources give 'up to 8 gallons'. B was actually mileage-based (occupational driving up to 470 mi/month), so the gallon figure is an average; 'about' is appropriate."
+  },
+  {
+   "id": "i066",
+   "sahne": "s43a",
+   "cumle": "In early October officials announced that obeying the 35-mile limit would become a basic requirement for both the gasoline and the tire ration.",
+   "alintilar": [
+    "35"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "In early October 1942 officials announced that obeying the 35 mph limit would be a basic requirement for both gasoline and tire rations.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-a79143496e2bf11111b1cc5a208086f3/html/GOVPUB-PR32_5000-a79143496e2bf11111b1cc5a208086f3.htm",
+   "kaynak_baslik": "Victory: Official Weekly Bulletin of the OWI, V.3 No.40 (October 6, 1942)",
+   "durum": "dogru",
+   "not_": "Bulletin: 'Observance of a 35-mile-per-hour maximum speed limit will be a basic requirement in both gasoline and tire ration allowances.' The same issue reports men's rubber boots rationed from Sept 29 / Oct 5."
+  },
+  {
+   "id": "i067",
+   "sahne": "s46",
+   "cumle": "The basic “A” sticker on a family windshield allowed enough gasoline for 2,880 miles a year.",
+   "alintilar": [
+    "2,880"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The basic A ration gave enough gasoline for 2,880 miles a year.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5000-a79143496e2bf11111b1cc5a208086f3/html/GOVPUB-PR32_5000-a79143496e2bf11111b1cc5a208086f3.htm",
+   "kaynak_baslik": "Victory (OWI weekly bulletin), October 6, 1942",
+   "durum": "dogru",
+   "not_": "Bulletin: 'basic A-book allowance of enough gas for 2,880 miles of family necessary and occupational use for a year' (= 240 miles/month). | Birincil kaynakta birebir: 'enough gas for 2,880 miles of family necessary and occupational use for a year' (elle doğrulandı 2026-11-18)."
+  },
+  {
+   "id": "i068",
+   "sahne": "s46",
+   "cumle": "The committee had estimated that the average car covered about 6,700 miles a year, and wanted it cut to 5,000.",
+   "alintilar": [
+    "about 6,700",
+    "5,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The Baruch committee estimated average car mileage at about 6,700 miles a year and wanted it held to 5,000.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, September 10, 1942 (GPO)",
+   "durum": "dogru",
+   "not_": "'That the annual average mileage per car now estimated as 6,700 miles be held down to 5,000, a reduction of 25 percent.'"
+  },
+  {
+   "id": "i069",
+   "sahne": "s49",
+   "cumle": "It was made by joining two chemicals, butadiene and styrene, into long chains, and in December 1941 the government planned to make 120,000 tons of it a year.",
+   "alintilar": [
+    "December 1941",
+    "120,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "GR-S was made by copolymerizing butadiene and styrene, and in December 1941 the government planned 120,000 tons a year.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-6869e95d140d58f26bf8052358d66716/pdf/GOVPUB-PR32_400-6869e95d140d58f26bf8052358d66716.pdf",
+   "kaynak_baslik": "Victory (formerly Defense), OEM weekly bulletin, V.2 No.52 (December 30, 1941)",
+   "durum": "dogru",
+   "not_": "On December 23, 1941 SPAB approved tripling the program to 'an annual production of 120,000 tons of synthetic rubber' (Jesse Jones's plan; capacity then under construction was 40,000 tons). The bulletin says 'synthetic rubber', not specifically Buna-S/GR-S, but Buna-S was the program's general-purpose rubber. Butadiene + styrene = GR-S per PSLC."
+  },
+  {
+   "id": "i070",
+   "sahne": "s49a",
+   "cumle": "In 1940 Waldo Semon of B.F. Goodrich had announced Ameripol, a synthetic rubber for tires, blended with natural rubber.",
+   "alintilar": [
+    "1940"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In 1940 Waldo Semon of B.F. Goodrich announced Ameripol, a synthetic rubber for tires used blended with natural rubber.",
+   "kaynak": "https://snaccooperative.org/ark:/99166/w6kr3bs8",
+   "kaynak_baslik": "Semon, Waldo Lonsbury, 1898- (SNAC archival record)",
+   "durum": "dogru",
+   "not_": "'In 1940 Dr. Semon announced the successful testing of a new synthetic rubber to be used with natural rubber for tires called Ameripol.' TIME (1940) also reports Goodrich's 'Liberty Rubber'/Ameripol tires."
+  },
+  {
+   "id": "i071",
+   "sahne": "s50",
+   "cumle": "The Baruch Committee raised the target to roughly 1,100,000 tons of all synthetics.",
+   "alintilar": [
+    "roughly 1,100,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The Baruch committee raised the target to roughly 1,100,000 tons of all synthetics.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, September 10, 1942 (GPO)",
+   "durum": "dogru",
+   "not_": "'the present program must be expanded to roughly 1,100,000 tons of all synthetics' (Buna S 845,000; Neoprene 69,000; Thiokol 60,000; Butyl 132,000)."
+  },
+  {
+   "id": "i072",
+   "sahne": "s50",
+   "cumle": "To reach it, the government built 51 plants and handed them to private companies to run, among them Goodyear, Firestone, U.S. Rubber, B.F. Goodrich and Standard Oil of New Jersey.",
+   "alintilar": [
+    "51"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The government built 51 synthetic rubber plants and had private companies run them, among them Goodyear, Firestone, U.S. Rubber, B.F. Goodrich and Standard Oil of New Jersey.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (SCU working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field: 'the 51 plants comprising the synthetic rubber program ($700M)'. Solo 1959 (ipmall PDF, p. ~21): plants 'wholly financed and owned by the Government through the Defense Plants Corporation' and 'operated by those private companies on a cost-plus-fee basis'; operators listed as Standard Oil (New Jersey), Firestone, United States Rubber, Goodyear, Goodrich, among others."
+  },
+  {
+   "id": "i073",
+   "sahne": "s50a",
+   "cumle": "The committee also ordered alcohol plants for 100 million gallons a year and 100,000 tons of what it called “quick butadiene”: plants built fast, from whatever equipment could be found.",
+   "alintilar": [
+    "100 million",
+    "100,000"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The Baruch committee ordered alcohol plants for 100 million gallons a year and 100,000 tons of 'quick butadiene' from quickly converted existing equipment.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, September 10, 1942 (GPO)",
+   "durum": "dogru",
+   "not_": "Report: 'immediate erection of alcohol plants to produce 100 million gallons per year' and a refinery-conversion program of 100,000 short tons of butadiene a year, 'more commonly known as quick butadiene'. Technically the committee recommended; WPB/the Rubber Director ordered."
+  },
+  {
+   "id": "i074",
+   "sahne": "s51",
+   "cumle": "The first shipment of Buna-S left a West Virginia town actually named Institute, on March 31, 1943.",
+   "alintilar": [
+    "March 31, 1943"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The first Buna-S shipment left Institute, West Virginia, on March 31, 1943.",
+   "kaynak": "https://wvpublic.org/story/radio/march-31-1943-the-first-buna-s-synthetic-rubber-shipped-at-institute/",
+   "kaynak_baslik": "March 31, 1943: The First Buna-S Synthetic Rubber Shipped at Institute (West Virginia Public Broadcasting, This Week in WV History)",
+   "durum": "dogru",
+   "not_": "Page: on March 31, 1943 'the first Buna-S synthetic rubber was shipped from Union Carbide's plant at Institute'. e-WV (wvencyclopedia.org) gives the same date in search results."
+  },
+  {
+   "id": "i075",
+   "sahne": "s52",
+   "cumle": "3,721 tons in 1942.",
+   "alintilar": [
+    "3,721",
+    "1942"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "US GR-S output was 3,721 tons in 1942.",
+   "kaynak": "https://pslc.ws/macrog/exp/rubber/synth/asrrp.htm",
+   "kaynak_baslik": "The American Synthetic Rubber Research Program (Polymer Science Learning Center / Chemical Heritage Foundation)",
+   "durum": "dogru",
+   "not_": "'In 1942, 3,721 tons of GR-S are produced'. ICIS gives 3,271 long tons, probably a digit swap in one of the two; the figure is for GR-S only, not all synthetics."
+  },
+  {
+   "id": "i076",
+   "sahne": "s52",
+   "cumle": "182,259 in 1943.",
+   "alintilar": [
+    "182,259",
+    "1943"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "US GR-S output was 182,259 tons in 1943.",
+   "kaynak": "https://pslc.ws/macrog/exp/rubber/synth/asrrp.htm",
+   "kaynak_baslik": "The American Synthetic Rubber Research Program (Polymer Science Learning Center / Chemical Heritage Foundation)",
+   "durum": "dogru",
+   "not_": "'...that increases to 182,259 tons in 1943.' GR-S only."
+  },
+  {
+   "id": "i077",
+   "sahne": "s52",
+   "cumle": "670,268 in 1944.",
+   "alintilar": [
+    "670,268",
+    "1944"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "US GR-S output was 670,268 tons in 1944.",
+   "kaynak": "https://pslc.ws/macrog/exp/rubber/synth/asrrp.htm",
+   "kaynak_baslik": "The American Synthetic Rubber Research Program (Polymer Science Learning Center / Chemical Heritage Foundation)",
+   "durum": "dogru",
+   "not_": "'In 1944 ... production triples to 670,268 tons'. GR-S only."
+  },
+  {
+   "id": "i078",
+   "sahne": "s52",
+   "cumle": "And 756,042 tons in 1945, nearly everything the country had used before the war.",
+   "alintilar": [
+    "756,042",
+    "1945"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "GR-S output reached 756,042 tons in 1945, nearly the country's pre-war rubber consumption.",
+   "kaynak": "https://pslc.ws/macrog/exp/rubber/synth/asrrp.htm",
+   "kaynak_baslik": "The American Synthetic Rubber Research Program (Polymer Science Learning Center / Chemical Heritage Foundation)",
+   "durum": "dogru",
+   "not_": "1945 = 756,042 tons (PSLC). Pre-war comparison: Field (2025) gives total US consumption of 781,258 long tons in 1941, so 'nearly everything' holds (~97%)."
+  },
+  {
+   "id": "i079",
+   "sahne": "s52a",
+   "cumle": "By the end of the war American plants had made about 3 billion pounds of synthetic rubber.",
+   "alintilar": [
+    "about 3 billion"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "By war's end US plants had made about 3 billion pounds of synthetic rubber.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, 'The World War II U.S. Rubber Famine', Santa Clara University working paper, May 2025",
+   "durum": "dogru",
+   "not_": "'The synthetic rubber program produced approximately three billion pounds (1.34 million LT) of synthetic during the war' (citing Jesse Jones, Fifty Billion Dollars, p. 401)."
+  },
+  {
+   "id": "i080",
+   "sahne": "s52a",
+   "cumle": "Institute alone turned out 131,000 tons of butadiene in 1944.",
+   "alintilar": [
+    "131,000",
+    "1944"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "The Institute plant produced 131,000 tons of butadiene in 1944.",
+   "kaynak": "https://www.wvencyclopedia.org/entries/644",
+   "kaynak_baslik": "Synthetic Rubber - e-WV: The West Virginia Encyclopedia",
+   "durum": "dogru",
+   "not_": "'In 1944, Institute produced 131,000 tons of butadiene.' Consistent with an 80,000-t rated plant running at ~164% of capacity (Carbide report)."
+  },
+  {
+   "id": "i081",
+   "sahne": "s53",
+   "cumle": "In 1929 Standard Oil of New Jersey and the German chemical giant IG Farben signed agreements to divide their fields and share patents.",
+   "alintilar": [
+    "1929"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In 1929 Standard Oil of New Jersey and IG Farben signed agreements dividing their fields of business and sharing patents/processes.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "R. A. Solo, Synthetic Rubber: A Case Study in Technological Development under Government Direction (Senate Judiciary Subcommittee Study No. 18, 1959)",
+   "durum": "dogru",
+   "not_": "Solo pp. 2-3: a series of agreements, 'the most important being signed in 1927 and 1929', set up the Standard-I.G. patent licensing company and Jasco, plus the 'so-called division of fields agreement' (each stays in its own line of business, oil vs chemicals). 1927 was also part of the deal; '1929' is accurate for the division-of-fields agreement."
+  },
+  {
+   "id": "i082",
+   "sahne": "s53",
+   "cumle": "Standard handed the German firm 546,011 of its own shares, worth tens of millions of dollars.",
+   "alintilar": [
+    "546,011",
+    "millions of"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Standard transferred 546,011 of its own shares to IG Farben, worth tens of millions of dollars.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "R. A. Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo p. 3: Standard 'transferred to I. G. 546,011 shares ($65 million worth) of Standard stock'. 'Tens of millions' is consistent with $65 million."
+  },
+  {
+   "id": "i083",
+   "sahne": "s54",
+   "cumle": "In 1942 the Justice Department's antitrust chief, Thurman Arnold, went after the arrangements in court.",
+   "alintilar": [
+    "1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In 1942 Thurman Arnold, head of the Justice Department's Antitrust Division, attacked the Standard-IG arrangements in court.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Robert A. Solo, Synthetic Rubber: A Case Study ..., Senate Judiciary Committee Study No. 18 (1959)",
+   "durum": "dogru",
+   "not_": "Solo: the arrangements 'were attacked by the Antitrust Division of the Department of Justice under Thurman Arnold, not only in the courts (in an antitrust suit that ended in the consent decree of March 25, 1942)' but also before Congress."
+  },
+  {
+   "id": "i084",
+   "sahne": "s54",
+   "cumle": "Standard pleaded no contest, and the case closed with a consent decree on March 25, 1942.",
+   "alintilar": [
+    "March 25, 1942"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Standard pleaded no contest and the case ended in a consent decree on March 25, 1942.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Robert A. Solo, Synthetic Rubber: A Case Study ..., Senate Judiciary Committee Study No. 18 (1959)",
+   "durum": "dogru",
+   "not_": "Solo gives the date March 25, 1942. The GPO Monthly Catalog lists a consent decree entered Mar. 25, 1942 by the District Court for New Jersey in U.S. v. Standard Oil Co. (N.J.) (mocat.library.unt.edu/catalog/568-ch656, seen only in search results). The nolo contendere plea to the criminal information is described in a law-review article (core.ac.uk/download/62557855.pdf, search snippet only)."
+  },
+  {
+   "id": "i085",
+   "sahne": "s56",
+   "cumle": "In September 1941 Rubber Reserve ordered Standard to stop engineering a government butadiene plant at Baton Rouge.",
+   "alintilar": [
+    "September 1941"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In September 1941 Rubber Reserve ordered Standard to stop engineering a government butadiene plant at Baton Rouge.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (SCU working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field footnote 51: 'In September 1941, Rubber Reserve (in other words, Jones) ordered Standard Oil to stop engineering work on a planned government funded butadiene plant in Baton Rouge'; Standard continued at its own expense (Farish testimony, Senate hearings p. 4465). Timeline gives the date as 16 Sep 1941, via Stanley Crossland at the RFC."
+  },
+  {
+   "id": "i086",
+   "sahne": "s56a",
+   "cumle": "Standard had also pooled its Buna patents with the rest of the industry on December 19, 1941.",
+   "alintilar": [
+    "December 19, 1941"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "On December 19, 1941 Standard pooled its Buna patents with the rest of the industry.",
+   "kaynak": "https://time.com/archive/6770706/he-meant-the-end-of-1943/",
+   "kaynak_baslik": "TIME, \"He Meant the End of 1943\" (March 2, 1942)",
+   "durum": "dogru",
+   "not_": "TIME: 'on Dec. 19 all U.S. owners pooled their patents in Rubber Reserve Co.', Standard Oil (N.J.) and its Buna patents included. Solo 1959 cites the 'Agreement on Exchange and Use of Technical Information of December 19, 1941'."
+  },
+  {
+   "id": "i087",
+   "sahne": "s59",
+   "cumle": "In 1943, its first big year, it mostly was not.",
+   "alintilar": [
+    "1943"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In 1943, the first big year of synthetic rubber, most butadiene did not come from oil.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Robert A. Solo, Synthetic Rubber: A Case Study ..., Senate Judiciary Committee Study No. 18 (1959)",
+   "durum": "dogru",
+   "not_": "Solo's table: 1943 butadiene 129,685 short tons from alcohol out of 157,435 total."
+  },
+  {
+   "id": "i088",
+   "sahne": "s59",
+   "cumle": "About 83 percent of the butadiene for Buna-S came from alcohol, much of it distilled from grain, the route the farm bloc had pushed in a bill the President vetoed.",
+   "alintilar": [
+    "About 83 percent"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "About 83 percent of the butadiene for Buna-S in 1943 came from alcohol, much of it from grain, the route the farm bloc had pushed in a bill the President vetoed.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "R. A. Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: 'it was alcohol-butadiene that carried the Buna S program (83 percent) during the year of the expected crisis, 1943'. Grain: TIME 'Science: Chemurgy: 1943' (Apr 12, 1943), https://time.com/archive/6604984/science-chemurgy-1943/: with molasses imports cut off, 'corn is the major source'. Veto: Field 2025, Roosevelt vetoed the Rubber Supply Act on 6 Aug 1942. A Union Carbide ad gives 'over 75 percent' (company source); Solo's 83% is preferred."
+  },
+  {
+   "id": "i089",
+   "sahne": "s60",
+   "cumle": "The figures come from a Senate study published in 1959.",
+   "alintilar": [
+    "1959"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "These figures come from a Senate study published in 1959.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Robert A. Solo, Synthetic Rubber: A Case Study ..., Senate Judiciary Committee Study No. 18 (1959)",
+   "durum": "dogru",
+   "not_": "Committee print 'Washington: 1959' (letter of transmittal dated December 23, 1958; 85th Congress, 2nd session). Its table gives 129,685/157,435 (~82-83%) for 1943 and 361,731/557,605 (~65%) for 1944, matching the next sentence."
+  },
+  {
+   "id": "i090",
+   "sahne": "s60",
+   "cumle": "83 percent from alcohol in 1943, and about 65 percent in 1944.",
+   "alintilar": [
+    "83 percent",
+    "1943",
+    "about 65 percent",
+    "1944"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "According to the 1959 Senate study, alcohol-based butadiene supplied 83 percent of the Buna-S program's butadiene in 1943 and about 65 percent in 1944.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Robert A. Solo, Synthetic Rubber: A Case Study in Technological Development under Government Direction, Senate Judiciary Subcommittee on Patents, Study No. 18 (Washington, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: alcohol-butadiene 'carried the Buna S program (83 percent)' in 1943. 1944 table: 361,731 of 557,605 short tons from alcohol = 64.9 percent, so 'about 65 percent' holds. Title page reads 'Washington: 1959'."
+  },
+  {
+   "id": "i091",
+   "sahne": "s60",
+   "cumle": "In August 1944 the alcohol plants were running at nearly twice their rated capacity.",
+   "alintilar": [
+    "August 1944"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In August 1944 the alcohol-butadiene plants were producing at nearly twice their rated capacity.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: 'During August 1944 ... the alcohol butadiene plants produced at the rate of 412,544 tons per annum, or at nearly twice their rated capacity.'"
+  },
+  {
+   "id": "i092",
+   "sahne": "s60a",
+   "cumle": "The Institute plant alone made about 60 percent of the alcohol-based Buna-S in the country.",
+   "alintilar": [
+    "about 60 percent"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The Institute plant made about 60 percent of the alcohol-based Buna-S produced in the U.S.",
+   "kaynak": "https://wvpublic.org/story/radio/march-31-1943-the-first-buna-s-synthetic-rubber-shipped-at-institute/",
+   "kaynak_baslik": "March 31, 1943: The First Buna-S Synthetic Rubber Shipped at Institute (West Virginia Public Broadcasting)",
+   "durum": "dogru",
+   "not_": "Page: 'the Institute plant produced 60 percent of the Buna-S synthetic rubber made from ethyl alcohol in the United States' during WWII."
+  },
+  {
+   "id": "i093",
+   "sahne": "s60a",
+   "cumle": "The alcohol route that Roosevelt's veto had seemed to bury in August came back in September, as 100 million gallons of alcohol capacity in the Baruch plan.",
+   "alintilar": [
+    "100 million"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "After the August 1942 veto, the September 1942 Baruch report recommended 100 million gallons of new alcohol capacity.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, September 10, 1942 (govinfo)",
+   "durum": "dogru",
+   "not_": "Report: 'additional alcohol capacity to produce 100,000,000 gallons of alcohol per year', near the grain-producing states. Veto on Aug 6, 1942 (Field 2025 timeline; FDR's Aug 6 letter to Baruch at presidency.ucsb.edu)."
+  },
+  {
+   "id": "i094",
+   "sahne": "s62",
+   "cumle": "It competed for refinery capacity with 100-octane aviation fuel, the gasoline of the bomber war.",
+   "alintilar": [
+    "100"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Petroleum butadiene competed with the 100-octane aviation fuel program for refinery resources.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo describes a 'conflict between petroleum-butadiene and the aviation fuel program for equipment, labor, and basic raw materials'. Field (SCU working paper 2025) adds that refinery isobutylene could go to butadiene or to toluene for 100 octane fuel."
+  },
+  {
+   "id": "i095",
+   "sahne": "s65",
+   "cumle": "The 51 plants cost the public about 700 million dollars to build, and roughly 2 million dollars a day to run.",
+   "alintilar": [
+    "51",
+    "about 700 million",
+    "roughly 2 million"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The 51 synthetic rubber plants cost about $700 million to build and about $2 million a day to operate.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The U.S. Rubber Famine during World War II (Santa Clara University working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field: 'the 51 plants comprising the synthetic rubber program ($700M)'; 'the synthetic program required about $2 million a day to operate.'"
+  },
+  {
+   "id": "i096",
+   "sahne": "s66",
+   "cumle": "Construction plus two years of operation came to a little over 2 billion dollars, which he puts at about as much as the Manhattan Project.",
+   "alintilar": [
+    "two years",
+    "over 2 billion"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Field estimates construction plus two years of operation at a little over $2 billion, as much as the Manhattan Project.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Field, The U.S. Rubber Famine during World War II (2025)",
+   "durum": "dogru",
+   "not_": "Field: two years of expenses (365 x 2 x $2M = $1,460M) plus $700M = 'slightly more than $2 billion ... as much as was spent on the Manhattan project'. Note: the same author elsewhere calls the plant cost alone a third of the atomic bomb program; the script correctly frames this as his estimate."
+  },
+  {
+   "id": "i097",
+   "sahne": "s67",
+   "cumle": "About 600 million dollars more spent on natural rubber before Pearl Harbor, around 780 million with storage, could have replaced the synthetic industry's entire wartime output.",
+   "alintilar": [
+    "About 600 million",
+    "around 780 million"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Field estimates about $600 million more spent on natural rubber before US entry into the war, about $780 million with storage, could have replaced the synthetic industry's entire wartime output.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Field, The U.S. Rubber Famine during World War II (2025)",
+   "durum": "dogru",
+   "not_": "Field: 'About $600 million additional spending on stockpiling could have replaced the entire wartime output' and storage costs of $180 million bring the total to $780 million. Field's frame is 'prior to U.S. entry in the war', which matches 'before Pearl Harbor'."
+  },
+  {
+   "id": "i098",
+   "sahne": "s67",
+   "cumle": "The insurance America needed in 1941 was not a policy on a warehouse in Fall River.",
+   "alintilar": [
+    "1941"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Rhetorical sentence: the 1941 stockpile risk was not about insuring a warehouse in Fall River.",
+   "kaynak": "",
+   "kaynak_baslik": "",
+   "durum": "iddia_degil",
+   "not_": "No new figure; a metaphor that points back to the October 1941 Firestone fire in Fall River, which search results attest (contemporary wire reports, Oct. 14, 1941). If the fire itself is stated as fact elsewhere, check it in that row."
+  },
+  {
+   "id": "i099",
+   "sahne": "s67",
+   "cumle": "It was a bigger pile of rubber, bought when it cost 20 cents a pound or less.",
+   "alintilar": [
+    "20"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Before Pearl Harbor natural rubber cost 20 cents a pound or less.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (SCU working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field: 'The world price of natural rubber remained at or below 20 cents a pound prior to U.S. entry in the war.' The $600M / $780M figures in the 'once' context also match Field."
+  },
+  {
+   "id": "i100",
+   "sahne": "s68",
+   "cumle": "The 1959 Senate study found that this left them “no profit incentive” to improve the plants they were running.",
+   "alintilar": [
+    "1959"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The 1959 Senate study found that the fee and royalty arrangement left the operating companies with 'no profit incentive' to improve the plants.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: 'under the given system of patent arrangements and operating fees, there was no profit inducement' for Standard, and 'these refiners had no profit incentive to undertake the development of a more efficient butadiene catalyst'. The quote is specifically about petroleum refiners and butadiene process improvement, not all plant operators. The 1/8 to 3/8 cent royalty figures in the previous sentence also appear in Solo."
+  },
+  {
+   "id": "i101",
+   "sahne": "s69",
+   "cumle": "The natural rubber stockpile fell to about 94,000 tons at the end of 1944.",
+   "alintilar": [
+    "about 94,000",
+    "1944"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "US natural rubber inventories fell to about 94,000 tons at the end of 1944.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Field, The U.S. Rubber Famine during World War II (2025)",
+   "durum": "dogru",
+   "not_": "Field: 'At the end of 1944, natural rubber inventories stood at just 93,650LT' (long tons)."
+  },
+  {
+   "id": "i102",
+   "sahne": "s69",
+   "cumle": "Heavy truck and aircraft tires still needed natural rubber, and at the end of the war about 30 percent of all rubber needs still did.",
+   "alintilar": [
+    "about 30 percent"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Heavy truck and aircraft tires still required natural rubber, and at war's end about 30 percent of overall rubber requirements were for natural rubber.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo (note 64): 'At the end of World War II about 30 percent of overall rubber requirements were for natural rubber', and large truck and aircraft tires had to be made entirely of natural. Field cites the same."
+  },
+  {
+   "id": "i103",
+   "sahne": "s69",
+   "cumle": "Field concludes that the country almost ran out in 1944.",
+   "alintilar": [
+    "1944"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Field concludes the US almost ran out of natural rubber in 1944.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Field, The U.S. Rubber Famine during World War II (2025)",
+   "durum": "dogru",
+   "not_": "Field: 'In 1944 the country almost ran out of natural rubber'."
+  },
+  {
+   "id": "i104",
+   "sahne": "s69a",
+   "cumle": "Gasoline rationing ended in August 1945.",
+   "alintilar": [
+    "August 1945"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "Gasoline rationing ended in August 1945.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: 'Gasoline rationing ended in August 1945.' OPA announced it on August 15, 1945."
+  },
+  {
+   "id": "i105",
+   "sahne": "s69a",
+   "cumle": "Tires, the first item rationed, stayed on the list until the end of December 1945, almost four years after the boards first met.",
+   "alintilar": [
+    "December 1945",
+    "almost four years"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Tires were the first item rationed and stayed rationed until the end of December 1945, almost four years after rationing began.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: tires were the first item rationed; rationing began January 5, 1942; they 'remained rationed through the end of December 1945'. That is almost four years."
+  },
+  {
+   "id": "i106",
+   "sahne": "s69a",
+   "cumle": "The office of Rubber Director did not last that long: in September 1944 it was abolished, and its work went back to the War Production Board.",
+   "alintilar": [
+    "September 1944"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The Office of Rubber Director was abolished in September 1944 and its functions transferred to the War Production Board.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/executive-order-9475-transferring-the-functions-and-responsibilities-the-rubber-director",
+   "kaynak_baslik": "Executive Order 9475, September 1, 1944 (American Presidency Project)",
+   "durum": "dogru",
+   "not_": "EO 9475 (effective September 1, 1944): the Office of Rubber Director is abolished and its functions go to the Chairman of the WPB, except some that go to Rubber Reserve Company."
+  },
+  {
+   "id": "i107",
+   "sahne": "s69b",
+   "cumle": "Building an industry from a few thousand tons in 1942 to more than 750,000 tons in 1945 was one of the great technical efforts of the war, and in 1998 the American Chemical Society named the program a National Historic Chemical Landmark, with a ceremony in Akron.",
+   "alintilar": [
+    "thousand tons",
+    "1942",
+    "more than 750,000",
+    "1945",
+    "1998"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "Synthetic (GR-S) output grew from a few thousand tons in 1942 to more than 750,000 tons in 1945, and in 1998 the ACS named the program a National Historic Chemical Landmark at a ceremony in Akron.",
+   "kaynak": "https://pslc.ws/macrog/exp/rubber/synth/asrrp.htm",
+   "kaynak_baslik": "Polymer Science Learning Center / Chemical Heritage Foundation, Government Rubber (Macrogalleria)",
+   "durum": "dogru",
+   "not_": "PSLC: GR-S 3,721 tons in 1942 and 756,042 tons in 1945. The figures are GR-S only; total synthetics in 1942 (with neoprene, butyl, etc.) were higher. Landmark: ACS page https://acs.org/education/whatischemistry/landmarks/syntheticrubber.html ('Dedicated August 29, 1998, at The University of Akron'; text seen in search snippet, page blocked automated fetch). Wikipedia's list of landmarks also puts it under 1998."
+  },
+  {
+   "id": "i108",
+   "sahne": "s70",
+   "cumle": "In April 1953 President Eisenhower, the same officer who had warned about rubber in 1930, asked Congress to sell the government's rubber plants.",
+   "alintilar": [
+    "April 1953",
+    "1930"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In April 1953 Eisenhower, who as an army officer had warned about rubber in 1930, asked Congress for legislation to sell the government's rubber plants.",
+   "kaynak": "https://www.presidency.ucsb.edu/documents/special-message-the-congress-recommending-legislation-for-the-disposal-government-owned",
+   "kaynak_baslik": "Eisenhower, Special Message to the Congress Recommending Legislation for the Disposal of Government-Owned Synthetic Rubber Facilities (April 14, 1953)",
+   "durum": "dogru",
+   "not_": "Message dated April 14, 1953. The 1930 warning: Major Eisenhower's 1930 report on guayule (Field 2025, citing Holt and Leyerzapf, Eisenhower: The Prewar Diaries)."
+  },
+  {
+   "id": "i109",
+   "sahne": "s70",
+   "cumle": "By 1952 synthetic rubber made up about 64 percent of the new rubber America used.",
+   "alintilar": [
+    "1952",
+    "about 64 percent"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "By 1952 synthetic rubber made up about 64 percent of the new rubber the US used.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: 'The lowest rate for natural in the period 1947-54 was 36 percent in 1952', which leaves synthetic at about 64 percent. This was when official product specifications limited natural rubber use."
+  },
+  {
+   "id": "i110",
+   "sahne": "s70a",
+   "cumle": "The Rubber Producing Facilities Disposal Act became law on August 7, 1953.",
+   "alintilar": [
+    "August 7, 1953"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The Rubber Producing Facilities Disposal Act became law on August 7, 1953.",
+   "kaynak": "https://chanrobles.com/usa/uslaws/codes/title50a/50a_64_1_.php",
+   "kaynak_baslik": "Act Aug. 7, 1953, ch. 338, 67 Stat. 408 (50 U.S.C. App. 1941 et seq.)",
+   "durum": "dogru",
+   "not_": "Citation 'Aug. 7, 1953, ch. 338, 67 Stat. 408', Public Law 205, 83d Congress. Solo 1959 also says the President signed it in August 1953 (the OCR damaged the day). The 56 proposals / 19 alternatives / 35 bidders / Jan 24, 1955 / 689,600 + 90,000 tons in the 'sonra' sentence match Solo exactly."
+  },
+  {
+   "id": "i111",
+   "sahne": "s70a",
+   "cumle": "A three-man commission collected 56 proposals and 19 alternatives from 35 bidders, and in January 1955 recommended selling 689,600 tons of synthetic rubber capacity and 90,000 tons of butyl.",
+   "alintilar": [
+    "A three",
+    "56",
+    "19",
+    "35",
+    "January 1955",
+    "689,600",
+    "90,000"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "A three-man commission received 56 proposals and 19 alternatives from 35 prospective buyers and in January 1955 recommended selling 689,600 tons of GR-S capacity and 90,000 tons of butyl capacity.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: three-man Commission; '56 proposals and 19 alternative proposals had been received from 35 prospective purchasers'; on January 24, 1955 it recommended selling 689,600 tons of GR-S capacity and 90,000 tons of butyl capacity."
+  },
+  {
+   "id": "i112",
+   "sahne": "s71",
+   "cumle": "The plants were sold in 1955.",
+   "alintilar": [
+    "1955"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The government rubber plants were sold in 1955.",
+   "kaynak": "https://law.justia.com/codes/us/2012/title-50/appendix-title-50/1523/1524/section-1941x/",
+   "kaynak_baslik": "50 U.S.C. App. 1941x (Public Law 19, March 31, 1955, administration of the contracts of sale), Justia",
+   "durum": "dogru",
+   "not_": "The commission's sale program went to Congress on January 24, 1955. The March 31, 1955 law gave GSA the job of administering the 'contracts of sale of the Government-owned rubber producing facilities'. Solo (1959) describes the completed sales. One plant with only one bid was not sold at that time, so 'the plants' means most of them."
+  },
+  {
+   "id": "i113",
+   "sahne": "s71",
+   "cumle": "The commission said the prices covered just over 99 percent of their depreciated replacement cost, so on paper the public got the plants' value back.",
+   "alintilar": [
+    "just over 99 percent"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The disposal commission said sale prices covered just over 99 percent of the plants' depreciated replacement cost.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "R. A. Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: the Commission said the selling price covered 99.11 percent (OCR '99,ll') of the 'estimated replacement cost less depreciation and obsolescence'."
+  },
+  {
+   "id": "i114",
+   "sahne": "s71a",
+   "cumle": "Each contract carried a national security clause: on request, the buyer had to restart capacity within 180 days, for ten years.",
+   "alintilar": [
+    "180 days",
+    "ten years"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Each sale contract had a national security clause requiring reactivation of capacity within 180 days of a government request, for ten years.",
+   "kaynak": "https://ipmall.law.unh.edu/sites/default/files/BAYHDOLE/4_PREPPED_FILES/1958.12.23_Senate_Study_re_Synthetic_Rubber__A_Case_Study_in_Technological_Development_under_Government_Direction.pdf",
+   "kaynak_baslik": "Solo, Synthetic Rubber (Senate study, 1959)",
+   "durum": "dogru",
+   "not_": "Solo: the clause applied for 10 years from transfer and required reactivation 'within 180 days' after a formal request, with extensions allowed. He calls it 'essentially a weak one' (the following sentence's quote is correct)."
+  },
+  {
+   "id": "i115",
+   "sahne": "s72",
+   "cumle": "The drivers paid in miles, in worn tires and in 35 miles an hour.",
+   "alintilar": [
+    "35 miles"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "Drivers were held to a 35 mph speed limit to save tires.",
+   "kaynak": "https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm",
+   "kaynak_baslik": "National Park Service, Rationing of Non-Food Items on the World War II Home Front",
+   "durum": "dogru",
+   "not_": "NPS: 'Victory Speed' of 35 mph to reduce tire wear. Field: the rubber famine led directly to a 35-mph limit and nationwide gas rationing."
+  },
+  {
+   "id": "i116",
+   "sahne": "s72",
+   "cumle": "The public paid in dollars, for the fees, the hurry and the risk of an industry it built in three years, then handed to private owners at its depreciated value.",
+   "alintilar": [
+    "three years"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "The public built the synthetic rubber industry in about three years (1942-1945).",
+   "kaynak": "https://pslc.ws/macrog/exp/rubber/synth/asrrp.htm",
+   "kaynak_baslik": "Polymer Science Learning Center, Government Rubber",
+   "durum": "dogru",
+   "not_": "GR-S went from 3,721 tons (1942) to 756,042 tons (1945); Field's timeline shows the butadiene plants coming online from Feb 1943 to Aug 1944. 'Three years' is a reasonable round figure."
+  },
+  {
+   "id": "i117",
+   "sahne": "s73",
+   "cumle": "In 2025, by one industry estimate, the world used about 15.7 million tons of natural rubber and 16.8 million tons of synthetic.",
+   "alintilar": [
+    "2025",
+    "about 15.7 million",
+    "16.8 million"
+   ],
+   "tur": [
+    "tarih",
+    "rakam"
+   ],
+   "iddia": "By one industry estimate, the world used about 15.7 million tons of natural rubber and 16.8 million tons of synthetic rubber in 2025.",
+   "kaynak": "https://www.european-rubber-journal.com/article/2098626/irsg-expects-12-growth-in-rubber-demand-to-2032",
+   "kaynak_baslik": "European Rubber Journal, IRSG expects growth in rubber demand to 2032 (IRSG World Rubber Industry Outlook, Dec 2025)",
+   "durum": "dogru",
+   "not_": "IRSG December 2025 outlook: NR demand 15.73 Mt, SR 16.77 Mt in 2025. These are a forecast/estimate (metric tonnes). Later IRSG actuals put total 2025 consumption at about 31.9 Mt, slightly below the 32.5 Mt sum, which 'by one industry estimate' covers."
+  },
+  {
+   "id": "i118",
+   "sahne": "s74",
+   "cumle": "Eisenhower's warning from 1930 still holds: cut the sea lanes to one region, and a shortage becomes acute.",
+   "alintilar": [
+    "1930"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In 1930 Eisenhower warned that if sea communications to Southeast Asia were cut, a rubber shortage in the U.S. would quickly become acute.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (SCU working paper, 2025)",
+   "durum": "dogru",
+   "not_": "Field quotes Eisenhower's 1930 report to the Assistant Secretary of War (Holt & Leyerzapf eds., p. 126): should sea communications with Southeast Asia 'be cut in an emergency, shortage of rubber in the United States would rapidly become acute'. The script's paraphrase is accurate."
+  },
+  {
+   "id": "i119",
+   "sahne": "s74",
+   "cumle": "The difference is that the factories now exist, built in a hurry, with public money, between 1942 and 1944.",
+   "alintilar": [
+    "1942",
+    "1944"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "The US synthetic rubber factories were built in a hurry with public money between 1942 and 1944.",
+   "kaynak": "https://www.scu.edu/media/leavey-school-of-business/economics/Rubber-Famine-Working-Paper-2025.pdf",
+   "kaynak_baslik": "Alexander J. Field, The World War II U.S. Rubber Famine (2025), Table 1 timeline; also Streb (2003) and e-WV, Institute synthetic rubber plant (https://www.wvencyclopedia.org/entries/644)",
+   "durum": "dogru",
+   "not_": "Field's timeline shows the program targets set in January-September 1942 and butadiene plants coming online from February 1943 to August 1944. Streb describes the US BUNA S plants as government-financed and operated by rubber companies. e-WV: the Defense Plant Corporation authorized the Institute plant, construction began in 1942 and production started in January 1943. 'The factories now exist' (today) was not checked separately; most were sold to industry after the war (mid-1950s)."
+  },
+  {
+   "id": "i120",
+   "sahne": "s75",
+   "cumle": "Go back to the list from December 1941.",
+   "alintilar": [
+    "December 1941"
+   ],
+   "tur": [
+    "tarih"
+   ],
+   "iddia": "In December 1941 the government issued a list of the only users allowed new tires (doctors, ambulances, police, fire, mail, buses).",
+   "kaynak": "https://time.com/archive/6786556/the-u-s-at-war-horrors-of-war-no-cushions/",
+   "kaynak_baslik": "TIME, 5 January 1942: 'The U.S. At War, HORRORS OF WAR: No Cushions'",
+   "durum": "dogru",
+   "not_": "TIME (5 January 1942 issue) says Leon Henderson issued the rule 'last week', meaning late December 1941. Its exemptions are medicos and their aides, ambulances, fire fighters, police services, garbage and mail trucks, buses carrying at least ten people, farm tractors and industrial equipment. HISTORY.com dates the OPA announcement to 26 December 1941. The regulations were dated 30 December 1941 (superseded on 19 February 1942) and rationing began 5 January 1942 (NPS). The script's list omits garbage, food/fuel trucks and farm equipment, but what it does list is correct.",
+   "oneri": ""
+  },
+  {
+   "id": "i121",
+   "sahne": "s75",
+   "cumle": "For nearly four years America ran on rubber borrowed from a happier past, as the Baruch report put it, and the loan was repaid by the people left off the list.",
+   "alintilar": [
+    "nearly four years"
+   ],
+   "tur": [
+    "rakam"
+   ],
+   "iddia": "For nearly four years America ran on rubber 'borrowed from a happier past', a phrase from the Baruch report.",
+   "kaynak": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7/html/GOVPUB-PR32_400-5ba5c11666f8237a0d7818f949cd87a7.htm",
+   "kaynak_baslik": "Report of the Rubber Survey Committee, September 10, 1942 (govinfo)",
+   "durum": "dogru",
+   "not_": "Report: 'The nation is now driving on rubber borrowed from a happier past.' Duration: NPS says tire rationing began January 5, 1942 and lasted 'through the end of December 1945' (https://www.nps.gov/articles/000/rationing-of-non-food-items-on-the-world-war-ii-home-front.htm), so about four years."
+  }
+ ],
+ "oneriler": []
+}

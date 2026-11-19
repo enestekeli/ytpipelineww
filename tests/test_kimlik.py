@@ -19,11 +19,11 @@ class Kimlik(unittest.TestCase):
 
     def test_b_paketle_gelen_birebir(self):
         # 2026-11-16 değişikliği (kimliğe bağlı ton/harita/zemin) B'nin görünümünü değiştirmemeli
-        self.assertEqual(self._olc("B"), "LibreBaskerville[wght].ttf 2 (214, 197, 154) 1 (178, 138, 66)")
+        self.assertEqual(self._olc("B"), "LibreBaskerville[wght].ttf 3 (214, 197, 154) 1 (178, 138, 66)")
 
     def test_c_kendi_paleti_ve_onbellegi(self):
         cikti = self._olc("C")
-        self.assertTrue(cikti.startswith("Lora[wght].ttf 2kC (228, 222, 204) 0"), cikti)
+        self.assertTrue(cikti.startswith("Lora[wght].ttf 3kC (228, 222, 204) 0"), cikti)
 
     def test_tum_kimliklerin_fontlari_var(self):
         r = python_calistir("import ayarlar as A\n"

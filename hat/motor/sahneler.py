@@ -3,7 +3,7 @@
 # Her sahne fonksiyonu (oge, t) alır, RGBA PIL görüntüsü döndürür.
 # Her karede tekrarlanan geometrik dönüşümler (zoom, kamera kayması, zemin kayması, harita perspektifi) OpenCV ile
 # yapılır: PIL'in tek iş parçacıklı transform'u kare süresinin yarısından fazlasını alıyordu (2026-10-27 ölçümü).
-import hashlib, json, math, random, subprocess, zlib
+import hashlib, json, math, random, re, subprocess, zlib
 from functools import lru_cache
 
 import cv2
@@ -1162,7 +1162,7 @@ def _mozaik_kirp(ay, lon0, lon1, lat0, lat1, pxd):
 # Kimlik kendi harita paletini verebilir (2026-11-16): KIMLIK["harita"] = {"kara", "kabartma", "deniz_kiyi", "deniz_acik",
 # "kiyi_cizgi", "bolge", "rota"}; verilen kimliğin altlıkları ayrı önbellek adıyla üretilir.
 _HP = KIMLIK.get("harita") or {}
-PARSOMEN_SURUM = "2" + (f"k{A.KIMLIK}" if _HP else "")
+PARSOMEN_SURUM = "3" + (f"k{A.KIMLIK}" if _HP else "")   # 3: Natural Earth gölleri su maskesinde (2026-11-18)
 PARSOMEN_KARA, PARSOMEN_KABARTMA = tuple(_HP.get("kara", (214, 197, 154))), tuple(_HP.get("kabartma", (150, 128, 92)))
 PARSOMEN_DENIZ_KIYI = tuple(_HP.get("deniz_kiyi", (108, 146, 128)))
 PARSOMEN_DENIZ_ACIK = tuple(_HP.get("deniz_acik", (60, 99, 89)))
@@ -1176,6 +1176,7 @@ def parsomen_uret(kirp, lon0, lat1, pxd, kaydir, sinirlar=False):
     c = np.asarray(kirp.convert("RGB")).astype(np.int16)
     r, g, b = c[..., 0], c[..., 1], c[..., 2]
     su = ((b - r > 18) | ((b > r + 2) & (b >= g - 1) & (r + g + b < 60))).astype(np.uint8) * 255
+    _golleri_boya(su, lon0, lat1, pxd, kaydir)
     su = cv2.medianBlur(su, 5)
     su = (cv2.GaussianBlur(su, (0, 0), 1.2) > 127).astype(np.uint8) * 255      # yumuşak kıyı kenarı
     kara = 255 - su
@@ -1216,6 +1217,38 @@ def parsomen_uret(kirp, lon0, lat1, pxd, kaydir, sinirlar=False):
                 continue
             d.line([(x0, y0), (x1, y1)], fill=(*PARSOMEN_KIYI_CIZGI, 150), width=2)
     return np.asarray(out), kara
+
+
+GOLLER = A.HAT.parent / "kutuphane" / "haritalar" / "sinirlar" / "ne_50m_lakes.geojson"
+
+
+@lru_cache(None)
+def _goller():
+    """Natural Earth 50m gölleri (kamu malı): [dış halka [(lon, lat), …]] listesi; dosya yoksa boş."""
+    try:
+        d = json.loads(GOLLER.read_text("utf-8"))
+    except Exception:
+        return ()
+    out = []
+    for f in d.get("features", []):
+        g = f.get("geometry") or {}
+        for poly in (g.get("coordinates") or []) if g.get("type") == "MultiPolygon" else [g.get("coordinates") or []]:
+            if poly:
+                out.append(tuple((p[0], p[1]) for p in poly[0]))
+    return tuple(out)
+
+
+def _golleri_boya(su, lon0, lat1, pxd, kaydir):
+    """Göl çokgenlerini su maskesine ekler. Renkten ayırma sığ/tortulu gölü (Erie: Blue Marble'da yeşil-kahve) kara
+    sayıyordu; haritada Akron'un kuzeyinde gri leke kalıyordu (2026-11-18, kauçuk pilotu s51)."""
+    h, w = su.shape
+    for halka in _goller():
+        pts = np.array([((_lon(lo, kaydir) - lon0) * pxd, (lat1 - la) * pxd) for lo, la in halka], np.float32)
+        if pts[:, 0].max() < 0 or pts[:, 0].min() > w or pts[:, 1].max() < 0 or pts[:, 1].min() > h:
+            continue
+        if pts[:, 0].max() - pts[:, 0].min() > w * 4:          # 180. meridyeni geçen halka: atla
+            continue
+        cv2.fillPoly(su, [np.round(pts).astype(np.int32)], 255)
 
 
 @lru_cache(None)
@@ -1799,11 +1832,6 @@ def rakam(oge, t):
         kb = kart_dusur(tuval, medya(oge, i)["yol"], 400, 270, aci, cx, cy, t - 0.15 - 0.45 * i, krem)
         ch = kb[1] if kb else ch
     d = Cizim(tuval)
-    if sh.get("kaynak") and t > 1.0 and yerler:
-        cx, cy, _ = yerler[-1]
-        kunye_plakasi(tuval, dict(baslik=sh["kaynak"],
-                                  alt={"de": "Quelle", "en": "Source"}.get(CTX.get("dil", "tr"), "kaynak")),
-                      u(cx - 170), u(cy) + (ch or u(250)) / 2 - u(16), t - 1.0)
     soz = rakam_soz(oge)
     # rakam söylendiği anda hedefe varır: SAYAC sn önceden sayarak gelir (yıl sayılmaz); "a → b" ise b kendi anında
     SAYAC = 0.75
@@ -1830,6 +1858,13 @@ def rakam(oge, t):
         if sh.get("alt"):
             cf = font(ITALIK, 27, 400); cs = sh["alt"]
             yaz(d, ((W - yazi_g(cs, cf)) / 2, yy + u(74)), cs, cf, ((*KOYU_VURGU,) if krem else (222, 216, 205)) + (int(255 * k01((tb - 0.4) / 0.4)),))
+        if sh.get("kaynak"):
+            # kaynak alt satırın altında küçük harfli satır (2026-11-18, kauçuk pilotu: fotoğrafsız kartta hiç
+            # görünmüyordu, fotoğraflı kartta portrenin altına plaka olarak binip künye gibi okunuyordu)
+            on = {"de": "Quelle", "en": "Source", "tr": "Kaynak"}.get(CTX.get("dil", "tr"), "Source")
+            ks = f"{on}: {sh['kaynak']}"; kf = font(SANS, 21)
+            yaz(d, ((W - yazi_g(ks, kf, 1)) / 2, yy + u(74 + (44 if sh.get("alt") else 0))), ks, kf,
+                ((90, 84, 74) if krem else (170, 176, 178)) + (int(235 * k01((tb - 0.9) / 0.5)),), 1)
     return sahne_itmesi(oge, tuval, t)                   # durağan; uzun boşlukta çok yavaş kamera yaklaşması
 
 
@@ -1978,9 +2013,18 @@ def _baslik_izgara(oge, t):
         fb = font(SERIF, boy, KALIN)
         kat = Image.new("RGBA", (W, H), (0, 0, 0, 0)); kd = ImageDraw.Draw(kat)
         dy = u(70) * (1 - p2)
-        yaz(kd, (u(345), u(y0 - 6) + dy), baslik_, fb, (245, 242, 235, 255))
+        # yumuşak koyu gölge (2026-11-18, kauçuk pilotu s22/s30): açık gri fotoğraf zemininde turkuaz alt satır
+        # okunmuyordu; gölge koyu zeminde görünmez
+        golge = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(golge)
+        yaz(gd, (u(345), u(y0 - 6) + dy), baslik_, fb, (0, 0, 0, 200))
         if sh.get("alt"):
-            yaz(kd, (u(347), u(y0 + 74) + dy * 1.4), sh["alt"], font(ITALIK, 28, 400), (*ACIK_VURGU, 255))
+            yaz(gd, (u(347), u(y0 + 74) + dy * 1.4), sh["alt"], font(ITALIK, 28, 400), (0, 0, 0, 230))
+        kat.alpha_composite(golge.filter(ImageFilter.GaussianBlur(u(5))))
+        kat.alpha_composite(golge.filter(ImageFilter.GaussianBlur(u(2))))
+        yaz(kd, (u(345), u(y0 - 6) + dy), baslik_, fb, (245, 242, 235, 255))
+        if sh.get("alt"):                                    # vurgu rengi beyazla yarı yarıya: gri zeminde de okunsun
+            acik = tuple(int(c + (240 - c) * 0.5) for c in ACIK_VURGU)
+            yaz(kd, (u(347), u(y0 + 74) + dy * 1.4), sh["alt"], font(ITALIK, 28, 400), (*acik, 255))
         maske = np.zeros((H, W), np.uint8); maske[ui(y0 - 14):ui(y1 + 4), :] = 255   # maskeden çıkan yazı
         al = np.asarray(kat.getchannel("A"), np.float32) * (maske / 255)
         kat.putalpha(Image.fromarray(al.astype(np.uint8)))
@@ -2030,8 +2074,25 @@ def _flap_hucre(ch, kagit=False, olcek=1.0):
     return im
 
 
+AY_KISA_EN = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
+
+
+def dosya_tarih(sh, dil=None):
+    """Kayıt kartında görünen tarih. Senaryoda "05.01.1942" (gün.ay.yıl) ya da "01.1942" yazılır; İngilizcede ay
+    adıyla "JAN 05 1942" / "JAN 1942" gösterilir: Amerikalı izleyici "05.01.1942"yi 1 Mayıs diye okuyordu
+    (2026-11-18, kauçuk pilotu denetimi). Diğer dillerde ve başka biçimde olduğu gibi kalır."""
+    s = str(sh.get("tarih", "") or "")
+    if (dil or CTX.get("dil", "en")) != "en":
+        return s
+    m = re.fullmatch(r"(?:(\d{1,2})\.)?(\d{1,2})\.(\d{4})", s.strip())
+    if not m or not 1 <= int(m.group(2)) <= 12:
+        return s
+    ay = AY_KISA_EN[int(m.group(2)) - 1]
+    return f"{ay} {int(m.group(1)):02d} {m.group(3)}" if m.group(1) else f"{ay} {m.group(3)}"
+
+
 def _dosya_zaman(sh):
-    n = len(str(sh.get("dosya", ""))) + len(str(sh.get("tarih", ""))) + len(str(sh.get("yer", "")))
+    n = len(str(sh.get("dosya", ""))) + len(dosya_tarih(sh)) + len(str(sh.get("yer", "")))
     adim = min(0.055, 1.6 / max(1, n))
     return [0.35 + adim * g for g in range(n)]
 
@@ -2057,7 +2118,7 @@ def _dosya_blok(tuval, sh, t, kagit, alt_alfa=1.0):
     """Split-flap kayıt bloğu (kayıt no + tarih / yer + defter satırı); t: bloğun kendi saati (sn).
     Bloğun sol kenarını (çıktı pikseli değil, tasarım birimi) döndürür."""
     et = DOSYA_ETIKET.get(CTX.get("dil", "en"), DOSYA_ETIKET["en"])
-    satirlar = [[(et[0], buyuk(str(sh.get("dosya", "")))), (et[1], buyuk(str(sh.get("tarih", ""))))],
+    satirlar = [[(et[0], buyuk(str(sh.get("dosya", "")))), (et[1], buyuk(dosya_tarih(sh)))],
                 [(et[2], buyuk(str(sh.get("yer", ""))))]]
     adim = FLAP_W + FLAP_ARA
     genis = [sum(len(m) for _, m in s) * adim + (len(s) - 1) * 2 * adim for s in satirlar]
@@ -2315,6 +2376,7 @@ def tez(oge, t):
 # koyu zeminde iple bağlı kâğıt notlar, daktilo yazı; her not kendi kelimesinde düşer. Notlar ekrana sığmıyorsa kamera
 # en yeni notu izler, son nottan sonra hepsini gösterecek kadar geri çekilir.
 NOT_W, NOT_H, NOT_ARA = 440, 250, 90                     # tasarım birimi
+CIZELGE_SABIT_OLCEK = 0.75                               # şerit bu ölçekte sığıyorsa kamera sabit (kaydırma yok)
 DAKTILO = "CourierPrimeBold.ttf"
 
 
@@ -2381,6 +2443,8 @@ def cizelge_kamera(oge, t):
         return toplam / 2, min(1.0, 1180 / toplam)
     if toplam <= 1180:
         return toplam / 2, 1.0
+    if 1180 / toplam >= CIZELGE_SABIT_OLCEK:              # 3 not %79'da sığıyor: kaydırma yok (2026-11-18, kauçuk
+        return toplam / 2, 1180 / toplam                  # pilotu s43: kamera kayınca ilk not sol kenardan taşıyordu)
     cx = xs[0]
     for i in range(1, len(notlar)):                           # not düşmeden 0,25 sn önce kamera kaymaya başlar
         cx += (xs[i] - xs[i - 1]) * yumusak((t - zt[i] + 0.25) / 0.8)
@@ -2415,6 +2479,9 @@ def cizelge(oge, t):
             r = k / 24 * p
             pts.append(ekran(x0 + (x1 - x0) * r, y0 + (y1 - y0) * r + 34 * math.sin(math.pi * r) * (1 if p >= 1 else r / p)))
         d.line(pts, fill=(*ACIK_VURGU, 235), width=max(1, ui(3 * s)))
+    # ip kartların ALTINDA (2026-11-18, kauçuk pilotu s43): üstte çizilince önceki kartın tarih satırının içinden
+    # geçiyordu; şimdi yalnız kartlar arasındaki boşlukta görünür, iğneler yine üstte
+    tuval.alpha_composite(ip)
     for i, n in enumerate(notlar):
         p = yumusak_cik((t - zt[i]) / 0.35)
         if p <= 0:
@@ -2424,7 +2491,6 @@ def cizelge(oge, t):
             spr = spr.resize((max(1, int(spr.width * s)), max(1, int(spr.height * s))), Image.BILINEAR)
         x, y = ekran(xs[i], ys[i] - 26 * (1 - p))
         yerlestir(tuval, spr, x, y, 1.0 + 0.04 * (1 - p), p)
-    tuval.alpha_composite(ip)
     for i in range(len(notlar)):                              # iğneler ipin üstünde
         if t >= zt[i]:
             x, y = ekran(*pin(i)); r = u(9 * s)
@@ -2510,7 +2576,8 @@ def alinti(oge, t):
 # daktilo yazı; satırlar anlatımda söylendiği anda yazılır, `"vurgu": true` satırın altı çizilir. Bu bir TIPKIBASIM
 # DEĞİL, belgenin özetidir: `dipnot` bunu söyler ("Summary of the note's five points"); gerçek belge görüntüsü arşiv
 # fotoğrafı olarak kullanılır.
-BELGE_W, BELGE_H = 800, 590                              # tasarım birimi
+BELGE_W, BELGE_H = 800, 590                              # tasarım birimi (H: en fazla; kâğıt içeriğe göre kısalır)
+BELGE_MIN_H = 330
 
 
 @lru_cache(8)
@@ -2555,10 +2622,22 @@ def belge(oge, t):
     sh = oge["sahne"]
     tuval = zemin(zemin_turu(oge)).convert("RGBA")
     w, h = ui(BELGE_W), ui(BELGE_H)
-    kag = _belge_kagit(zlib.crc32(sh["id"].encode()) & 0xFFFF).copy()
+    sol, sag = u(54), w - u(54)
+    y = u(40) + (u(30) if sh.get("ust") else 0) + (u(46) if sh.get("baslik") else 0) + u(24)   # başlık bloğunun altı
+    satirlar, zt = _belge_satirlari(sh), belge_zamanlari(oge)
+    alt_pay = u(64 if sh.get("dipnot") else 40)
+    for boy in (34, 30, 27, 24, 22, 20, 18, 16):          # kâğıda sığan en büyük boy (kısa belgede iri yazı)
+        f = font(DAKTILO, boy)
+        sarili = [_satir_sar(s["metin"], f, sag - sol - u(8)) for s in satirlar]
+        ad, ara = u(boy * 1.38), u(boy * 0.62)
+        if y + sum(len(x) * ad + ara for x in sarili) <= h - alt_pay:
+            break
+    # kâğıt içeriğe göre kısalır (2026-11-18, kauçuk pilotu s01: iki satırlık belgede 590 birimlik kâğıdın yarısı boş
+    # kalıyordu; kullanıcı "fiş boş kalıyor" dedi). Alt sınır: kısa belge de belge gibi dursun.
+    h = int(min(h, max(ui(BELGE_MIN_H), y + sum(len(x) * ad + ara for x in sarili) + alt_pay + u(18))))
+    kag = _belge_kagit(zlib.crc32(sh["id"].encode()) & 0xFFFF).crop((0, 0, w, h))
     d = Cizim(kag)
     d.rectangle((0, 0, w - 1, h - 1), outline=(150, 140, 120, 130), width=ui(1))
-    sol, sag = u(54), w - u(54)
     y = u(40)
     murekkep = (34, 30, 26, 255)
     if sh.get("ust"):
@@ -2567,14 +2646,6 @@ def belge(oge, t):
         bf = _sigdir_font(DAKTILO, 30, None, [buyuk(sh["baslik"])], sag - sol, 1)
         yaz(d, (sol, y), buyuk(sh["baslik"]), bf, murekkep, 1); y += u(46)
     d.line([(sol, y), (sag, y)], fill=(60, 52, 44, 200), width=ui(2)); y += u(24)
-    satirlar, zt = _belge_satirlari(sh), belge_zamanlari(oge)
-    alt_sinir = h - u(64 if sh.get("dipnot") else 40)
-    for boy in (34, 30, 27, 24, 22, 20, 18, 16):          # kâğıda sığan en büyük boy (kısa belgede iri yazı)
-        f = font(DAKTILO, boy)
-        sarili = [_satir_sar(s["metin"], f, sag - sol - u(8)) for s in satirlar]
-        ad, ara = u(boy * 1.38), u(boy * 0.62)
-        if y + sum(len(x) * ad + ara for x in sarili) <= alt_sinir:
-            break
     for si, (s, parcalar, t0) in enumerate(zip(satirlar, sarili, zt)):
         gecen = t - t0
         toplam_kr = sum(len(x) for x in parcalar)

@@ -2,7 +2,7 @@
 import hashlib, io, json, os, re, subprocess, threading, time
 
 import numpy as np
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -375,6 +375,53 @@ def _ia_dosya_suresi(url):
     return None
 
 
+YEREL_KAYNAK_SINIR = 1500 * 2**20      # bu boyuta kadar uzak MP4 bir kez bütünüyle indirilir
+
+
+def _yerel_kaynak(url):
+    """archive.org MP4'ünü kaynak_onbellek/'e bir kez bütünüyle indirir (kaldığı yerden devam ederek); yolu döner,
+    dosya çok büyükse ya da inemezse None. ffmpeg uzak MP4'te ararken çok sayıda aralık bağlantısı açıyor ve önizlemenin
+    paralel klip indirmesinde bunlar zaman aşımına düşüyordu (2026-11-18, "Error number -138"; aynı Firestone filmi
+    10 yuvada kullanılıyordu). Yerel kopya hem bu hatayı hem aynı filmin tekrar tekrar akıtılmasını bitirir."""
+    import requests, zlib
+    kod = zlib.crc32(url.encode()) % 10**8
+    hedef = KOK / "kaynak_onbellek" / f"{kod}{Path(url.split('?')[0]).suffix or '.mp4'}"
+    with _klip_kilidi(f"kaynak_{kod}"):
+        if hedef.exists():
+            return hedef
+        try:
+            boyut = int(requests.head(url, headers={"User-Agent": ag.UA}, allow_redirects=True,
+                                      timeout=60).headers["Content-Length"])
+        except Exception:
+            return None
+        if boyut > YEREL_KAYNAK_SINIR:
+            return None
+        hedef.parent.mkdir(parents=True, exist_ok=True)
+        gecici = hedef.with_suffix(".indiriliyor")
+        for deneme in range(6):
+            eldeki = gecici.stat().st_size if gecici.exists() else 0
+            if eldeki >= boyut:
+                break
+            try:
+                with ag.sinirli(url):
+                    r = requests.get(url, headers={"Range": f"bytes={eldeki}-", "User-Agent": ag.UA}, timeout=120,
+                                     stream=True)
+                    r.raise_for_status()
+                    if eldeki and r.status_code != 206:          # sunucu aralığı yok saydı: baştan
+                        eldeki = 0; gecici.unlink(missing_ok=True)
+                    with open(gecici, "ab") as f:
+                        for chunk in r.iter_content(1 << 20):
+                            f.write(chunk)
+            except Exception as e:
+                print(f"    kaynak indirme kesildi ({e.__class__.__name__}), yeniden deneniyor: {url.rsplit('/', 1)[-1]}")
+                time.sleep(5 * (deneme + 1))
+        if not gecici.exists() or gecici.stat().st_size < boyut:
+            return None
+        gecici.replace(hedef)
+        print(f"    kaynak önbelleğe indi: {url.rsplit('/', 1)[-1]} ({boyut / 2**20:.0f} MB)")
+        return hedef
+
+
 def _pts_bas(yol):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-probesize", "4M", "-analyzeduration", "4M",
                                           "-show_entries", "format=start_time", "-of", "csv=p=0", str(yol)],
@@ -475,17 +522,23 @@ def klip_indir(aday, bas, uzunluk, etiket=""):
             if url.lower().endswith(".mpeg"):        # MPEG-PS: uzaktan aranamaz, bayt aralığıyla parça indir
                 kaynak, ofset = _mpeg_parca(url, bas, uzunluk, hedef.parent, kaynak_sure or uzak_sure(url))
                 kaynak = str(kaynak)
-            for deneme in range(3):                  # uzak akış ara sıra kopuyor: birkaç kez dene
-                r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{bas - ofset:.2f}", "-i", kaynak, "-t",
-                                    f"{uzunluk:.2f}", "-an", "-vf", "scale='min(1280,iw)':-2", "-c:v", "libx264",
-                                    "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", str(gecici)], timeout=900)
+            elif "archive.org" in url:
+                yerel = _yerel_kaynak(url)
+                if yerel:
+                    kaynak = str(yerel)
+            uzak = kaynak.startswith("http")
+            for deneme in range(4):                  # uzak akış ara sıra kopuyor: birkaç kez dene
+                with (ag.sinirli(kaynak, "ia-akis" if "archive.org" in kaynak else None) if uzak else nullcontext()):
+                    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{bas - ofset:.2f}", "-i", kaynak,
+                                        "-t", f"{uzunluk:.2f}", "-an", "-vf", "scale='min(1280,iw)':-2", "-c:v", "libx264",
+                                        "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", str(gecici)], timeout=900)
                 if r.returncode == 0 and gecici.exists() and _klip_gecerli(gecici, uzunluk):
                     gecici.replace(hedef); break
                 time.sleep(5 * (deneme + 1))
             else:
                 raise RuntimeError(f"klip indirilemedi: {url} @{bas:.1f}")
-            if kaynak != url:
-                Path(kaynak).unlink(missing_ok=True)   # geçici MPEG parçası
+            if url.lower().endswith(".mpeg"):
+                Path(kaynak).unlink(missing_ok=True)   # geçici MPEG parçası (yerel kaynak önbelleği silinmez)
             ek["dogrulama"] = _klip_dogrula(hedef, aday, bas)
             if ek["dogrulama"] is not None and ek["dogrulama"] < 0.5:
                 print(f"    ⚠ klip {kid} katalog karesiyle uyuşmuyor (korelasyon {ek['dogrulama']}): "

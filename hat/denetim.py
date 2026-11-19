@@ -208,6 +208,14 @@ def hedef_uygula(a):
     for f in sorted(glob.glob(str(p.yol("denetim", "commons") / a.desen))):
         R += json.loads(Path(f).read_text("utf-8"))
     S = _yukle(p, "senaryo.json"); SH = {sh["id"]: sh for sh in S["sahneler"]}
+
+    def var_mi(y):                     # sahnesi silinmiş ya da türü değişip medyasız kalmış yuvanın eski sonucu (2026-11-18)
+        sid, _, j = y.partition(".")
+        return sid in SH and j.isdigit() and int(j) < len(SH[sid].get("medya") or [])
+    eski = [r["yuva"] for r in R if not var_mi(r["yuva"])]
+    if eski:
+        print("  artık medyası olmayan yuvalar atlandı:", eski)
+    R = [r for r in R if var_mi(r["yuva"])]
     hedefler = {}
     for r in R:
         if r.get("sorgu") and r.get("hedef"):

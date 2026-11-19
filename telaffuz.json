@@ -1,5 +1,15 @@
 {
  "_aciklama": "Kanal geneli telaffuz sözlüğü (hat/seslendirme.py → telaffuz_uygula). Dil → {yazım: okunuş}. Okunuş TEK kelime (tire serbest). Yalnız seslendirmeye giden metne uygulanır; ekran yazısı ve altyazı asıl yazımla kalır. Dinleyince yanlış okunan her adı buraya ekle.",
- "en": {},
+ "en": {
+  "guayule": "why-OO-lee",
+  "kok-saghyz": "kok-sah-GEEZ",
+  "Ickes": "ICK-eez",
+  "Baruch": "buh-ROOK",
+  "Tapajós": "tah-pah-ZHOSS",
+  "Fordlândia": "ford-LAN-dee-ah",
+  "Semon": "SEE-mun",
+  "butadiene": "byoo-tuh-DYE-een",
+  "Manzanar": "MAN-zuh-nar"
+ },
  "de": {}
 }

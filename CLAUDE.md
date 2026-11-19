@@ -258,6 +258,8 @@ değilse hazırlık da seslendirme de durur. Kullanıcı sınırlarında bölme 
 
 `senaryo → gorsel → onizleme → final`. Her aşama bitince durum `onay_bekliyor` olur.
 
+**Sesi sona alma (2026-11-18):** `proje.json → "ses_sonra": true` olursa senaryo aşaması seslendirmeden biter. Süreler tahmini hızla hesaplanır, `senaryo_ozet.md` bunu TAHMİNİ diye yazar. Eksik ses, önizleme render'ının başında üretilir (`uretim.uret` → `senaryo.seslendir`). Ne zaman kullanılır: GPU (Chatterbox) başka hattayken görsel seçimi beklemesin. Görsel aşaması sese bağlı değildir. Ses gelmeden çalışmayanlar: `denetim.py ornek-kareler`, `vid.py ritim`, **`kunye-girdi`** (künye turu önizlemeden önce zorunlu olduğu için ses_sonra modunda sesi görsel onayından hemen sonra üret: `senaryo.seslendir`, ~28 dk / 26 dk ses). Gerçek süre ve kelime/dk önizlemede ölçülür.
+
 1. Aşamayı `devam` ile çalıştır.
 2. Çıktıları **kendin incele** (aşağıdaki listeye bak), sorunları düzelt, sonra kullanıcıya göster/özetle.
 3. **Kullanıcı açıkça "onay / tamam / devam" demeden `onayla` çalıştırma.** Bir aşamanın onayı sonrakini kapsamaz.
@@ -302,6 +304,8 @@ klasörü), `{HAT}`, `{GIRDI}`, `{CIKTI}`, `{KLASOR}` yer tutucularını ajanı 
    fotoğrafı) sen ayıkla; `atla` ya da eski görsel. Sonra `vid.py ritim`.
 2. **Künye (ZORUNLU, önizlemeden önce; V8'de unutulunca yazılı kare %40 kaldı):** `kunye-girdi <slug>` → 2 künye ajanı
    (`kunye.md`) → `kunye-uygula <slug> "sonuc_*.json" --yaz`. Künye senaryo alanıdır; görsel onayını bozmaz.
+   **Ağ (2026-11-18):** archive.org MP4 kaynakları ilk kullanımda `kutuphane/kaynak_onbellek/`'e bütünüyle iner (≤1,5 GB; ffmpeg'in paralel uzak akışları "Error number -138" ile kopuyordu). Haritada göller Natural Earth `kutuphane/haritalar/sinirlar/ne_50m_lakes.geojson`'dan su sayılır (yoksa yalnız renkten; Erie kara görünüyordu).
+   **Film tekrarı:** aynı filmi birden çok yuvada kullanırken `secim.json` → `bas` her yuvada farklı olmalı; aday listesi filmin yalnız 4 anını örnekliyor (kauçuk pilotunda 10 yuva 4 anı paylaştı). Filmin 10 sn'lik kontak sayfasıyla seç.
 3. **Önizleme denetimi (en az 2 tur):** `plan-tablo <slug> --grup 4 --tur a` → 4 denetçi (`denetci.md`, klasör
    `denetim/tur_a/denN`) → `bulgular <slug> --tur a` → düzelt (senaryo alanları; yeni görsel gerekiyorsa 1. adımın Commons
    turu) → önizlemeyi yeniden üret → `--tur b` ile değişenlere odaklı ikinci tur (`denetci.md` → "İkinci tur" bölümüne

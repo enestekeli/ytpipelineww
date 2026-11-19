@@ -349,6 +349,26 @@ def sablon_denetimi(p, s):
     return sd
 
 
+def seslendir(p, s):
+    """Sahneleri seçili sağlayıcıyla seslendirir; tam metin sağlayıcısında hizalama raporunu döndürür."""
+    seslendirme.dil_ayarla(p.dil)
+    if seslendirme.tam_metin_mi():
+        return _tam_metin(p, s)
+    asyncio.run(_hepsi(p, s))
+    return None
+
+
+def ses_eksik(p, s):
+    """Sesi (ses/<id>.json) olmayan sesli sahnelerin id'leri."""
+    return [sh["id"] for sh in s["sahneler"] if sh.get("metin", "").strip() and not p.yol("ses", f"{sh['id']}.json").exists()]
+
+
+def ses_sonra(p):
+    """proje.json → "ses_sonra": true (2026-11-18, kullanıcı kararı; GPU başka hattayken): senaryo aşaması seslendirmeden
+    biter (tahmini zamanla özet), ses önizleme render'ının başında üretilir. Görsel aşaması sese bağlı değildir."""
+    return bool(p.d.get("ses_sonra"))
+
+
 def calistir(p):
     s = yukle(p)
     dogrula(s)
@@ -358,18 +378,24 @@ def calistir(p):
         from asamalar import hazirlik
         hazirlik.butunluk(p, s)
     ses_rapor = None
-    if seslendirme.tam_metin_mi():
-        ses_rapor = _tam_metin(p, s)
+    ertelendi = ses_sonra(p) and bool(ses_eksik(p, s))
+    if ertelendi:
+        from asamalar.hazirlik import tahmini_ogeler
+        ogeler, toplam = tahmini_ogeler(s, p.dil)
+        print("  seslendirme önizlemeye ertelendi (proje.json → ses_sonra); süreler tahmini", flush=True)
     else:
-        asyncio.run(_hepsi(p, s))
-    from motor.zaman import zaman_cizelgesi
-    ogeler, toplam = zaman_cizelgesi(p, s)
+        ses_rapor = seslendir(p, s)
+        from motor.zaman import zaman_cizelgesi
+        ogeler, toplam = zaman_cizelgesi(p, s)
     kelime = sum(len(sh.get("metin", "").split()) for sh in s["sahneler"])
     konusma = sum(o["ses_sure"] for o in ogeler if o.get("ses_sure"))
     wpm = kelime / (konusma / 60) if konusma else 0
     satirlar = [f"# {s.get('baslik', p.slug)} — senaryo özeti", "",
                 f"- Toplam süre: **{int(toplam // 60)}:{int(toplam % 60):02d}**  ·  {len(s['sahneler'])} sahne  ·  "
-                f"{kelime} kelime  ·  {wpm:.0f} kelime/dk (hedef {A.hedef_wpm(p.dil)[0]}–{A.hedef_wpm(p.dil)[1]})",
+                f"{kelime} kelime  ·  {wpm:.0f} kelime/dk (hedef {A.hedef_wpm(p.dil)[0]}–{A.hedef_wpm(p.dil)[1]})"
+                + ("  ·  **TAHMİNİ** (ses önizlemeden önce üretilecek)" if ertelendi else ""),
+                "- Seslendirme: **ertelendi** (proje.json → ses_sonra); önizleme aşamasının başında üretilir, gerçek süre "
+                "ve kelime/dk orada ölçülür" if ertelendi else
                 f"- Seslendirme: `ses/` klasöründe (sahne başına bir mp3)" + (
                     f" — tam metin, {len(ses_rapor)} istek; hizalama: "
                     + ", ".join(f"{r['hizalama']} (eşleşme %{r['oran'] * 100:.0f})" for r in ses_rapor) if ses_rapor else ""), "",

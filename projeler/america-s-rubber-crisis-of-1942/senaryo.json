@@ -1,0 +1,2868 @@
+{
+ "baslik": "America Rationed Gasoline to Save Rubber, Not Oil",
+ "aciklama": "Entry 001 · Book II. In December 1942 the United States rationed gasoline in every state. The reason was not oil. It was rubber: Japan had cut off almost all of America's supply, and every mile not driven was rubber saved. This file follows the bill: the tire ration, the scrap drive, the Baruch report, the synthetic rubber plants and the people who paid for them.",
+ "yapi": {
+  "kanca": "belge",
+  "iskelet": "dosya",
+  "kapanis": "kisa-muhur"
+ },
+ "vurus": {
+  "kanca_bitis": "s05",
+  "ilk_cevap": "s14",
+  "doruk": "s59",
+  "asil_cevap": "s67",
+  "bugun": "s73",
+  "acilis_imgesi_donus": "s75",
+  "tez": [
+   "s03",
+   "s14",
+   "s29",
+   "s47",
+   "s72",
+   "s75"
+  ],
+  "tohum_odeme": [
+   {
+    "tohum": "s01",
+    "odeme": "s75",
+    "ne": "the December 1941 list of who could buy a tire"
+   },
+   {
+    "tohum": "s05",
+    "odeme": "s46",
+    "ne": "a windshield sticker worth 2,880 miles"
+   },
+   {
+    "tohum": "s05",
+    "odeme": "s65",
+    "ne": "a bill of 700 million dollars"
+   },
+   {
+    "tohum": "s12",
+    "odeme": "s67",
+    "ne": "the insured warehouse in Fall River"
+   },
+   {
+    "tohum": "s13",
+    "odeme": "s74",
+    "ne": "Eisenhower's 1930 warning"
+   },
+   {
+    "tohum": "s56",
+    "odeme": "s71",
+    "ne": "Standard Oil and the government plants"
+   },
+   {
+    "tohum": "s05",
+    "odeme": "s67",
+    "ne": "the 18.5-cent price limit"
+   }
+  ],
+  "bolumler": [
+   {
+    "bas": "s06",
+    "bitis": "duz"
+   },
+   {
+    "bas": "s11",
+    "bitis": "pivot"
+   },
+   {
+    "bas": "s15",
+    "bitis": "duz"
+   },
+   {
+    "bas": "s19",
+    "bitis": "ucurum"
+   },
+   {
+    "bas": "s22",
+    "bitis": "duz"
+   },
+   {
+    "bas": "s27",
+    "bitis": "pivot"
+   },
+   {
+    "bas": "s30",
+    "bitis": "duz"
+   },
+   {
+    "bas": "s34",
+    "bitis": "ucurum"
+   },
+   {
+    "bas": "s37",
+    "bitis": "duz"
+   },
+   {
+    "bas": "s44",
+    "bitis": "ozet"
+   },
+   {
+    "bas": "s48",
+    "bitis": "duz"
+   },
+   {
+    "bas": "s53",
+    "bitis": "pivot"
+   },
+   {
+    "bas": "s58",
+    "bitis": "ucurum"
+   },
+   {
+    "bas": "s64",
+    "bitis": "duz"
+   },
+   {
+    "bas": "s70",
+    "bitis": "ozet"
+   },
+   {
+    "bas": "s73",
+    "bitis": "duz"
+   }
+  ]
+ },
+ "sahneler": [
+  {
+   "id": "s00",
+   "tip": "dosya",
+   "dosya": "001",
+   "tarih": "05.01.1942",
+   "yer": "Washington",
+   "alt": "Book II · The Second World War",
+   "metin": "",
+   "sure": 3.6
+  },
+  {
+   "id": "s01",
+   "tip": "belge",
+   "ust": "Washington, December 30, 1941",
+   "baslik": "The national tire plan",
+   "satirlar": [
+    {
+     "metin": "Who may still buy a new tire:",
+     "ipucu": "short"
+    },
+    {
+     "metin": "— Doctors",
+     "ipucu": "Doctors"
+    },
+    {
+     "metin": "— Ambulances",
+     "ipucu": "Ambulances"
+    },
+    {
+     "metin": "— Police cars, fire trucks, mail vans, buses",
+     "ipucu": "Police"
+    },
+    {
+     "metin": "“No new tires to passenger automobiles for purely personal purposes.”",
+     "ipucu": "granted",
+     "vurgu": true
+    }
+   ],
+   "dipnot": "Summary and quotation, Victory bulletin, Office for Emergency Management",
+   "metin": "Three weeks after Pearl Harbor, a government bulletin in Washington printed a short list of who could still buy a new tire. Doctors. Ambulances. Police cars, fire trucks, mail vans and buses. The last line of the plan was the one that mattered to everyone else. It granted “no new tires to passenger automobiles for purely personal purposes.”"
+  },
+  {
+   "id": "s02",
+   "tip": "arsiv",
+   "tarih": [
+    {
+     "metin": "JANUARY 1942"
+    },
+    {
+     "metin": "",
+     "ipucu": "speed"
+    }
+   ],
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "tire rationing 1942",
+     "ipucu": "January"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "rationed tires stacked warehouse 1942",
+     "ipucu": "first",
+     "kunye": {
+      "baslik": "Delivery vans, 1942 style",
+      "alt": "Greenbelt, Maryland, 1942"
+     },
+     "kirp": {
+      "alt": 0.02,
+      "ust": 0.07,
+      "sol": 0.03,
+      "sag": 0.02
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "M3 tank production LOC fsa",
+     "ipucu": "Detroit"
+    },
+    {
+     "tur": "klip",
+     "sorgu": "civilian cars factory 1942",
+     "ipucu": "civilians"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "speed limit 35 sign victory speed",
+     "ipucu": "speed"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "gasoline rationing filling station 1942",
+     "ipucu": "gasoline",
+     "kunye": {
+      "baslik": "A busy filling station",
+      "alt": "Pennsylvania Turnpike, 1942"
+     }
+    }
+   ],
+   "metin": "On January 5, 1942, tires became the first thing Americans were rationed in the war. Within weeks the car factories of Detroit stopped building cars for civilians. By the end of that year the national speed limit was 35 miles an hour, and gasoline was rationed in every state."
+  },
+  {
+   "id": "s03",
+   "tip": "arsiv",
+   "altbant": "THE SHORTAGE WAS RUBBER, NOT OIL",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Downtown section of Kilgore studded oil derricks",
+     "ipucu": "That",
+     "kunye": {
+      "baslik": "Oil derricks in downtown Kilgore",
+      "alt": "Kilgore, Texas, April 1939"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Employees at Mid-Continent Refinery Tulsa",
+     "ipucu": "produced",
+     "kunye": {
+      "baslik": "Employees at Mid-Continent Refinery",
+      "alt": "Tulsa, Oklahoma, 1943"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Franklin Roosevelt radio address microphone 1942",
+     "ipucu": "President"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Radio Address re Rubber Problem 1422 page 2",
+     "ipucu": "gasoline",
+     "kunye": {
+      "baslik": "Roosevelt's radio address on rubber",
+      "alt": "Speech file, 12 June 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.03,
+      "sol": 0,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Girl having her tire changed Southeast Washington",
+     "ipucu": "run",
+     "kunye": {
+      "baslik": "Changing a car tire",
+      "alt": "Washington, D.C., 1942"
+     }
+    }
+   ],
+   "metin": "That last step looks like an oil story. It wasn't. The United States produced more oil than any country on earth, and its President said so plainly on the radio: “When I say rubber I mean rubber. I don't mean gasoline.” The country had not run out of oil. It had run out of the thing the oil rolled on."
+  },
+  {
+   "id": "s04",
+   "tip": "rakam",
+   "buyuk": "92%",
+   "alt": "of America's normal rubber supply, cut off by Japan",
+   "kaynak": "Roosevelt, radio address, June 12, 1942",
+   "ipucu": "92",
+   "metin": "By the summer of 1942 Roosevelt put the loss at 92 percent of the normal supply, and the government stockpile would not cover a single year of the country's appetite."
+  },
+  {
+   "id": "s05",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber drive 1942 women tires",
+     "ipucu": "housewives",
+     "kunye": {
+      "baslik": "Scrap rubber drive",
+      "alt": "c. June 1942"
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber laboratory chemist 1940s",
+     "ipucu": "chemists",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "gasoline ration sticker A windshield",
+     "ipucu": "windshield",
+     "kunye": {
+      "baslik": "Class A gasoline ration coupons",
+      "alt": "Office of Price Administration, c. 1942"
+     },
+     "duzen": "kart"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "These boys need good tires 535165",
+     "ipucu": "bill",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "rationed tires 1942 national archives",
+     "ipucu": "rationed",
+     "kunye": {
+      "baslik": "Gas and tire rationing poster",
+      "alt": "c. 1942–1943"
+     },
+     "duzen": "kart"
+    }
+   ],
+   "metin": "The usual version of this story is a cheerful one: housewives with old tires, a patriotic scrap drive, and chemists who invented synthetic rubber just in time. That version is true, as far as it goes. The books from those years tell a costlier story, and we have three lines from them. A windshield sticker worth 2,880 miles a year. A bill of 700 million dollars. And a price limit of 18.5 cents a pound that, one economic historian argues, left the country's stockpile too small. This is how America rationed gasoline to save rubber, not oil, and who ended up holding the debt."
+  },
+  {
+   "id": "s06",
+   "tip": "baslik",
+   "satir1": "RUBBER",
+   "satir2": "Ninety-two percent, gone",
+   "alt": "Malaya and the Netherlands East Indies, 1941–1942",
+   "flas": true,
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "rubber plantation Malaya tapping trees",
+     "kunye": {
+      "baslik": "Burning rubber plantation",
+      "alt": "Malaya, December 1941"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "tip": "harita",
+   "ay": 12,
+   "yil": "1941",
+   "baslik": "Where America's rubber grew",
+   "bolge": [
+    {
+     "ad": "Malaysia",
+     "ipucu": "Malaya"
+    },
+    {
+     "ad": "Indonesia",
+     "ipucu": "Netherlands"
+    }
+   ],
+   "vurgu": [
+    {
+     "metin": "Malaya",
+     "lon": 101.8,
+     "lat": 4.6,
+     "ipucu": "Malaya"
+    },
+    {
+     "metin": "Netherlands East Indies",
+     "lon": 113.5,
+     "lat": -3.2,
+     "ipucu": "Netherlands"
+    },
+    {
+     "metin": "Singapore",
+     "lon": 103.82,
+     "lat": 1.35,
+     "nokta": true
+    }
+   ],
+   "metin": "Almost all of it grew in one corner of the world. Plantations in British Malaya and Britain's other Asian colonies, and in the Netherlands East Indies, supplied roughly 90 percent of America's imports, tapped by hand from trees that take six or seven years to mature."
+  },
+  {
+   "id": "s08",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "klip",
+     "sorgu": "rubber tapping latex tree plantation",
+     "ipucu": "december",
+     "kunye": {
+      "baslik": "From the film Rubber for America",
+      "alt": "Film, 1941"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Het tappen van rubber KITLV 32611",
+     "ipucu": "ordinarily",
+     "kunye": {
+      "baslik": "Tapping a rubber tree",
+      "alt": "Dutch East Indies"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "KITLV A450 tappen rubber rubberonderneming",
+     "ipucu": "from"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Afgepakte balen rubber vermoedelijk Sumatra 75881",
+     "ipucu": "exact"
+    }
+   ],
+   "metin": "In December 1941 Washington's own bulletin said the country ordinarily imported nearly 98 percent of its crude rubber from the Far East. We can argue about the exact share. We cannot find a second source."
+  },
+  {
+   "id": "s08a",
+   "tip": "grafik",
+   "ust": "U.S. RUBBER CONSUMPTION",
+   "baslik": "Long tons per year",
+   "ondalik": 0,
+   "cubuklar": [
+    [
+     "1939",
+     592000
+    ],
+    [
+     "1941",
+     775000
+    ]
+   ],
+   "metin": "Demand had been climbing for years. The country used about 592,000 long tons in 1939. In 1941 it used at least 775,000, more than any other nation."
+  },
+  {
+   "id": "s08b",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Bundesarchiv Targowi Sawod deutsche Truppen",
+     "ipucu": "germany",
+     "kunye": {
+      "baslik": "German troops with horse wagons",
+      "alt": "Near Targowi Sawod, Russia, November 1941"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Traffic jam raod Bethlehem Fairfield 8d28081v",
+     "ipucu": "rubber",
+     "kunye": {
+      "baslik": "Traffic jam as a shipyard shift leaves",
+      "alt": "Baltimore, Maryland, April 1943"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "tire factory Akron 1941 workers",
+     "ipucu": "automobile",
+     "kunye": {
+      "baslik": "Discarded tires at a recovery plant",
+      "alt": "Midwest"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "rubber latex plantation Sumatra",
+     "ipucu": "every",
+     "atla": true
+    }
+   ],
+   "metin": "Germany, by comparison, fought the war on less than 100,000 tons of rubber a year, roughly 70,000 to 98,000. The difference was the automobile. America had put a nation on rubber tires, and almost every one of those tires began as latex on another continent."
+  },
+  {
+   "id": "s09",
+   "tip": "harita",
+   "ay": 2,
+   "yil": "1942",
+   "baslik": "December 1941 – March 1942",
+   "bolge": [
+    {
+     "ad": "Malaysia",
+     "alfa": 105
+    },
+    {
+     "ad": "Indonesia",
+     "alfa": 105
+    }
+   ],
+   "oklar": [
+    {
+     "den": [
+      105.5,
+      13.0
+     ],
+     "e": [
+      101.0,
+      5.6
+     ],
+     "ipucu": "landed",
+     "egri": 0.15
+    },
+    {
+     "den": [
+      104.2,
+      0.6
+     ],
+     "e": [
+      108.0,
+      -5.3
+     ],
+     "ipucu": "Java",
+     "egri": 0.18
+    }
+   ],
+   "vurgu": [
+    {
+     "metin": "Singapore",
+     "lon": 103.82,
+     "lat": 1.35,
+     "nokta": true,
+     "ipucu": "Singapore"
+    },
+    {
+     "metin": "Java",
+     "lon": 110.4,
+     "lat": -7.4,
+     "ipucu": "Java"
+    }
+   ],
+   "metin": "Japanese troops landed in northern Malaya on December 8, 1941. Singapore surrendered on February 15, 1942, and the Allied forces on Java gave up three weeks later. In about three months the plantations that fed American factories had changed hands."
+  },
+  {
+   "id": "s09a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Ossenkarren balen geperst rubber Sumatra",
+     "ipucu": "weeks"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Group of Longshoremen Loading Cargo Ship",
+     "ipucu": "loaded"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Surrender Singapore Percival Union flag",
+     "ipucu": "lanes",
+     "kunye": {
+      "baslik": "British party going to surrender",
+      "alt": "Singapore, February 1942"
+     }
+    }
+   ],
+   "metin": "In the weeks between Pearl Harbor and the fall of Singapore, about 114,000 tons of raw rubber, everything that could be found in the Far East, were loaded for the United States. Then the shipping lanes closed."
+  },
+  {
+   "id": "s10",
+   "tip": "grafik",
+   "tur": "cizgi",
+   "ust": "U.S. CRUDE RUBBER STOCKPILE",
+   "baslik": "Long tons",
+   "ondalik": 0,
+   "noktalar": [
+    [
+     "APR 1942",
+     634000
+    ],
+    [
+     "DEC 1943",
+     140000
+    ]
+   ],
+   "metin": "What remained was a pile. The national stockpile peaked at about 634,000 long tons in April 1942. Then the war drew it down, to about 140,000 tons by the end of 1943."
+  },
+  {
+   "id": "s10a",
+   "tip": "arsiv",
+   "tarih": [
+    {
+     "metin": "JUNE 1940"
+    },
+    {
+     "metin": "",
+     "ipucu": "million"
+    }
+   ],
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Reconstruction Finance Corporation Harris Ewing",
+     "ipucu": "washington",
+     "kirp": {
+      "alt": 0,
+      "ust": 0,
+      "sol": 0.06,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Afgepakte balen rubber Tandjong-Morawa",
+     "ipucu": "million",
+     "kunye": {
+      "baslik": "Baled rubber at a plantation warehouse",
+      "alt": "Tandjong Morawa, Sumatra, c. 1940"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Lot-9436-1",
+     "ipucu": "only"
+    }
+   ],
+   "metin": "Washington had seen enough to start buying. On June 28, 1940, the Reconstruction Finance Corporation created the Rubber Reserve Company with 5 million dollars of capital, at first to buy a reserve of about 150,000 tons. Over 1940 and 1941 it contracted for 800,000 tons, but at the end of 1941 only about 503,000 were in the warehouses, with another 100,000 still at sea."
+  },
+  {
+   "id": "s11",
+   "tip": "kisi",
+   "isim": "Jesse H. Jones",
+   "unvan": "Federal Loan Administrator",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Jesse H. Jones portrait"
+    }
+   ],
+   "metin": "Why was the pile so small? Partly because it was bought like a bargain. Under Jesse Jones, Rubber Reserve would pay no more than 18.5 cents a pound, while the world price sat near 20 cents. The economic historian Alexander Field argues that a little more flexibility on price would almost certainly have bought a larger pile by April 1942."
+  },
+  {
+   "id": "s12",
+   "tip": "arsiv",
+   "tarih": "OCTOBER 1941",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Greetings from Fall River Postcard",
+     "ipucu": "October",
+     "renk": false
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Jesse Jones takes oath Federal Loan Administrator",
+     "ipucu": "Fall",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Bales of plantation rubber Brazil",
+     "ipucu": "insurance",
+     "kirp": {
+      "alt": 0.04,
+      "ust": 0,
+      "sol": 0.03,
+      "sag": 0
+     }
+    }
+   ],
+   "metin": "In October 1941 a government rubber warehouse in Fall River, Massachusetts, burned with at least 15,000 tons inside. We have Jones's answer only through Field, and it is a single line: “Good thing we have it insured.” The insurance would cover the money. Nothing could cover the missing rubber."
+  },
+  {
+   "id": "s13",
+   "tip": "kisi",
+   "isim": "Dwight D. Eisenhower",
+   "unvan": "U.S. Army major, 1930",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Dwight Eisenhower major 1930s portrait"
+    }
+   ],
+   "metin": "Had anyone seen it coming? The warning had been on file for a decade. In 1930 an Army major named Dwight Eisenhower toured rubber experiments in California, Texas and Mexico, and reported that if the sea lanes to Southeast Asia were ever cut, a shortage would rapidly become acute. Twelve years later that report looked like a forecast."
+  },
+  {
+   "id": "s14",
+   "tip": "tez",
+   "satir1": "AMERICA HAD THE OIL.",
+   "satir2": "IT HAD LOST THE RUBBER.",
+   "metin": "America had the oil, the factories and the money. It had lost the rubber, and a pile bought at no more than 18.5 cents a pound could not carry the war alone. The first bill went to the people who had never thought about rubber at all."
+  },
+  {
+   "id": "s15",
+   "tip": "baslik",
+   "satir1": "TIRES",
+   "satir2": "Five tires per car",
+   "alt": "December 1941",
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "automobile tires stacked 1942 store"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "tip": "arsiv",
+   "tarih": "DECEMBER 1941",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "tire store 1941 tires for sale",
+     "ipucu": "drivers",
+     "kunye": {
+      "baslik": "Tire store newspaper advertisement",
+      "alt": "The Morning Call, Allentown, 18 December 1941"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "no tires sign gas station 1942",
+     "ipucu": "government",
+     "kirp": {
+      "alt": 0,
+      "ust": 0.05,
+      "sol": 0.03,
+      "sag": 0.05
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "1942 Hudson Announcement Ad",
+     "ipucu": "order",
+     "kunye": {
+      "baslik": "New 1942 Hudsons advertisement",
+      "alt": "August 1941"
+     },
+     "duzen": "kart"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "tire changed Southeast Washington8d00109v",
+     "ipucu": "delivered"
+    }
+   ],
+   "metin": "The drivers came first, not the factories. In mid-December 1941 the government stopped tire sales altogether. On Christmas Eve came an order that new cars could no longer be delivered with a new spare. Four tires, and no fifth."
+  },
+  {
+   "id": "s17",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "tire rationing board 1942 volunteers",
+     "ipucu": "from",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Your Ration Board These Folks are Your Neighbors",
+     "ipucu": "local",
+     "kunye": {
+      "baslik": "Ration board poster",
+      "alt": "United States, 1945"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "farm truck tires 1942",
+     "ipucu": "about",
+     "kirp": {
+      "alt": 0,
+      "ust": 0.1,
+      "sol": 0,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "RationingBoardNOLAVachonA",
+     "ipucu": "than",
+     "kunye": {
+      "baslik": "Line at a rationing board",
+      "alt": "New Orleans, 1943 · John Vachon"
+     }
+    }
+   ],
+   "metin": "From January 5, 1942, a new tire required a certificate from a local rationing board. The boards were neighbors, not officials. By the end of the war about 5,600 local boards were run by more than 100,000 volunteers, deciding whose truck mattered and whose car could wait."
+  },
+  {
+   "id": "s18",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "tire inspection rationing 1943",
+     "ipucu": "private"
+    },
+    {
+     "tur": "klip",
+     "sorgu": "retreading tires recapping 1942",
+     "ipucu": "most",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Window of Recap Tire8c36377v",
+     "ipucu": "casings",
+     "kunye": {
+      "baslik": "Window of a tire recapping company",
+      "alt": "Washington, D.C., June 1942"
+     }
+    }
+   ],
+   "metin": "A private family could keep five tires per car, four on the wheels and one spare. For most people the only legal way to keep driving was the retread: not a new tire, but old casings with fresh rubber on the surface, if the board approved it."
+  },
+  {
+   "id": "s18a",
+   "tip": "arsiv",
+   "tarih": "JANUARY 1, 1942",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "1941 Dodge Worthington Ohio",
+     "ipucu": "dealers",
+     "kunye": {
+      "baslik": "A new Dodge at a dealership",
+      "alt": "Worthington, Ohio, 1941"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "1942 Nash Ambassador X-ray",
+     "ipucu": "model"
+    },
+    {
+     "tur": "klip",
+     "sorgu": "automobile factory Detroit January 1942",
+     "ipucu": "quota",
+     "atla": true
+    }
+   ],
+   "metin": "Car dealers were next. Orders issued on January 1, 1942, froze dealers' stocks of new passenger cars, every 1942 model and older ones driven under 1,000 miles. Detroit's quota for January was 204,848 cars, 51 percent below a year earlier."
+  },
+  {
+   "id": "s19",
+   "tip": "arsiv",
+   "tarih": "FEBRUARY 1942",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "1942 Nash last civilian car",
+     "ipucu": "then",
+     "kunye": {
+      "baslik": "Last civilian Nash car built",
+      "alt": "1942"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "M3 tank production LOC fsa.8b00695",
+     "ipucu": "february"
+    },
+    {
+     "tur": "klip",
+     "sorgu": "aircraft engine factory 1942",
+     "ipucu": "turned",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "automobile rationing certificate 1942",
+     "ipucu": "went",
+     "kunye": {
+      "baslik": "Basic mileage ration card and coupons",
+      "alt": "Marshall, Texas, c. 1942"
+     },
+     "atla": true
+    }
+   ],
+   "metin": "Then the cars themselves stopped. Detroit built its last civilian cars of the war in February 1942, and the factories turned to tanks, trucks and aircraft engines. New cars already built went into rationing too, from February 1942 until October 1945."
+  },
+  {
+   "id": "s20",
+   "tip": "grafik",
+   "ust": "HOUSEHOLDS WITH A CAR",
+   "baslik": "Share of U.S. households",
+   "birim": "%",
+   "ondalik": 0,
+   "cubuklar": [
+    [
+     "1941",
+     88
+    ],
+    [
+     "1945",
+     73
+    ]
+   ],
+   "metin": "The change showed up in the most ordinary statistic of all. About 88 percent of American households had a car in 1941. By 1945 it was about 73 percent."
+  },
+  {
+   "id": "s21",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "car on blocks garage 1943",
+     "ipucu": "fall",
+     "kunye": {
+      "baslik": "Commercial block with an auto business",
+      "alt": "Spokane, Washington, c. 1940s"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "share the ride 1943 commuters",
+     "ipucu": "towns"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "bicycle commuting war worker 1943",
+     "ipucu": "garage",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Elam Habecker read the paper",
+     "ipucu": "June",
+     "kirp": {
+      "alt": 0.02,
+      "ust": 0.05,
+      "sol": 0,
+      "sag": 0.06
+     }
+    }
+   ],
+   "metin": "That is a fall of 15 points in four years, in a country that had built its towns around the automobile. A car with worn tires and no replacement simply stayed in the garage. On the ledger, that is the first cost, and it was paid at home. Washington knew the tires alone would not be enough. In June 1942 it asked the public for something stranger."
+  },
+  {
+   "id": "s22",
+   "tip": "baslik",
+   "satir1": "SCRAP",
+   "satir2": "A penny a pound",
+   "alt": "June 15 – July 10, 1942",
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber pile 1942 drive"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "tip": "alinti",
+   "soz": "“I want to talk to you about rubber—about rubber and the war—about rubber and the American people.”",
+   "kim": "Franklin D. Roosevelt",
+   "kaynak": "Radio address, June 12, 1942",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Franklin D. Roosevelt 1942 portrait"
+    }
+   ],
+   "metin": "On June 12, 1942, Roosevelt went on the radio. “I want to talk to you about rubber—about rubber and the war—about rubber and the American people.”"
+  },
+  {
+   "id": "s24",
+   "tip": "kisi",
+   "isim": "Franklin D. Roosevelt",
+   "unvan": "President of the United States",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Franklin D. Roosevelt NARA 196898"
+    }
+   ],
+   "metin": "Modern wars, he said, could not be won without rubber, and nobody knew how much used rubber was sitting in American cellars, barns, stock rooms, garages and attics."
+  },
+  {
+   "id": "s25",
+   "tip": "arsiv",
+   "tarih": "JUNE 1942",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber drive filling station 1942",
+     "ipucu": "plan",
+     "kunye": {
+      "baslik": "Scrap rubber drive",
+      "alt": "c. June 1942"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber drive children tires 1942",
+     "ipucu": "anyone",
+     "kunye": {
+      "baslik": "Scrap rubber drive",
+      "alt": "c. June 1942"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber scale weighing 1942",
+     "ipucu": "would"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber collection truck 1942",
+     "ipucu": "penny",
+     "kunye": {
+      "baslik": "Boys Club member brings scrap rubber",
+      "alt": "Washington, D.C., c. June 1942"
+     }
+    }
+   ],
+   "metin": "The plan was simple. For two weeks, from June 15 to June 30, anyone could bring old rubber to a filling station. The station would pay at what the President called “the standard rate of a penny a pound,” or take it as a gift."
+  },
+  {
+   "id": "s25a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "rubber salvage display filling station 1942",
+     "ipucu": "instructions",
+     "kunye": {
+      "baslik": "Rubber salvage display, filling station",
+      "alt": "Washington, D.C., June 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.04,
+      "sol": 0.1,
+      "sag": 0.03
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "oil company gas station 1942",
+     "ipucu": "stations",
+     "kunye": {
+      "baslik": "Mechanic for the Amoco oil company",
+      "alt": "Washington, D.C., November 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.1,
+      "sol": 0,
+      "sag": 0.04
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Harold Ickes Petroleum Coordinator 1942",
+     "ipucu": "Ickes"
+    }
+   ],
+   "metin": "The instructions were deliberately loose. “If you think it is rubber, take it to your nearest filling station.” The stations belonged to the oil business, and Harold Ickes, the Petroleum Coordinator, ran the collection through them."
+  },
+  {
+   "id": "s26",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber hot water bottles boots 1942",
+     "ipucu": "garden",
+     "kunye": {
+      "baslik": "Rubber hose stored in a junk warehouse",
+      "alt": "Washington, D.C., 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.05,
+      "sol": 0.03,
+      "sag": 0.09
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Bing Crosby scrap rubber drive",
+     "ipucu": "Film",
+     "kunye": {
+      "baslik": "Bing Crosby at the scrap rubber drive",
+      "alt": "c. June 1942"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Hattiesburg parade scrap rubber 1942",
+     "ipucu": "parades"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber drive mountain of tires 1942",
+     "ipucu": "extended"
+    }
+   ],
+   "metin": "People emptied cellars, barns and garages. They brought garden hoses, rubber boots, bathing caps, hot-water bottles and floor mats. Film stars posed beside the piles, and towns held parades for the trucks. The drive was extended into July."
+  },
+  {
+   "id": "s27",
+   "tip": "rakam",
+   "buyuk": "5.07 LB",
+   "alt": "of scrap rubber per American",
+   "kaynak": "Harold Ickes, as reported by Time, 1942",
+   "ipucu": "5.07",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Harold Ickes portrait 1940s"
+    }
+   ],
+   "metin": "How much did it bring in? Near the end of the drive Ickes reported 334,293 tons. That came to only 5.07 pounds per person, and Time magazine reported that he saw the result as a disappointment."
+  },
+  {
+   "id": "s27a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "scrap rubber pile tons 1942",
+     "ipucu": "have",
+     "kirp": {
+      "alt": 0,
+      "ust": 0.06,
+      "sol": 0,
+      "sag": 0.05
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "discarded casings recovery plant 1941",
+     "ipucu": "about"
+    },
+    {
+     "tur": "klip",
+     "sorgu": "rubber reclaim factory 1942",
+     "ipucu": "inflated",
+     "atla": true
+    }
+   ],
+   "metin": "We don't have a firm count. Ickes's figure came four days before the end. A presidential committee later gave about 400,000 tons in one place and a reported 450,000 in another, and warned that double reporting had inflated the totals. Whatever the total, that committee expected it to yield only about 300,000 tons of reclaimed rubber."
+  },
+  {
+   "id": "s28",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "scrap tires recovery plant 1941 acres",
+     "ipucu": "deeper",
+     "kunye": {
+      "baslik": "Scrap pile in a vacant lot",
+      "alt": "Lancaster, Pennsylvania, November 1942"
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "rubber reclaiming plant 1940s",
+     "ipucu": "warned",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "recapping shop after the application of camelback",
+     "ipucu": "limited",
+     "kunye": {
+      "baslik": "Retreaded tire leaving the mold",
+      "alt": "Holabird depot, Baltimore, May 1943"
+     },
+     "kirp": {
+      "alt": 0.04,
+      "ust": 0.04,
+      "sol": 0.07,
+      "sag": 0.03
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "B-17 bomber landing gear tires 1943",
+     "ipucu": "civilian",
+     "kunye": {
+      "baslik": "B-26 bomber production",
+      "alt": "Baltimore, Maryland, 1941"
+     }
+    }
+   ],
+   "metin": "The deeper problem was chemistry, not patriotism. The same committee warned that reclaimed rubber was “inferior to natural rubber,” with limited use as a substitute. Old garden hoses went into retreads and civilian goods. They did not go into bomber tires."
+  },
+  {
+   "id": "s29",
+   "tip": "tez",
+   "satir1": "THE SCRAP DRIVE BOUGHT TIME.",
+   "satir2": "IT COULD NOT BUY RUBBER.",
+   "metin": "The scrap drive bought time and good headlines. It could not buy the one thing an army needed, which was new rubber, in hundreds of thousands of tons, every year. In the ledger it is a small credit: rubber the public sold to the government for a penny a pound."
+  },
+  {
+   "id": "s30",
+   "tip": "baslik",
+   "satir1": "LATEX",
+   "satir2": "Ford's twenty-million-dollar jungle",
+   "alt": "Fordlândia, Brazil",
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Ford rubber plantation Brazil 1940",
+     "kunye": {
+      "baslik": "Fordlândia from the air",
+      "alt": "Tapajós River, Brazil, 1934"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "tip": "harita",
+   "ay": 1,
+   "yil": "1942",
+   "baslik": "Henry Ford's plantations",
+   "vurgu": [
+    {
+     "metin": "Fordlândia",
+     "lon": -55.5,
+     "lat": -3.83,
+     "nokta": true,
+     "ipucu": "Fordlândia"
+    },
+    {
+     "metin": "Amazon",
+     "lon": -61.0,
+     "lat": -1.2,
+     "ipucu": "Amazon"
+    },
+    {
+     "metin": "Atlantic Ocean",
+     "lon": -34.5,
+     "lat": 1.5
+    }
+   ],
+   "metin": "Where else could rubber come from? The obvious answer was the Amazon, where the rubber tree had come from in the first place. Henry Ford had bet on it since the late 1920s, clearing jungle along the Tapajós River for a company town called Fordlândia."
+  },
+  {
+   "id": "s32",
+   "tip": "kisi",
+   "isim": "Henry Ford",
+   "unvan": "Founder, Ford Motor Company",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Henry Ford portrait 1930s"
+    }
+   ],
+   "metin": "Ford put about 20 million dollars into his Brazilian plantations. Pests and disease ruined the trees, and when the land was sold back to Brazil in 1945 he recovered only about 250,000 dollars. Not a single drop of its latex ever went into a Ford car."
+  },
+  {
+   "id": "s33",
+   "tip": "arsiv",
+   "tarih": [
+    {
+     "metin": "1942–1944 · BRAZIL"
+    },
+    {
+     "metin": "",
+     "ipucu": "rubber"
+    }
+   ],
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Cartaz da Batalha da Borracha",
+     "ipucu": "washington",
+     "kunye": {
+      "baslik": "Brazil's 'Battle for Rubber' poster",
+      "alt": "Jean-Pierre Chabloz, 1943"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "lower Amazon 14585709838",
+     "ipucu": "rubber"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Manaus rubber boats river 1940s",
+     "ipucu": "latin",
+     "atla": true
+    }
+   ],
+   "metin": "Washington tried the wild trees instead, not new plantations. With American money, Brazil recruited tens of thousands of workers to tap rubber deep in the forest. Wartime forecasts ran from about 50,000 to 120,000 tons a year. Actual deliveries from all of Latin America were about 26,000 tons in 1943 and about 33,000 in 1944, a small fraction of one year's American use."
+  },
+  {
+   "id": "s34",
+   "tip": "harita",
+   "ay": 4,
+   "yil": "1942",
+   "baslik": "The guayule project",
+   "vurgu": [
+    {
+     "metin": "Salinas",
+     "lon": -121.65,
+     "lat": 36.68,
+     "nokta": true,
+     "ipucu": "Salinas"
+    },
+    {
+     "metin": "Manzanar",
+     "lon": -118.15,
+     "lat": 36.73,
+     "nokta": true
+    },
+    {
+     "metin": "California",
+     "lon": -118.6,
+     "lat": 35.2
+    }
+   ],
+   "metin": "At home the hope was a hardy shrub from the dry Southwest called guayule. The Emergency Rubber Act of March 5, 1942, gave the Forest Service a crash program run from Salinas, California, with about 1,000 scientists, and Congress later raised the acreage it could plant to 500,000."
+  },
+  {
+   "id": "s35",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Manzanar guayule lath house 1942",
+     "ipucu": "Manzanar",
+     "kunye": {
+      "baslik": "Guayule beds in the lath house",
+      "alt": "Manzanar, California"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "guayule nursery California 1942",
+     "ipucu": "hybrids",
+     "kunye": {
+      "baslik": "Walter Watanabe and George Yokomizo",
+      "alt": "Manzanar, California, 29 June 1942"
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "guayule production rubber 1943",
+     "ipucu": "irrigation",
+     "atla": true
+    }
+   ],
+   "metin": "Some of the best guayule work happened behind barbed wire. At the Manzanar camp, incarcerated Japanese American scientists working with the Caltech biologist Robert Emerson bred hybrids that tested stronger than the Salinas product, until camp officials cut off their irrigation water."
+  },
+  {
+   "id": "s36",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Russian dandelion kok-saghyz rubber",
+     "ipucu": "even",
+     "kunye": {
+      "baslik": "American-grown kok-saghyz",
+      "alt": "United States, 1940s"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "kok-saghyz test plot 1943",
+     "ipucu": "test",
+     "kunye": {
+      "baslik": "Kok-saghyz field beside drying beans",
+      "alt": "Saginaw Farms, September 1943"
+     },
+     "kirp": {
+      "alt": 0.06,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0.03
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "guayule agricultural machinery experiments 1943",
+     "ipucu": "guayule",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Manzanar lath house NARA 538024",
+     "ipucu": "million",
+     "kunye": {
+      "baslik": "Guayule seedlings in milk cartons",
+      "alt": "Manzanar, California, 28 June 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0.02
+     }
+    }
+   ],
+   "metin": "Even a Soviet dandelion, kok-saghyz, got a trial: Soviet seed arrived in 1942, and test plots were planted across the country. By the end of the war the guayule program had produced just over 3 million pounds of rubber. Nature needed years. Washington had months, not years."
+  },
+  {
+   "id": "s37",
+   "tip": "baslik",
+   "satir1": "MILES",
+   "satir2": "2,880 miles a year",
+   "alt": "Washington, September 1942",
+   "flas": true,
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "gasoline ration book 1942",
+     "kunye": {
+      "baslik": "A busy filling station",
+      "alt": "Pennsylvania Turnpike, 1942"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "tip": "arsiv",
+   "tarih": "AUGUST 1942",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "U.S. Capitol dome LCCN2016863024",
+     "ipucu": "Congress"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Wheat farm Walla Walla 1a34226v",
+     "ipucu": "farm",
+     "kunye": {
+      "baslik": "Wheat farm",
+      "alt": "Walla Walla, Washington"
+     },
+     "renk": false
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Jack Delano Grain elevators Amarillo 1943",
+     "ipucu": "alcohol",
+     "kunye": {
+      "baslik": "Grain elevators",
+      "alt": "Amarillo, Texas"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Veto Message Synthetic Rubber 1425 page 6",
+     "ipucu": "vetoed",
+     "kunye": {
+      "baslik": "Roosevelt's draft veto message",
+      "alt": "Synthetic rubber bill, 6 August 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.03,
+      "sol": 0,
+      "sag": 0
+     }
+    }
+   ],
+   "metin": "By August the rubber question had turned into a fight in Congress. The farm states pushed a bill for an independent agency that would make rubber from grain alcohol. On August 6, 1942, Roosevelt vetoed it, and the same day asked Bernard Baruch to investigate the whole program."
+  },
+  {
+   "id": "s39",
+   "tip": "kisi",
+   "isim": "Bernard M. Baruch",
+   "unvan": "Chairman, Rubber Survey Committee",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "BARUCH BERNARD 2"
+    }
+   ],
+   "metin": "Baruch, the financier who had run war production in 1918, was given two university presidents to serve with him, James Conant of Harvard and Karl Compton of MIT. They had five weeks."
+  },
+  {
+   "id": "s40",
+   "tip": "belge",
+   "ust": "Washington, September 10, 1942",
+   "baslik": "Report of the Rubber Survey Committee",
+   "satirlar": [
+    {
+     "metin": "“We find the existing situation to be so dangerous",
+     "ipucu": "find"
+    },
+    {
+     "metin": "that unless corrective measures are taken immediately",
+     "ipucu": "unless"
+    },
+    {
+     "metin": "this country will face both a military and a civilian collapse.”",
+     "ipucu": "country",
+     "vurgu": true
+    }
+   ],
+   "dipnot": "Quotation from the letter of transmittal",
+   "metin": "Their report reached Congress on September 10, 1942, and the first page softened nothing. “We find the existing situation to be so dangerous that unless corrective measures are taken immediately this country will face both a military and a civilian collapse.”"
+  },
+  {
+   "id": "s41",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "worn tires 1942 tire inspection",
+     "ipucu": "Civilian",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Worn Tire Oak Ridge",
+     "ipucu": "eight",
+     "kunye": {
+      "baslik": "Worn-out tire",
+      "alt": "Oak Ridge, Tennessee, 1944 · Ed Westcott"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Rubber Survey Committee report 1942",
+     "ipucu": "borrowed",
+     "atla": true
+    }
+   ],
+   "metin": "Inside were the numbers. Civilian tires were wearing out eight times faster than they were being replaced. In the committee's own phrase, the nation was “driving on rubber borrowed from a happier past.”"
+  },
+  {
+   "id": "s41a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "save rubber for victory",
+     "ipucu": "heading",
+     "kunye": {
+      "baslik": "Car-sharing poster",
+      "alt": "Philadelphia, 1941–1943"
+     },
+     "duzen": "kart"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Roosevelt Seated at his Desk in the Oval Office",
+     "ipucu": "November"
+    }
+   ],
+   "metin": "One heading in the report summed up the problem in five words: “We Are a ‘Have Not’ Nation.” In November Roosevelt repeated it in a letter: “In rubber we are a have-not Nation.”"
+  },
+  {
+   "id": "s42",
+   "tip": "grafik",
+   "ust": "THE RUBBER BALANCE SHEET, 1942–1943",
+   "baslik": "Tons",
+   "ondalik": 0,
+   "cubuklar": [
+    [
+     "STOCKS, JULY 1942",
+     578000
+    ],
+    [
+     "IMPORTS TO 1944",
+     53000
+    ],
+    [
+     "DEMAND TO 1944",
+     842000
+    ]
+   ],
+   "metin": "The report laid it out like a balance sheet. Stocks on July 1, 1942: 578,000 tons. Imports expected before 1944: just 53,000. Military and essential demand over the same months: 842,000. The gap, 211,000 tons, had to come from factories that did not yet exist."
+  },
+  {
+   "id": "s44",
+   "tip": "kisi",
+   "isim": "William M. Jeffers",
+   "unvan": "Rubber Director, 1942–1943",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Railroad executive William Jeffers Los Angeles",
+     "kunye": {
+      "baslik": "William Jeffers, Union Pacific",
+      "alt": "Los Angeles, 1935"
+     }
+    }
+   ],
+   "metin": "On September 17 an executive order created a Rubber Director with power over other agencies. The job went to William Jeffers, president of the Union Pacific railroad, and the newspapers called him the rubber czar. His first big order told the price office to ration gasoline across the whole country."
+  },
+  {
+   "id": "s43",
+   "tip": "cizelge",
+   "etiket": "THE BARUCH REMEDY",
+   "notlar": [
+    {
+     "ust": "SEPT 25, 1942",
+     "metin": "Ration gasoline everywhere",
+     "ipucu": "September"
+    },
+    {
+     "ust": "OCT 1, 1942",
+     "metin": "35 miles an hour",
+     "ipucu": "speed"
+    },
+    {
+     "ust": "DEC 1, 1942",
+     "metin": "Rationing in every state",
+     "ipucu": "December"
+    }
+   ],
+   "metin": "Then the orders came in sequence. Nationwide gasoline rationing was ordered on September 25. The speed limit dropped to 35 miles an hour on October 1. And on December 1, the rationing reached every state."
+  },
+  {
+   "id": "s43a",
+   "tip": "arsiv",
+   "tarih": "OCTOBER 1942",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "gasoline ration sticker windshield 1942",
+     "ipucu": "sticker",
+     "kunye": {
+      "baslik": "Class A gasoline ration coupons",
+      "alt": "Office of Price Administration, c. 1942"
+     },
+     "duzen": "kart"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "war workers carpool 1942 factory",
+     "ipucu": "War",
+     "kunye": {
+      "baslik": "Woman trained on an aircraft engine",
+      "alt": "Long Beach, California, October 1942"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Shoe store on main street 8d10275v",
+     "ipucu": "October",
+     "kunye": {
+      "baslik": "Shoe store on Main Street",
+      "alt": "Lititz, Pennsylvania"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.06,
+      "sol": 0,
+      "sag": 0.05
+     }
+    }
+   ],
+   "metin": "The ration came as a sticker on the windshield. Most drivers got an “A”, worth a few gallons a week. War workers got a “B”, about 8 to 10 gallons. Essential occupations got a “C”, with no fixed limit. In early October officials announced that obeying the 35-mile limit would become a basic requirement for both the gasoline and the tire ration. By then even rubber boots were rationed."
+  },
+  {
+   "id": "s45",
+   "tip": "arsiv",
+   "tarih": [
+    {
+     "metin": "MAY 1942"
+    },
+    {
+     "metin": "DECEMBER 1942",
+     "ipucu": "Everywhere"
+    }
+   ],
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "gasoline rationing East Coast May 1942",
+     "ipucu": "East",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "oil tanker sunk 1942 Atlantic",
+     "ipucu": "tanker",
+     "kunye": {
+      "baslik": "Tanker R. P. Resor burning",
+      "alt": "Off the New Jersey coast, February 1942"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "gas station line rationing December 1942",
+     "ipucu": "Everywhere",
+     "kunye": {
+      "baslik": "Cars waiting for a gas station to open",
+      "alt": "Washington, D.C., 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0.07
+     }
+    }
+   ],
+   "metin": "On the East Coast, gasoline had been rationed since May because tankers were being sunk and fuel could not get through. Everywhere else, the reason was rubber, and the President's letter said it in one sentence: “They must have rubber.”"
+  },
+  {
+   "id": "s46",
+   "tip": "arsiv",
+   "altbant": "EVERY MILE NOT DRIVEN WAS RUBBER SAVED",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "gasoline ration A sticker windshield 1942",
+     "ipucu": "sticker",
+     "kunye": {
+      "baslik": "Car-sharing poster",
+      "alt": "War Production Board, c. 1942–1943"
+     },
+     "duzen": "kart"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "gasoline ration coupons book A 1942",
+     "ipucu": "2,880"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Bethlehem Fairfield shipyard 8d28081v",
+     "ipucu": "committee",
+     "kunye": {
+      "baslik": "Traffic jam as a shipyard shift leaves",
+      "alt": "Baltimore, Maryland, April 1943"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Second Avenue Detroit 1a35407u",
+     "ipucu": "driven",
+     "kirp": {
+      "alt": 0.04,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0
+     }
+    }
+   ],
+   "metin": "Here is the first of our three lines. The basic “A” sticker on a family windshield allowed enough gasoline for 2,880 miles a year. The committee had estimated that the average car covered about 6,700 miles a year, and wanted it cut to 5,000. The sticker allowed little more than half of even that target. Every mile not driven was rubber saved."
+  },
+  {
+   "id": "s47",
+   "tip": "tez",
+   "satir1": "THE RATION BOOK COUNTED GALLONS.",
+   "satir2": "IT WAS COUNTING TIRES.",
+   "metin": "The ration book counted gallons. What it was really counting was tires."
+  },
+  {
+   "id": "s48",
+   "tip": "baslik",
+   "satir1": "SYNTHETIC",
+   "satir2": "From 3,721 tons to 756,042",
+   "alt": "1942–1945",
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "synthetic rubber plant 1944",
+     "kunye": {
+      "baslik": "Butadiene and styrene storage spheres",
+      "alt": "Sarnia, September 1944"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "klip",
+     "sorgu": "butadiene plant 1941",
+     "ipucu": "factory",
+     "atla": true
+    },
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber laboratory 1942",
+     "ipucu": "Germany",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Dow Chemical Styrene plant 39a9aa548729e0d645bd262e08ba394b",
+     "ipucu": "chains"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "These boys need good tires synthetic rubber",
+     "ipucu": "120,000"
+    }
+   ],
+   "metin": "The factory answer already had a name. GR-S, for Government Rubber-Styrene, was a general-purpose rubber chemically similar to Germany's Buna-S. It was made by joining two chemicals, butadiene and styrene, into long chains, and in December 1941 the government planned to make 120,000 tons of it a year."
+  },
+  {
+   "id": "s49a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Goodrich Rubber Company Akron 61376",
+     "ipucu": "american"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Ameripol synthetic rubber tire 1940",
+     "ipucu": "goodrich",
+     "kunye": {
+      "baslik": "Synthetic rubber leaving a rolling mill",
+      "alt": "B.F. Goodrich plant, Akron, 1941"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Ask Me About Tires Made with Synthetic Rubber",
+     "ipucu": "blended",
+     "kunye": {
+      "baslik": "Goodrich synthetic rubber tire advert",
+      "alt": "Saturday Evening Post, 2 May 1942"
+     }
+    }
+   ],
+   "metin": "American chemists were not starting from zero. In 1940 Waldo Semon of B.F. Goodrich had announced Ameripol, a synthetic rubber for tires, blended with natural rubber. What did not exist was the scale."
+  },
+  {
+   "id": "s50",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "BARUCH BERNARD 2",
+     "ipucu": "baruch",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Goodyear synthetic rubber 1943",
+     "ipucu": "synthetics",
+     "kunye": {
+      "baslik": "Goodyear Chemigum advertisement",
+      "alt": "1943"
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "Firestone synthetic rubber plant Akron 1944",
+     "ipucu": "handed",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Mechanical crew Baton Rouge Esso Refinery",
+     "ipucu": "firestone",
+     "kunye": {
+      "baslik": "Refinery crew lining up for pay",
+      "alt": "Baton Rouge Esso Refinery, December 1943"
+     }
+    }
+   ],
+   "metin": "The Baruch Committee raised the target to roughly 1,100,000 tons of all synthetics. To reach it, the government built 51 plants and handed them to private companies to run, among them Goodyear, Firestone, U.S. Rubber, B.F. Goodrich and Standard Oil of New Jersey."
+  },
+  {
+   "id": "s50a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Institute plant tanks wv1",
+     "ipucu": "alcohol",
+     "kirp": {
+      "alt": 0.06,
+      "ust": 0,
+      "sol": 0.02,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "butadiene plant construction 1943",
+     "ipucu": "quick",
+     "atla": true
+    }
+   ],
+   "metin": "The committee also ordered alcohol plants for 100 million gallons a year and 100,000 tons of what it called “quick butadiene”: plants built fast, from whatever equipment could be found."
+  },
+  {
+   "id": "s51",
+   "tip": "harita",
+   "ay": 3,
+   "yil": "1943",
+   "baslik": "Government rubber plants (selection)",
+   "vurgu": [
+    {
+     "metin": "Institute",
+     "lon": -81.76,
+     "lat": 38.38,
+     "nokta": true,
+     "ipucu": "Institute"
+    },
+    {
+     "metin": "Akron",
+     "lon": -81.52,
+     "lat": 41.08,
+     "nokta": true,
+     "ipucu": "Akron"
+    },
+    {
+     "metin": "Baton Rouge",
+     "lon": -91.15,
+     "lat": 30.45,
+     "nokta": true,
+     "ipucu": "Standard"
+    }
+   ],
+   "metin": "The first shipment of Buna-S left a West Virginia town actually named Institute, on March 31, 1943. Union Carbide made the butadiene there, from alcohol, and U.S. Rubber made the rubber. In Akron, the old tire capital, Firestone ran a synthetic plant of its own, and Standard's engineers worked at Baton Rouge."
+  },
+  {
+   "id": "s52",
+   "tip": "grafik",
+   "tur": "cizgi",
+   "ust": "GR-S SYNTHETIC RUBBER OUTPUT",
+   "baslik": "Tons per year",
+   "ondalik": 0,
+   "noktalar": [
+    [
+     "1942",
+     3721
+    ],
+    [
+     "1943",
+     182259
+    ],
+    [
+     "1944",
+     670268
+    ],
+    [
+     "1945",
+     756042
+    ]
+   ],
+   "metin": "The output curve is the steepest line in this file. 3,721 tons in 1942. 182,259 in 1943. 670,268 in 1944. And 756,042 tons in 1945, nearly everything the country had used before the war."
+  },
+  {
+   "id": "s52a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber production line 1944",
+     "ipucu": "pounds",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Chemical factory stacks wv1",
+     "ipucu": "Institute",
+     "kunye": {
+      "baslik": "Chemical plant smokestacks",
+      "alt": "Near Institute, West Virginia, 1943"
+     }
+    }
+   ],
+   "metin": "By the end of the war American plants had made about 3 billion pounds of synthetic rubber. Institute alone turned out 131,000 tons of butadiene in 1944."
+  },
+  {
+   "id": "s53",
+   "tip": "arsiv",
+   "tarih": "1929",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "IG-Farben100RM",
+     "ipucu": "Germany",
+     "kunye": {
+      "baslik": "IG Farben share certificate",
+      "alt": "Frankfurt am Main"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "26 Broadway Wurts",
+     "ipucu": "Standard",
+     "kunye": {
+      "baslik": "Standard Oil Building, 26 Broadway",
+      "alt": "New York, c. 1930"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "stock certificate 1929 shares",
+     "ipucu": "shares",
+     "atla": true
+    }
+   ],
+   "metin": "The program also carried a second ledger, and it ran through Germany. In 1929 Standard Oil of New Jersey and the German chemical giant IG Farben signed agreements to divide their fields and share patents. Standard handed the German firm 546,011 of its own shares, worth tens of millions of dollars."
+  },
+  {
+   "id": "s54",
+   "tip": "kisi",
+   "isim": "Thurman Arnold",
+   "unvan": "Assistant Attorney General, Antitrust Division",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Thurman Arnold portrait",
+     "kunye": {
+      "baslik": "Thurman Arnold",
+      "alt": "Harris & Ewing, 1939"
+     }
+    }
+   ],
+   "metin": "Through those agreements Standard held the American rights to Farben's Buna process. In 1942 the Justice Department's antitrust chief, Thurman Arnold, went after the arrangements in court. Standard pleaded no contest, and the case closed with a consent decree on March 25, 1942."
+  },
+  {
+   "id": "s55",
+   "tip": "kisi",
+   "isim": "Harry S. Truman",
+   "unvan": "U.S. Senator, Missouri",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Harry Truman LCCN2016890263 Crop"
+    }
+   ],
+   "metin": "That spring Arnold told a Senate committee chaired by Harry Truman that Standard had held up American synthetic rubber. According to Time magazine, Truman shouted one word: “Treason!”"
+  },
+  {
+   "id": "s56",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "W. S. Farish Standard Oil president",
+     "ipucu": "president",
+     "kunye": {
+      "baslik": "W. S. Farish, Standard Oil (N.J.)",
+      "alt": "Harris & Ewing, 1939"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Clerks Reconstruction Finance Corporation checking records",
+     "ipucu": "washington",
+     "kirp": {
+      "alt": 0.05,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Crude-oil pipe stills Baton Rouge Esso",
+     "ipucu": "reserve",
+     "kunye": {
+      "baslik": "Esso refinery at Baton Rouge",
+      "alt": "Baton Rouge, Louisiana, c. 1945"
+     }
+    }
+   ],
+   "metin": "Standard's president, William Farish, answered that synthetic rubber had cost far more than natural rubber, so no one would buy it, and that Washington had refused to pay for plants. The paper trail supports part of his case. In September 1941 Rubber Reserve ordered Standard to stop engineering a government butadiene plant at Baton Rouge. Standard kept designing it at its own expense."
+  },
+  {
+   "id": "s56a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Patent Office files LCCN2016877282",
+     "ipucu": "standard",
+     "kunye": {
+      "baslik": "U.S. Patent Office file room",
+      "alt": "Washington, D.C., 1940"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Department of Justice building under construction",
+     "ipucu": "time"
+    }
+   ],
+   "metin": "Standard had also pooled its Buna patents with the rest of the industry on December 19, 1941. And Time magazine reported that the decree itself dropped Arnold's charge that Standard had held up the program."
+  },
+  {
+   "id": "s57",
+   "tip": "tez",
+   "satir1": "THE HEADLINE SAID TREASON.",
+   "satir2": "THE DOCUMENTS SAY DELAY.",
+   "metin": "The headline said treason. The documents we have say something smaller and more expensive: delay, on every side of the table, paid for later in tons and in dollars. That is the second cost in the ledger."
+  },
+  {
+   "id": "s58",
+   "tip": "baslik",
+   "satir1": "ALCOHOL",
+   "satir2": "Grain, not oil",
+   "alt": "Butadiene, 1943",
+   "flas": true,
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "grain elevator 1943",
+     "kunye": {
+      "baslik": "Grain elevator",
+      "alt": "Caldwell, Idaho, July 1941"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s59",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "oil refinery 1943 towers",
+     "ipucu": "here",
+     "kunye": {
+      "baslik": "Oil refinery de-waxing plant",
+      "alt": "Tulsa, Oklahoma, c. 1943"
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "industrial alcohol plant 1943",
+     "ipucu": "child",
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "corn harvest Iowa 1943",
+     "ipucu": "about",
+     "kunye": {
+      "baslik": "Harvesting corn",
+      "alt": "Pie Town, New Mexico, October 1940"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Shelby County Iowa corn sealed granaries",
+     "ipucu": "distilled",
+     "kunye": {
+      "baslik": "Corn sealed in farm granaries",
+      "alt": "Shelby County, Iowa, May 1941"
+     }
+    }
+   ],
+   "metin": "Here is the line that does not fit the usual story. Synthetic rubber is remembered as a child of the oil industry. In 1943, its first big year, it mostly was not. About 83 percent of the butadiene for Buna-S came from alcohol, much of it distilled from grain, the route the farm bloc had pushed in a bill the President vetoed."
+  },
+  {
+   "id": "s60",
+   "tip": "grafik",
+   "ust": "BUTADIENE FROM ALCOHOL",
+   "baslik": "Share of Buna-S butadiene",
+   "birim": "%",
+   "ondalik": 0,
+   "cubuklar": [
+    [
+     "1943",
+     83
+    ],
+    [
+     "1944",
+     65
+    ]
+   ],
+   "metin": "The figures come from a Senate study published in 1959. 83 percent from alcohol in 1943, and about 65 percent in 1944. In August 1944 the alcohol plants were running at nearly twice their rated capacity."
+  },
+  {
+   "id": "s60a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Institute plant tanks wv1",
+     "ipucu": "institute",
+     "kunye": {
+      "baslik": "Grain alcohol and butadiene tanks",
+      "alt": "Institute, West Virginia"
+     },
+     "kirp": {
+      "alt": 0.06,
+      "ust": 0,
+      "sol": 0.02,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Chemical factory stacks wv1",
+     "ipucu": "route",
+     "kunye": {
+      "baslik": "Chemical plant smokestacks",
+      "alt": "Near Institute, West Virginia, 1943"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Bernard Baruch at White House",
+     "ipucu": "capacity",
+     "kunye": {
+      "baslik": "Bernard M. Baruch",
+      "alt": "White House, 1938"
+     }
+    }
+   ],
+   "metin": "The Institute plant alone made about 60 percent of the alcohol-based Buna-S in the country. The alcohol route that Roosevelt's veto had seemed to bury in August came back in September, as 100 million gallons of alcohol capacity in the Baruch plan. The farm bloc lost the vote and won the argument."
+  },
+  {
+   "id": "s61",
+   "tip": "belge",
+   "ust": "U.S. Senate, Study No. 18, 1959",
+   "baslik": "Synthetic rubber under government direction",
+   "satirlar": [
+    {
+     "metin": "Most petroleum-butadiene construction “was waste” as war planning.",
+     "ipucu": "most",
+     "vurgu": true
+    },
+    {
+     "metin": "Secondhand equipment in the quick plants: “false economy.”",
+     "ipucu": "secondhand"
+    }
+   ],
+   "dipnot": "Summary with quotations, Senate Judiciary Subcommittee on Patents, 1959",
+   "metin": "The study's author, the economist Robert Solo, reached a blunt verdict. Judged as war planning, most of the petroleum butadiene construction “was waste.” The Rubber Director's own office had already admitted that putting secondhand equipment into the quick plants “was false economy.”"
+  },
+  {
+   "id": "s62",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Mid-Continent refinery Tulsa",
+     "ipucu": "petroleum",
+     "kunye": {
+      "baslik": "Refinery workers",
+      "alt": "Tulsa, Oklahoma, c. 1943"
+     },
+     "kirp": {
+      "alt": 0.03,
+      "ust": 0,
+      "sol": 0.02,
+      "sag": 0.03
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "B-17F Flying Fortresses in flight with contrails",
+     "ipucu": "capacity",
+     "kunye": {
+      "baslik": "B-17F bombers, Eighth Air Force",
+      "alt": "Over Europe · Sgt. Stanley M. Smith"
+     },
+     "kirp": {
+      "alt": 0.06,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0.04
+     }
+    }
+   ],
+   "metin": "Petroleum butadiene had a second cost, and it was not just money. It competed for refinery capacity with 100-octane aviation fuel, the gasoline of the bomber war."
+  },
+  {
+   "id": "s63",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber tire factory 1944",
+     "ipucu": "oil",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "good job air cleaner army truck Fort Knox",
+     "ipucu": "Army",
+     "kunye": {
+      "baslik": "Army truck mechanic",
+      "alt": "Fort Knox, Kentucky · Alfred T. Palmer"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "granaries located near Irwin Village",
+     "ipucu": "Midwestern"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Treasury Department 1943",
+     "ipucu": "pay"
+    }
+   ],
+   "metin": "None of this made the oil companies wrong about the long run. Petroleum butadiene took over the industry later. But in the years that mattered most, much of the synthetic rubber under the Army's trucks began as Midwestern grain. And someone had to pay for all of it."
+  },
+  {
+   "id": "s64",
+   "tip": "baslik",
+   "satir1": "COST",
+   "satir2": "A Manhattan Project in rubber",
+   "alt": "1942–1955",
+   "flas": true,
+   "metin": "",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "synthetic rubber plant aerial 1944",
+     "kunye": {
+      "baslik": "Butadiene and styrene storage spheres",
+      "alt": "Sarnia, September 1944"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s65",
+   "tip": "rakam",
+   "buyuk": "$700 MILLION",
+   "alt": "to build 51 government synthetic rubber plants",
+   "ipucu": "700",
+   "metin": "Who paid? Not the companies. Here is the second of our three lines. The 51 plants cost the public about 700 million dollars to build, and roughly 2 million dollars a day to run."
+  },
+  {
+   "id": "s66",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "synthetic rubber plant workers 1944",
+     "ipucu": "field",
+     "kunye": {
+      "baslik": "Synthetic rubber leaving a rolling mill",
+      "alt": "B.F. Goodrich plant, Akron, 1941"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "1945 K-25 Plant Aerial",
+     "ipucu": "billion",
+     "kunye": {
+      "baslik": "K-25 plant from the air",
+      "alt": "Oak Ridge, Tennessee, 1945 · Ed Westcott"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Early Construction K-25 roll60",
+     "ipucu": "estimate",
+     "kunye": {
+      "baslik": "Building the K-25 plant",
+      "alt": "Oak Ridge, Tennessee, 1943 · Ed Westcott"
+     }
+    }
+   ],
+   "metin": "Field has added it up. Construction plus two years of operation came to a little over 2 billion dollars, which he puts at about as much as the Manhattan Project. That is his estimate, not an official total, but the order of magnitude is hard to dispute."
+  },
+  {
+   "id": "s67",
+   "tip": "arsiv",
+   "altbant": "THE CHEAPER INSURANCE WAS A BIGGER PILE",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "balen verpakte rubber IRSS Morawa",
+     "ipucu": "then"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "rubber warehouse 1941",
+     "ipucu": "around",
+     "kunye": {
+      "baslik": "Rubber hose stored in a junk warehouse",
+      "alt": "Washington, D.C., 1942"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.05,
+      "sol": 0.03,
+      "sag": 0.09
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Bales of plantation rubber Brazil",
+     "ipucu": "policy",
+     "kirp": {
+      "alt": 0.04,
+      "ust": 0,
+      "sol": 0.03,
+      "sag": 0
+     }
+    }
+   ],
+   "metin": "Then comes the third line, the price limit. Field ran the counterfactual. About 600 million dollars more spent on natural rubber before Pearl Harbor, around 780 million with storage, could have replaced the synthetic industry's entire wartime output. The insurance America needed in 1941 was not a policy on a warehouse in Fall River. It was a bigger pile of rubber, bought when it cost 20 cents a pound or less."
+  },
+  {
+   "id": "s68",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber plant operation 1944",
+     "ipucu": "companies",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Reconstruction Finance Corporation office 1942",
+     "ipucu": "fee",
+     "kunye": {
+      "baslik": "Defense Plant Corporation records",
+      "alt": "August 1944"
+     },
+     "atla": true
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Dow Chemical Company Styrene plant",
+     "ipucu": "1959"
+    }
+   ],
+   "metin": "The companies that ran the plants carried very little of that risk. The public carried it, not the operators. They were paid a fixed fee per pound, plus pooled royalties, from an eighth to three-eighths of a cent per pound of butadiene under the oil industry's agreement. The 1959 Senate study found that this left them “no profit incentive” to improve the plants they were running."
+  },
+  {
+   "id": "s69",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "army truck tires 1944",
+     "ipucu": "crisis",
+     "kunye": {
+      "baslik": "Soldier checking an Army truck tire",
+      "alt": "Holabird depot, Baltimore, May 1943"
+     },
+     "kirp": {
+      "alt": 0.03,
+      "ust": 0,
+      "sol": 0.06,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Willow Run airplane inspection",
+     "ipucu": "aircraft",
+     "kirp": {
+      "alt": 0.05,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0.03
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Victory Program tires",
+     "ipucu": "almost",
+     "kirp": {
+      "alt": 0,
+      "ust": 0.08,
+      "sol": 0,
+      "sag": 0
+     }
+    }
+   ],
+   "metin": "And the crisis did not end when the factories opened. The natural rubber stockpile fell to about 94,000 tons at the end of 1944. Heavy truck and aircraft tires still needed natural rubber, and at the end of the war about 30 percent of all rubber needs still did. Field concludes that the country almost ran out in 1944."
+  },
+  {
+   "id": "s69a",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "gas rationing ends August 1945 newspaper",
+     "ipucu": "August",
+     "kunye": {
+      "baslik": "Freedom from gas rationing",
+      "alt": "Clifford Berryman cartoon, 26 August 1945"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "tire rationing ends 1945",
+     "ipucu": "December",
+     "kunye": {
+      "baslik": "Gas and tire rationing poster",
+      "alt": "c. 1942–1943"
+     },
+     "duzen": "kart"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "War Production Board 1944 Washington",
+     "ipucu": "September",
+     "kunye": {
+      "baslik": "War Production Board office",
+      "alt": "Washington, D.C., October 1942"
+     },
+     "kirp": {
+      "alt": 0.08,
+      "ust": 0,
+      "sol": 0,
+      "sag": 0
+     }
+    }
+   ],
+   "metin": "The rationing outlived the war in Europe. Gasoline rationing ended in August 1945. Tires, the first item rationed, stayed on the list until the end of December 1945, almost four years after the boards first met. The office of Rubber Director did not last that long: in September 1944 it was abolished, and its work went back to the War Production Board."
+  },
+  {
+   "id": "s69b",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "What is Synthetic Rubber DPLA",
+     "ipucu": "legend"
+    },
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber tire production 1945",
+     "ipucu": "tons",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Akron Ohio rubber plant 1945",
+     "ipucu": "Akron",
+     "kirp": {
+      "alt": 0,
+      "ust": 0.06,
+      "sol": 0,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "government ledger 1945",
+     "ipucu": "ledger",
+     "atla": true
+    }
+   ],
+   "metin": "None of this makes the legend false. Building an industry from a few thousand tons in 1942 to more than 750,000 tons in 1945 was one of the great technical efforts of the war, and in 1998 the American Chemical Society named the program a National Historic Chemical Landmark, with a ceremony in Akron. The legend simply stops before the ledger: before the fees, the delays, the vetoed alcohol, and what came after."
+  },
+  {
+   "id": "s70",
+   "tip": "arsiv",
+   "tarih": [
+    {
+     "metin": "APRIL 1953"
+    },
+    {
+     "metin": "",
+     "ipucu": "1952"
+    }
+   ],
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Eisenhower Delivers His First State of the Union",
+     "ipucu": "Eisenhower"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "United States Capitol as appeared in 1953",
+     "ipucu": "Congress",
+     "kunye": {
+      "baslik": "United States Capitol",
+      "alt": "Washington, D.C., 1953"
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber plant 1950s",
+     "ipucu": "1952"
+    }
+   ],
+   "metin": "The last entry was written in peacetime. In April 1953 President Eisenhower, the same officer who had warned about rubber in 1930, asked Congress to sell the government's rubber plants. By 1952 synthetic rubber made up about 64 percent of the new rubber America used."
+  },
+  {
+   "id": "s70a",
+   "tip": "cizelge",
+   "metin": "The Rubber Producing Facilities Disposal Act became law on August 7, 1953. A three-man commission collected 56 proposals and 19 alternatives from 35 bidders, and in January 1955 recommended selling 689,600 tons of synthetic rubber capacity and 90,000 tons of butyl.",
+   "etiket": "THE SALE",
+   "notlar": [
+    {
+     "ust": "AUG 7, 1953",
+     "metin": "The Disposal Act becomes law",
+     "ipucu": "Rubber"
+    },
+    {
+     "ust": "35 BIDDERS",
+     "metin": "56 proposals, 19 alternatives",
+     "ipucu": "commission"
+    },
+    {
+     "ust": "JAN 1955",
+     "metin": "Sell 689,600 tons",
+     "ipucu": "January"
+    }
+   ]
+  },
+  {
+   "id": "s71",
+   "tip": "arsiv",
+   "tarih": [
+    {
+     "metin": "1955"
+    },
+    {
+     "metin": "",
+     "ipucu": "butyl"
+    }
+   ],
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Scene Showing 7 Plants Firestone",
+     "ipucu": "sold",
+     "kirp": {
+      "alt": 0,
+      "ust": 0.45,
+      "sol": 0,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Cat Crackers Baton Rouge Esso Refinery",
+     "ipucu": "butyl",
+     "kunye": {
+      "baslik": "Esso refinery",
+      "alt": "Baton Rouge, Louisiana"
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Mechanical crew Baton Rouge Esso Refinery",
+     "ipucu": "Standard",
+     "kunye": {
+      "baslik": "Esso refinery workers",
+      "alt": "Baton Rouge, Louisiana"
+     }
+    }
+   ],
+   "metin": "The plants were sold in 1955. The commission said the prices covered just over 99 percent of their depreciated replacement cost, so on paper the public got the plants' value back. Solo found very little competitive bidding. For the butyl rubber plants, the only bids came from Standard Oil and its affiliates."
+  },
+  {
+   "id": "s71a",
+   "tip": "belge",
+   "metin": "Each contract carried a national security clause: on request, the buyer had to restart capacity within 180 days, for ten years. Solo called the clause “essentially a weak one.”",
+   "ust": "Sale contracts, 1955",
+   "baslik": "The national security clause",
+   "satirlar": [
+    {
+     "metin": "On request: restart the capacity within 180 days.",
+     "ipucu": "restart"
+    },
+    {
+     "metin": "Binding for ten years.",
+     "ipucu": "ten"
+    },
+    {
+     "metin": "“essentially a weak one” — Solo",
+     "ipucu": "essentially",
+     "vurgu": true
+    }
+   ],
+   "dipnot": "Summary of the contract terms; quotation from R. A. Solo, Senate study, 1959"
+  },
+  {
+   "id": "s72",
+   "tip": "tez",
+   "satir1": "THE DRIVERS PAID IN MILES.",
+   "satir2": "THE PUBLIC PAID IN DOLLARS.",
+   "metin": "So the answer in this file is not a mystery. The drivers paid in miles, in worn tires and in 35 miles an hour. The public paid in dollars, for the fees, the hurry and the risk of an industry it built in three years, then handed to private owners at its depreciated value."
+  },
+  {
+   "id": "s73",
+   "tip": "harita",
+   "ay": 11,
+   "yil": "Today",
+   "baslik": "Natural rubber still grows here",
+   "vurgu": [
+    {
+     "metin": "Thailand",
+     "lon": 100.6,
+     "lat": 13.6,
+     "ipucu": "natural"
+    },
+    {
+     "metin": "Malaysia",
+     "lon": 102.2,
+     "lat": 4.2,
+     "ipucu": "natural"
+    },
+    {
+     "metin": "Indonesia",
+     "lon": 113.5,
+     "lat": -1.0,
+     "ipucu": "natural"
+    },
+    {
+     "metin": "Southeast Asia",
+     "lon": 112.0,
+     "lat": 10.5,
+     "ipucu": "Southeast"
+    }
+   ],
+   "bolge": [
+    {
+     "ad": "Malaysia",
+     "alfa": 90
+    },
+    {
+     "ad": "Indonesia",
+     "alfa": 90
+    },
+    {
+     "ad": "Thailand",
+     "alfa": 90
+    }
+   ],
+   "metin": "The rubber problem never fully went away. In 2025, by one industry estimate, the world used about 15.7 million tons of natural rubber and 16.8 million tons of synthetic. Natural rubber still comes mostly from Southeast Asia, and heavy truck and aircraft tires still need it."
+  },
+  {
+   "id": "s74",
+   "tip": "arsiv",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "Dwight Eisenhower as a major",
+     "ipucu": "Eisenhower"
+    },
+    {
+     "tur": "klip",
+     "sorgu": "cargo ship Pacific 1940s",
+     "ipucu": "sea",
+     "kunye": {
+      "baslik": "Ships in the Suez Canal",
+      "alt": "Universal Newsreel, July 1956"
+     }
+    },
+    {
+     "tur": "klip",
+     "sorgu": "synthetic rubber plant winter 1942",
+     "ipucu": "factories",
+     "kunye": {
+      "baslik": "Firestone synthetic rubber plant",
+      "alt": "Akron, Ohio, 1944"
+     }
+    }
+   ],
+   "metin": "Eisenhower's warning from 1930 still holds: cut the sea lanes to one region, and a shortage becomes acute. The difference is that the factories now exist, built in a hurry, with public money, between 1942 and 1944."
+  },
+  {
+   "id": "s75",
+   "tip": "arsiv",
+   "altbant": "REPAID BY THOSE LEFT OFF THE LIST",
+   "medya": [
+    {
+     "tur": "foto",
+     "sorgu": "tire rationing 1942 national archives",
+     "ipucu": "December"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "volunteer fire engine driver twenty-three years",
+     "ipucu": "ambulances",
+     "kunye": {
+      "baslik": "Volunteer fire engine driver",
+      "alt": "Lititz, Pennsylvania"
+     },
+     "kirp": {
+      "alt": 0,
+      "ust": 0.09,
+      "sol": 0,
+      "sag": 0
+     }
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Official OPA Tire Inspection NARA 514354",
+     "ipucu": "Everyone"
+    },
+    {
+     "tur": "foto",
+     "sorgu": "Washington Window of Recap Tire",
+     "ipucu": "loan",
+     "kunye": {
+      "baslik": "Window of a tire recapping shop",
+      "alt": "Washington, D.C."
+     }
+    }
+   ],
+   "metin": "Go back to the list from December 1941. Doctors, ambulances, police cars, fire trucks, mail vans and buses. Everyone else drove on what they had. For nearly four years America ran on rubber borrowed from a happier past, as the Baruch report put it, and the loan was repaid by the people left off the list."
+  },
+  {
+   "id": "s76",
+   "tip": "muhur",
+   "odeyen": "America's drivers and taxpayers",
+   "metin": ""
+  },
+  {
+   "id": "s77",
+   "tip": "secim",
+   "oy_ipucu": "writing",
+   "adaylar": [
+    {
+     "baslik": "War bonds, door to door",
+     "tarih": "1941–1946",
+     "yer": "Washington",
+     "ipucu": "one"
+    },
+    {
+     "baslik": "The ships welded in days",
+     "tarih": "1942",
+     "yer": "West Coast",
+     "ipucu": "two#2"
+    }
+   ],
+   "metin": "Two candidates for the next entry. File one: the war bonds sold door to door, and who was left holding them when they came due. File two: the cargo ships welded together in days on the West Coast. Pick one by writing its number in the comments, and the winner is opened next. If this ledger was worth your time, subscribe, and the next one will find you."
+  }
+ ]
+}

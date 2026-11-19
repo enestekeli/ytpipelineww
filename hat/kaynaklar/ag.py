@@ -28,6 +28,8 @@ SINIR = {
     "commons-orijinal": (4.0, 1),   # orijinaller: art arda birkaç istekten sonra 429 → tek tek ve aralıklı
     "ia-api": (0.25, 6),            # archive.org arama + metadata
     "ia-indir": (0.05, 10),         # archive.org/download ve ia*.us.archive.org dosya sunucuları
+    "ia-akis": (1.0, 3),            # ffmpeg'in uzak klip akışı (sinirli(url, "ia-akis")): 10 paralel akışta bağlantılar
+                                    # zaman aşımına düşüyor (2026-11-18, önizleme "Error number -138" ile durdu)
     "nara-api": (0.5, 3),
     "diger": (0.1, 8),
 }
@@ -75,9 +77,9 @@ def _ceza(g, saniye):
 
 
 @contextmanager
-def sinirli(url):
-    """Requests dışı uzak erişimler (ffmpeg ile kare çekme vb.) için aynı sunucu sınırı."""
-    g = _grup(grup_adi(url))
+def sinirli(url, grup=None):
+    """Requests dışı uzak erişimler (ffmpeg ile kare çekme vb.) için aynı sunucu sınırı; `grup` verilirse o grup."""
+    g = _grup(grup or grup_adi(url))
     with g["sem"]:
         _sira_bekle(g)
         yield

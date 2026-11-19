@@ -264,6 +264,17 @@ def tekrar_denetimi(ogeler, cozum):
 
 def uret(p, onizleme):
     s = json.loads(p.yol("senaryo.json").read_text("utf-8"))
+    from asamalar import senaryo as SEN
+    eksik = SEN.ses_eksik(p, s)
+    if eksik:                                         # senaryo aşamasında ertelenmiş ses (proje.json → ses_sonra)
+        print(f"  seslendirme: {len(eksik)} sahnenin sesi yok, şimdi üretiliyor…", flush=True)
+        rapor = SEN.seslendir(p, s)
+        if rapor:
+            p.olay("Ertelenen seslendirme: " + "; ".join(f"hizalama {r['hizalama']} (eşleşme %{r['oran'] * 100:.0f})"
+                                                        for r in rapor))
+        kalan = SEN.ses_eksik(p, s)
+        if kalan:
+            raise SystemExit(f"Seslendirme tamamlanmadı: {len(kalan)} sahne ({', '.join(kalan[:6])} …)")
     ogeler, toplam = zaman_cizelgesi(p, s)
     import on_indir
     if onizleme:

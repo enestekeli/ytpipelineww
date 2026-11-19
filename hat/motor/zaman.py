@@ -14,8 +14,11 @@ def ipucu_zamani(oge, ipucu, yedek):
     if ipucu:
         kok, _, sira = ipucu.partition("#")
         n = int(sira) if sira.isdigit() else 1
+        # ı/i farkı yok sayılır: tr_kucuk İngilizce "Institute"u "ınstitute" yapıyordu, küçük harfli "institute" ipucu
+        # hiç eşleşmiyordu (2026-11-18, rubber pilotu: I ile başlayan her ipucu yedek zamana düşüyordu)
+        norm = lambda x: tr_kucuk(x).replace("ı", "i")
         for w in oge.get("kelimeler", []):
-            if tr_kucuk(w["w"]).startswith(tr_kucuk(kok)):
+            if norm(w["w"]).startswith(norm(kok)):
                 n -= 1
                 if n == 0:
                     return oge.get("pad", A.PAD_ONCE) + w["t"]

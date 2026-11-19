@@ -177,7 +177,7 @@ class YeniSahneler(unittest.TestCase):
         self.assertEqual(fark, "1")            # çevrilen harfler ile oturmuş hâl farklı
         self.assertEqual(dolu, "1")
         self.assertEqual(duzen, "izgara")
-        self.assertEqual(n, str(len("017") + len("22.06.1941") + len("Brest-Litovsk")))
+        self.assertEqual(n, str(len("017") + len("JUN 22 1941") + len("Brest-Litovsk")))
 
     def test_b_eski_bolum_karti(self):
         r = python_calistir(CIZ, env={"HAT_KIMLIK": "B"})
